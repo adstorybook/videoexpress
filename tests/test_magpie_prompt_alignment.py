@@ -31,12 +31,12 @@ class MotherMagpiePromptAlignmentTests(unittest.TestCase):
             if index + 1 < len(headings):
                 block_end = headings[index + 1].start()
             else:
-                marker = prompt_text.find("\\n## Continuity / editing", block_start)
+                marker = prompt_text.find("\n## Continuity / editing", block_start)
                 block_end = marker if marker >= 0 else len(prompt_text)
             block = prompt_text[block_start:block_end]
             durations = [
                 int(value)
-                for value in re.findall(r"^- Clip [A-D] \\((\\d+)s\\):", block, re.MULTILINE)
+                for value in re.findall(r"^- Clip [A-D] \((\d+)s\):", block, re.MULTILINE)
             ]
             self.assertEqual(len(durations), 4, f'Scene {scene["order"]} must have four clip prompts')
             self.assertTrue(all(5 <= duration <= 10 for duration in durations))
