@@ -13,16 +13,62 @@ Family-friendly cinematic 3D storybook animation, detailed soft feathers, expres
 - Eagle: large blue-feathered eagle with orange-yellow beak, strong but not frightening; carry Mother A offscreen or distant silhouette, no attack detail.
 - Tree: one large old leafy tree. Nest A is on left branch, Nest B slightly higher/right; keep the same spatial relationship in every shot.
 
-## Scene prompts (visual clips; narration is in script.md)
-1. **Two families (35s):** Establish wide of the big tree, two adjacent nests on different branches; both mothers with exactly two chicks each; gentle morning light, birdsong, leaf movement; count all four chicks clearly.
-2. **Mother A leaves (30s):** Mother A at left nest, lovingly tells her two chicks to stay, then flies out searching for food; camera follows her briefly and returns to the empty nest with exactly two chicks waiting.
-3. **Eagle (35s):** Sky view: blue eagle glides in and gently but decisively carries Mother A away in a distant, non-graphic silhouette; cut to empty sky and nest A, no struggle or violence detail, Mother A does not return in this story.
-4. **Crying chicks (30s):** Close/medium of the two chicks huddled in nest A, calling for their mother; wet-eyed but not overly distressed; nest B visible nearby; mother B hears and turns.
-5. **Neighbor responds (35s):** Mother B flies from nest B to nest A, lands gently, bends toward the two frightened chicks, softly strokes their heads with wing tip; comforting expression.
-6. **Promise (35s):** Mother B reassures the two chicks, then carefully guides them from nest A toward nest B along nearby branch; show the same tree and short distance, no dangerous falls.
-7. **Welcome (35s):** At nest B, Mother B explains; her two chicks shift to make room; rescued pair settle beside them; show exactly four chicks in nest B and mother B, warmth and acceptance.
-8. **Loving home (35s):** Mother B feeds and shelters all four chicks; four distinct chicks share food and play gently, their colors/markings consistent; cheerful nest, breeze and leaves.
-9. **Kindness ending (30s):** Final wide and close-ups: Mother B and all four chicks together, peaceful nest in golden light; camera slowly pulls back through tree leaves for moral about kindness and chosen family. No return or rescue of Mother A.
+## Scene prompts — aligned to storyboard.json
+Generate each clip separately at the listed duration. Use the same approved character and tree/nest references for every shot. Keep Nest A on the left branch and Nest B slightly higher/right throughout. Do not rely on generated dialogue; add narration and sound in editing.
+
+### Scene 01 — Establish the large tree with two neighboring magpie nests; each mother has exactly two chicks.
+- Clip A (8s): Wide establishing view of one large leafy tree in a woodland clearing. Show exactly two nests: Nest A on the left branch and Nest B slightly higher/right. Each nest contains exactly two chicks and one mother magpie. Hold long enough to read the geography.
+- Clip B (9s): Slow push toward Nest A; Mother A tends exactly Chick A1 (small blue crown tuft) and Chick A2 (rounder face, no tuft). Keep both chicks visible and distinct.
+- Clip C (9s): Pan across the same trunk and branches to Nest B; Mother B tends exactly Chick B1 (yellow chest tint) and Chick B2 (pink-purple chest tint). Do not change nest positions.
+- Clip D (9s): Return to a wide composition containing both nests and all four chicks; count must remain two chicks per nest, with no extra birds.
+
+### Scene 02 — One mother leaves her nest to find food after telling her two chicks to stay put.
+- Clip A (7s): At Nest A, Mother A gathers her two chicks close and gently tells them to stay in the nest while she finds food. Keep A1 and A2's markings exact.
+- Clip B (8s): Close shot of A1 and A2 listening and nodding together; Mother A remains beside them.
+- Clip C (8s): Mother A takes off from Nest A and flies away across the same woodland background; camera follows briefly without changing the tree layout.
+- Clip D (7s): Return to Nest A, now with exactly A1 and A2 waiting alone. Nest B remains in the same higher/right position in the background.
+
+### Scene 03 — A blue eagle swoops down and carries away the mother; non-graphic, brief depiction.
+- Clip A (8s): A blue-feathered eagle with orange-yellow beak and feet glides high above the same tree; keep the eagle's design consistent and non-threatening.
+- Clip B (9s): Distant, non-graphic silhouette: the eagle carries Mother A away from the tree and out toward the far sky. No attack detail, injury, or frightening close-up.
+- Clip C (9s): The eagle and Mother A recede toward the distant horizon; do not return Mother A to either nest.
+- Clip D (9s): Quiet wide shot of the unchanged tree; Nest A contains only A1 and A2, Nest B still contains B1 and B2 with Mother B. Exactly four chicks total.
+
+### Scene 04 — The two chicks cry in their nest, frightened and hungry.
+- Clip A (7s): Close view of A1 and A2 alone in Nest A, looking toward the sky where Mother A disappeared.
+- Clip B (8s): The two chicks huddle shoulder-to-shoulder and call softly; keep their tuft/face differences visible.
+- Clip C (8s): Medium view as their worry grows; remain gentle and age-appropriate, with no exaggerated distress.
+- Clip D (7s): Wider view places Nest B in the background at its fixed higher/right position; do not move either nest or add chicks.
+
+### Scene 05 — The neighboring mother hears the cries and flies to the distressed nest.
+- Clip A (8s): At Nest B, Mother B is settling B1 and B2 when she hears faint crying from Nest A; she pauses and turns toward the sound.
+- Clip B (9s): Mother B looks across to Nest A, sees the two chicks alone, and opens her wings with concern.
+- Clip C (9s): Mother B flies from Nest B to Nest A along the same visible branch path; preserve left/right nest geography.
+- Clip D (9s): Mother B lands carefully beside A1 and A2 in Nest A. B1 and B2 remain safely in Nest B; no chick is duplicated or moved yet.
+
+### Scene 06 — She comforts the two chicks, gently strokes their heads and reassures them.
+- Clip A (8s): Mother B lowers herself to A1 and A2's eye level in Nest A and listens as they explain what happened.
+- Clip B (9s): Mother B gently strokes A1's blue crown tuft with a wing tip, then comforts A2; keep both chicks identifiable.
+- Clip C (9s): Close shot of the two chicks calming down beside Mother B; their markings and relative sizes do not change.
+- Clip D (9s): Medium-wide view of Mother B sheltering the two chicks in Nest A; Nest B remains visible in the background and the move has not happened yet.
+
+### Scene 07 — She promises to mother them too and brings them to her own nest.
+- Clip A (8s): Mother B warmly promises A1 and A2 that she will care for them too; both chicks look reassured.
+- Clip B (9s): Mother B guides Chick A1 along the established branch toward Nest B; show a safe, short route and no fall.
+- Clip C (9s): Mother B returns along the same branch for Chick A2 and brings it to Nest B; each rescued chick moves exactly once.
+- Clip D (9s): At Nest B, Mother B settles A1 and A2 beside B1 and B2. Nest A is now empty of chicks; do not show duplicate copies.
+
+### Scene 08 — Her two chicks welcome the rescued chicks; all four settle together.
+- Clip A (8s): At Nest B, B1 and B2 notice the arriving A1 and A2 and shift aside to make room.
+- Clip B (9s): Mother B introduces the rescued pair; keep A1's blue tuft, A2's rounder face, B1's yellow chest tint, and B2's pink-purple chest tint distinct.
+- Clip C (9s): All four chicks settle together in Nest B; show exactly four chicks, no more and no less.
+- Clip D (9s): Warm close and medium shots of the four chicks sharing space while Mother B watches; Nest A remains empty in the background.
+
+### Scene 09 — Show the kind mother and four chicks living happily together; kindness moral.
+- Clip A (7s): Mother B feeds all four chicks in Nest B; keep each chick's identity and markings unchanged.
+- Clip B (8s): The four chicks share food and play gently together; count all four clearly.
+- Clip C (8s): Evening lullaby mood: Mother B shelters the four chicks as the light softens; no other adult magpie returns.
+- Clip D (7s): Peaceful wide pull-back from the same tree, Nest B with Mother B and exactly four chicks; Nest A remains visible and empty. End on the kindness/family message.
 
 ## Continuity / editing
 Never accidentally show more than four chicks; never swap the two nests or chick identities. Keep the eagle blue with orange beak. The story does not include Mother A returning. Generate 5–10 second coverage shots and assemble to scene lengths with narration and music.
