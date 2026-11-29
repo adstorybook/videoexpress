@@ -1,8 +1,8 @@
 # Production guide and handoff — TheStorybook_ad
 
-**Last audited:** 2026-11-27  
+**Last audited:** 2026-11-29  
 **Active branch:** `feat/video-pipeline-foundation`  
-**Branch relationship:** diverged from `main`; the 2026-11-27 pre-update comparison showed 89 commits ahead and 2 behind. This audit adds further commits, so refresh the live comparison before any integration. No merge or cherry-pick was performed. Do not merge without approval. Main-only commits reviewed and are outside this two-film scope.
+**Branch relationship:** diverged from `main`; the 2026-11-29 pre-update comparison showed 104 commits ahead and 2 behind. This audit adds further commits, so refresh the live comparison before any integration. No merge or cherry-pick was performed. Do not merge without approval. Main-only commits reviewed and are outside this two-film scope.
 
 See [Start here](start-here.md) for the complete reset audit and next-shot handoff.
 
@@ -17,13 +17,13 @@ See [Start here](start-here.md) for the complete reset audit and next-shot hando
   - `rabbit-scene2-departure-001` — 6.04 seconds, mother leaves and children wave; **Scene 2**.
   - `rabbit-scene3-wolf-arrival-001` — 10.04 seconds, wolf approaches cottage; **Scene 3**.
 - `wolf-character-reference-001` — approved reference in VideoExpress; source image is not separately available in Git.
-- Next shot in order: 10-second Wolf knock at the cottage door, using Wolf reference and (if available) cottage frame. Rabbit reaction, Wolf imitation, and refusal prompts are queued, but no uploaded clips are logged for these shots as of 2026-11-24. Scene 2 also still needs a clear visual safety-instruction shot.
+- Next shot in order: 10-second Wolf knock at the cottage door, using Wolf reference and (if available) cottage frame. Rabbit reaction, Wolf imitation, and refusal prompts are queued, but no uploaded clips are logged for these shots as of 2026-11-29. Scene 2 also still needs a clear visual safety-instruction shot.
 - No scene is complete; no final video is assembled or rendered.
 
 ### Mother Magpie
 - Script/storyboard: source-checked draft; 9 scenes, target 300 seconds.
 - Workflow: `script_draft`.
-- No generated assets are logged yet. The visual prompt pack now includes isolated reference prompts for both mothers, both chick pairs, the eagle, and the two-nest tree layout.
+- No generated assets are logged yet. The visual prompt pack includes isolated reference prompts for both mothers, both chick pairs, the eagle, and the two-nest tree layout. Its nine scene prompt headings now match the manifest beats exactly, with four 5–9-second clips per scene summing to each planned scene duration.
 - Next: approve the character/location references, then generate the establishing shot of the large tree with two neighboring nests and exactly two chicks in each.
 
 ## Render target
@@ -104,3 +104,9 @@ Use the signed-in browser editor while API support remains unverified. Do not us
 - Added an explicit Scene 2 safety-instruction pickup prompt. It remains required before final assembly; the active next-generation sequence remains Wolf knock → rabbit reaction → Wolf imitation → rabbit refusal.
 - Refreshed both QA baseline timestamps. Rabbit QA remains incomplete with no render/export/approval; Magpie QA remains incomplete with no generated references or footage.
 - Verified the previous branch-head Actions run 45964657962 for commit 6fbcf00 succeeded before this update. The current commit's push validation must be read back separately.
+
+
+## 2026-11-29 handoff update
+- Magpie prompt/storyboard mapping has been reconciled and is protected by `tests/test_magpie_prompt_alignment.py`; all nine scene clip breakdowns sum to the manifest's exact 300-second target. The new regression test is awaiting GitHub Actions execution.
+- Rabbit's tracked asset inventory is unchanged: four partial clips plus one approved Wolf image reference. Generate the 10-second Wolf-knocking clip next; inspect actual MP4 metadata and continuity before registering it.
+- No new VideoExpress assets, credits, renders, uploads, or publication actions occurred in this audit.
