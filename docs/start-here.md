@@ -10,7 +10,7 @@ This is the current source of truth for restarting the production workflow from 
 ## 0. Project audit
 
 - The foundation branch contains story manifests, scripts, storyboards, scene prompts, schemas, validation, tests, workflow documentation, and GitHub Actions.
-- The validator and regression suite were extended on 2026-11-25. The latest pre-update push run for head `455cbff86d6e808130b8ce2a45454b6c7f91103b` completed successfully on 2026-11-26 ([run 45785349081](https://github.com/adstorybook/videoexpress/actions/runs/45785349081)). Today's commits require a fresh run readback before claiming CI success.
+- The validator and regression suite were extended on 2026-11-25. The latest branch-head push validation for commit `61333cae3b7bef9e5587192b85434e0a2cb06e9f` completed successfully on 2026-11-29 ([run #128](https://github.com/adstorybook/videoexpress/actions/runs/46241703392)). Read back later runs before claiming their CI status.
 - **Branch safety:** the development branch is diverged from `main` (the 2026-11-29 pre-update comparison showed 104 commits ahead and 2 behind; today's audit commits increase the ahead count). The two main-only commits add separate Hare-and-Tortoise workflow notes and a future five-story series handler; these are not part of the current two-film scope. Do not merge or cherry-pick without explicit approval.
 - VideoExpress 3.5 is available through the signed-in browser editor. A field labelled API key is not proof of a documented API; the API integration remains unverified.
 - The original scanned story PDF is not currently available in the Library search. Existing GitHub scripts were previously source-checked; if exact source re-verification is needed, re-upload the PDF.
@@ -75,7 +75,7 @@ Until VideoExpress provides official API documentation and support confirms the 
 - **Magpie:** begin character references and establishing-tree shot once the character design/canon is reconciled.
 - **Repository:** record every generated/reviewed asset in the manifest and production log; run validation after edits.
 - **QA baselines:** both projects now have `qa-report.json` linked from their manifests. Both reports are `incomplete`, pre-render only, with `full_watch_completed=false` and `approval.approved=false`.
-- **Validation:** the manifest validator checks character reference asset IDs against the asset registry. Added a Magpie prompt/manifest alignment regression test; its GitHub Actions result is pending after the current push.
+- **Validation:** the manifest validator checks character reference asset IDs against the asset registry. The Magpie prompt/manifest alignment regression test passed in GitHub Actions run [#128](https://github.com/adstorybook/videoexpress/actions/runs/46241703392).
 
 
 ## 2026-11-27 handoff note
@@ -98,3 +98,12 @@ The Rabbit knock prompt now includes explicit VideoExpress setup and clip accept
 - Magpie still has no generated character references or footage. Generate/approve both mothers, both chick pairs, the eagle, and the two-nest tree reference before the establishing shot.
 - CI for the newly added Magpie prompt-alignment test is pending; verify the push-triggered Actions result before reporting it as passed.
 - Both QA reports remain pre-render and incomplete. No final render, full watch, publication approval, or upload is recorded.
+
+
+## 2026-11-29 — Safe media intake
+- Added a local media-registration command at scripts/register_asset.py with a dry-run default. It uses ffprobe without a shell to capture duration, resolution, aspect ratio, frame rate, and audio stream details where relevant; it calculates SHA-256 and validates the candidate project manifest before an explicit write.
+- The command attaches a new asset ID to an optional scene but always leaves the asset pending_review and leaves scene status unchanged. It does not upload media, spend provider credits, approve assets, or mark a scene complete.
+- Usage and safeguards are documented in docs/media-ingestion.md. New unit tests cover metadata extraction, duplicate protection, media-type validation, scene linking, and atomic/stale-manifest write protection.
+- Rabbit remains blocked on the 10-second Wolf-knocking clip; no new MP4 was received in this run. The next scene sequence remains knock → rabbit reaction → Wolf imitation → rabbit refusal.
+- Mother Magpie remains at reference-image preparation; no generated assets are registered. Runway is authenticated, but the connected workspace currently exposes image models only; video, speech, music, and sound-effect models are unavailable. No Runway generation was initiated.
+- The current VideoExpress browser editor could not be operated from this automation context. No VideoExpress credits were spent and no publishing occurred.

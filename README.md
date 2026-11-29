@@ -15,6 +15,9 @@ GitHub is the versioned **production brain** for the VideoExpress workflow: stor
 
 The original scanned storybook was inspected previously, but the source PDF is not currently available in the Library search. Existing scripts remain drafts. A separate expanded workflow document has alternate character names and 14-scene versions; do not mix it with the GitHub source-checked drafts without reconciliation/approval.
 
+## Media intake
+After exporting media from VideoExpress, inspect and register it with the safe local intake command. It records a checksum and measured metadata, attaches the asset to a scene, and leaves it pending review. It does not upload media or mark scenes complete. See [Local media intake](docs/media-ingestion.md).
+
 ## Validation
 Python 3.12+:
 

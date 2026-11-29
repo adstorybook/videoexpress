@@ -102,3 +102,12 @@ Generate the **10-second Wolf knocks at the cottage door** clip in VideoExpress 
 - Added `tests/test_magpie_prompt_alignment.py` to protect exact scene-heading/beat alignment, four short clips per scene, per-scene timing totals, and the five-minute project runtime. A matching QA check was added to the Magpie pre-render report; actual CI execution is pending this push.
 - Mother Magpie still has no registered reference images or video footage. Its first generation milestone remains the two mothers, two chick-pair reference images, eagle, and fixed two-nest tree reference. The alternate expanded 14-scene workflow in the Library remains a separate, unreconciled version; it was not silently merged into the GitHub canon.
 - Both QA reports remain incomplete, with no render, full watch, export, or publication approval. No VideoExpress credits were spent; no app generation, merge, deployment, or publication occurred.
+
+
+## 2026-11-29 — Safe media intake increment
+- Added scripts/register_asset.py to inspect a local media file with ffprobe and prepare a manifest asset record with SHA-256, duration, resolution, aspect ratio, frame rate, and audio metadata where available.
+- The command defaults to dry-run. An explicit --write is required to persist changes; the candidate is validated against the project schema and existing cross-reference checks, then atomically replaced only if the source manifest checksum is unchanged.
+- Assets remain pending_review. The tool never approves a clip, changes scene status, uploads media, or invokes a generation provider. Duplicate IDs/checksums and unknown scene IDs are rejected by default.
+- Added tests/test_register_asset.py and docs/media-ingestion.md; README now links to the intake guide.
+- The test suite has not yet been read back from the post-commit GitHub Actions run; CI status must be verified before claiming success.
+- No production media, credentials, or API keys were added to Git. No VideoExpress/Runway credits were spent; no merge, deployment, or publishing occurred.
