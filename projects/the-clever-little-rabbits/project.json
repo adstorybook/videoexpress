@@ -27,7 +27,7 @@
   },
   "workflow": {
     "status": "assets_generating",
-    "updated_at": "2026-11-28T08:45:09Z",
+    "updated_at": "2026-11-29T08:11:00Z",
     "history": [
       {
         "status": "idea",
@@ -93,6 +93,12 @@
         "status": "assets_generating",
         "at": "2026-11-28T08:45:09Z",
         "note": "2026-11-28 audit: corrected the historical mother-departure entry to Scene 2. Inventory remains four partial user-generated videos plus the approved Wolf image reference; no new knock/reaction/imitation/refusal MP4 was received. The first opening reference remains 6.04 seconds, 1920x1080, 16:9 and partial Scene 1 coverage. Pre-update branch comparison was 95 ahead and 2 behind main; branch-head Actions run 45964657962 completed successfully. No VideoExpress credits were spent.",
+        "actor": "assistant"
+      },
+      {
+        "status": "assets_generating",
+        "at": "2026-11-29T08:11:00Z",
+        "note": "2026-11-29 audit: no new Rabbit MP4 or still reference has been received and registered since the 2026-11-28 inventory. The tracked inventory remains four partial videos plus the approved Wolf image reference. The first family opening remains 6.041667 seconds, 1920x1080, 16:9 and partial Scene 1 coverage. Next user-generated shot remains the 10-second Wolf knocking at the closed cottage door; rabbit reaction, Wolf imitation, and refusal remain pending. No VideoExpress credits were spent.",
         "actor": "assistant"
       }
     ]
