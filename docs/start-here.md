@@ -1,6 +1,6 @@
 # Start here — VideoExpress production reset and audit
 
-**Audited:** 2026-11-27  
+**Audited:** 2026-11-29  
 **Active development branch:** `feat/video-pipeline-foundation`  
 **Repository:** https://github.com/adstorybook/videoexpress  
 **Channel:** TheStorybook_ad
@@ -11,7 +11,7 @@ This is the current source of truth for restarting the production workflow from 
 
 - The foundation branch contains story manifests, scripts, storyboards, scene prompts, schemas, validation, tests, workflow documentation, and GitHub Actions.
 - The validator and regression suite were extended on 2026-11-25. The latest pre-update push run for head `455cbff86d6e808130b8ce2a45454b6c7f91103b` completed successfully on 2026-11-26 ([run 45785349081](https://github.com/adstorybook/videoexpress/actions/runs/45785349081)). Today's commits require a fresh run readback before claiming CI success.
-- **Branch safety:** the development branch is diverged from `main` (the 2026-11-27 pre-update comparison showed 89 commits ahead and 2 behind; today's audit commits increase the ahead count). The two main-only commits add separate Hare-and-Tortoise workflow notes and a future five-story series handler; these are not part of the current two-film scope. Do not merge or cherry-pick without explicit approval.
+- **Branch safety:** the development branch is diverged from `main` (the 2026-11-29 pre-update comparison showed 104 commits ahead and 2 behind; today's audit commits increase the ahead count). The two main-only commits add separate Hare-and-Tortoise workflow notes and a future five-story series handler; these are not part of the current two-film scope. Do not merge or cherry-pick without explicit approval.
 - VideoExpress 3.5 is available through the signed-in browser editor. A field labelled API key is not proof of a documented API; the API integration remains unverified.
 - The original scanned story PDF is not currently available in the Library search. Existing GitHub scripts were previously source-checked; if exact source re-verification is needed, re-upload the PDF.
 - A separate user workflow document contains expanded 14-scene retellings and character names (e.g. Mama Hazel/Pip/Clover/Nutmeg/Grizzle and Mama Nell/Tilly/Dot/Dash/Pebble/Button). It differs from the GitHub drafts' scene counts and some character descriptions. **Do not silently mix these versions.** The GitHub source-checked drafts remain the working canon until the user approves a reconciliation.
@@ -38,7 +38,7 @@ Reviewed partial assets in VideoExpress:
 4. `rabbit-scene3-wolf-arrival-001` — 10.04 sec wolf approaches cottage; partial Scene 3
 5. `wolf-character-reference-001` — approved Wolf reference stored in VideoExpress; original file/checksum unavailable
 
-**Next shot to generate (sequence order):** (1) 10-second Wolf knocks at the cottage door; (2) rabbits hear/react to the knock; (3) Wolf imitates Mother Rabbit's voice; (4) rabbits refuse and recognize the voice. Prompts have been shared for all four, but **no uploaded clips are logged for these shots as of 2026-11-28**. Scene 2 also still needs a clear visual safety-instruction shot. Use the approved Wolf reference for Wolf shots; rabbit group reference for interior reaction shots; if available, add a cottage frame to anchor exterior location. Do not skip the knock/reaction beats.
+**Next shot to generate (sequence order):** (1) 10-second Wolf knocks at the cottage door; (2) rabbits hear/react to the knock; (3) Wolf imitates Mother Rabbit's voice; (4) rabbits refuse and recognize the voice. Prompts have been shared for all four, but **no uploaded clips are logged for these shots as of 2026-11-29**. Scene 2 also still needs a clear visual safety-instruction shot. Use the approved Wolf reference for Wolf shots; rabbit group reference for interior reaction shots; if available, add a cottage frame to anchor exterior location. Do not skip the knock/reaction beats.
 
 The four video clips are partial coverage only. Do not stretch them to fill long scenes or claim any scene is complete.
 
@@ -71,11 +71,11 @@ Until VideoExpress provides official API documentation and support confirms the 
 
 ## 6. Current handoff
 
-- **Rabbit:** generate the 10-second Wolf-knocking shot next. Use `wolf-character-reference-001`; add an established rabbit-cottage exterior still as a second reference if supported. Keep the door closed and show three distinct knocks. The new clip review gate is in `projects/the-clever-little-rabbits/visual-prompts.md`. Continue in strict order with rabbit reaction, Wolf imitation, and refusal. No clips for those beats have been received as of 2026-11-28.
+- **Rabbit:** generate the 10-second Wolf-knocking shot next. Use `wolf-character-reference-001`; add an established rabbit-cottage exterior still as a second reference if supported. Keep the door closed and show three distinct knocks. The new clip review gate is in `projects/the-clever-little-rabbits/visual-prompts.md`. Continue in strict order with rabbit reaction, Wolf imitation, and refusal. No clips for those beats have been received as of 2026-11-29.
 - **Magpie:** begin character references and establishing-tree shot once the character design/canon is reconciled.
 - **Repository:** record every generated/reviewed asset in the manifest and production log; run validation after edits.
 - **QA baselines:** both projects now have `qa-report.json` linked from their manifests. Both reports are `incomplete`, pre-render only, with `full_watch_completed=false` and `approval.approved=false`.
-- **Validation:** the manifest validator checks character reference asset IDs against the asset registry. No new code/test changes were made in this audit; GitHub Actions push-run status is not confirmed here.
+- **Validation:** the manifest validator checks character reference asset IDs against the asset registry. Added a Magpie prompt/manifest alignment regression test; its GitHub Actions result is pending after the current push.
 
 
 ## 2026-11-27 handoff note
@@ -89,3 +89,12 @@ The Rabbit knock prompt now includes explicit VideoExpress setup and clip accept
 - Scene 2 also needs an explicit safety-instruction pickup before final assembly; its new prompt is in `visual-prompts.md`. Keep it on the backlog after the active Scene 3 knock/reaction/imitation/refusal sequence.
 - Magpie: nine planned scenes / 300 seconds, seven character designs, no generated reference images or footage. Approve character and two-nest location references before the establishing shot.
 - Both QA reports remain pre-render and incomplete. No final render, full watch, publication approval or upload is recorded.
+
+
+## 2026-11-29 handoff note
+- Pre-update live comparison: `feat/video-pipeline-foundation` is **104 commits ahead and 2 behind** `main`; it remains diverged. Do not merge or modify `main`.
+- Rabbit: no new MP4 or still reference is registered. Four partial videos and one approved Wolf image reference remain. Generate the 10-second Wolf knock next; do not mark Scene 3 complete from that clip alone.
+- Magpie: corrected a prompt/storyboard mismatch. The nine prompt headings now exactly match the nine manifest beats; four 5–9-second clips per scene sum to the target scene duration. A regression test protects this mapping.
+- Magpie still has no generated character references or footage. Generate/approve both mothers, both chick pairs, the eagle, and the two-nest tree reference before the establishing shot.
+- CI for the newly added Magpie prompt-alignment test is pending; verify the push-triggered Actions result before reporting it as passed.
+- Both QA reports remain pre-render and incomplete. No final render, full watch, publication approval, or upload is recorded.
