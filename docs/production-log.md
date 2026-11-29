@@ -109,5 +109,5 @@ Generate the **10-second Wolf knocks at the cottage door** clip in VideoExpress 
 - The command defaults to dry-run. An explicit --write is required to persist changes; the candidate is validated against the project schema and existing cross-reference checks, then atomically replaced only if the source manifest checksum is unchanged.
 - Assets remain pending_review. The tool never approves a clip, changes scene status, uploads media, or invokes a generation provider. Duplicate IDs/checksums and unknown scene IDs are rejected by default.
 - Added tests/test_register_asset.py and docs/media-ingestion.md; README now links to the intake guide.
-- The test suite has not yet been read back from the post-commit GitHub Actions run; CI status must be verified before claiming success.
+- GitHub Actions run [#129](https://github.com/adstorybook/videoexpress/actions/runs/46242874341) for commit 9c7214193143ca13a7a66e251e6c7c2132504586 completed successfully: all 22 unit tests passed and both project-manifest validations passed.
 - No production media, credentials, or API keys were added to Git. No VideoExpress/Runway credits were spent; no merge, deployment, or publishing occurred.
