@@ -1,8 +1,8 @@
 {
-  "report_id": "mother-magpie-pre-render-baseline-2026-11-28",
+  "report_id": "mother-magpie-pre-render-baseline-2026-11-29",
   "project_id": "mother-magpie",
   "render_id": "not-rendered-yet",
-  "created_at": "2026-11-28T08:45:09Z",
+  "created_at": "2026-11-29T08:11:00Z",
   "reviewer": "Production tracker audit",
   "checks": [
     {
@@ -15,21 +15,28 @@
     {
       "check_id": "scene_order_and_coverage",
       "result": "pass",
-      "notes": "Nine scenes are present in order and all planned scene durations sum to the five-minute target. No generated scene coverage is registered.",
+      "notes": "Nine storyboard scenes remain in order and planned durations sum to 300 seconds. Prompt headings and per-scene clip durations now align exactly with the manifest. No generated scene footage is registered.",
       "timecode": null,
       "evidence_ref": "projects/mother-magpie/storyboard.json"
     },
     {
+      "check_id": "prompt_manifest_alignment",
+      "result": "pass",
+      "notes": "All nine prompt headings exactly match the manifest scene beats. Each scene has four 5–10-second clip prompts whose durations sum to the scene target; the nine scene totals equal 300 seconds. Cross-checked during this audit; a regression test now protects the mapping.",
+      "timecode": null,
+      "evidence_ref": "projects/mother-magpie/visual-prompts.md"
+    },
+    {
       "check_id": "character_reference_coverage",
       "result": "warning",
-      "notes": "Seven character designs and the two-nest layout are documented in the prompt pack, but no approved reference-image assets are registered. Reference images remain the immediate blocker.",
+      "notes": "Seven character designs and the two-nest layout remain documented, but no approved reference-image assets are registered as of the 2026-11-29 audit. Generate and approve the two mothers, both chick pairs, eagle, and tree/nest layout before footage.",
       "timecode": null,
       "evidence_ref": "projects/mother-magpie/visual-prompts.md"
     },
     {
       "check_id": "asset_inventory",
       "result": "warning",
-      "notes": "No generated character-reference images or video clips are registered as of the 2026-11-28 audit. The seven character designs and two-nest layout remain prompt-only; generate and approve these references before starting scene footage.",
+      "notes": "No generated character-reference images or video clips are registered as of the 2026-11-29 audit. The six reference subjects/groups remain prompt-only; no VideoExpress generation was initiated in this run.",
       "timecode": null,
       "evidence_ref": "projects/mother-magpie/project.json"
     },
