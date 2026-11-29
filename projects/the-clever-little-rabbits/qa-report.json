@@ -1,8 +1,8 @@
 {
-  "report_id": "rabbits-pre-render-baseline-2026-11-28",
+  "report_id": "rabbits-pre-render-baseline-2026-11-29",
   "project_id": "clever-little-rabbits",
   "render_id": "not-rendered-yet",
-  "created_at": "2026-11-28T08:45:09Z",
+  "created_at": "2026-11-29T08:11:00Z",
   "reviewer": "Production tracker audit",
   "checks": [
     {
@@ -15,7 +15,7 @@
     {
       "check_id": "asset_inventory",
       "result": "pass",
-      "notes": "Four partial user-generated video clips and one approved Wolf character reference remain registered. The opening reference is 6.04 seconds, 1920x1080, 16:9 and explicitly partial Scene 1 coverage. No new Wolf-knock or later sequence clip was received in this audit.",
+      "notes": "Four partial user-generated video clips and one approved Wolf character reference remain registered as of the 2026-11-29 audit. No new Wolf-knock or later sequence clip was received and registered. The opening reference remains 6.04 seconds, 1920x1080, 16:9 and partial Scene 1 coverage.",
       "timecode": null,
       "evidence_ref": "projects/the-clever-little-rabbits/project.json"
     },
@@ -29,14 +29,14 @@
     {
       "check_id": "next_shot_readiness",
       "result": "warning",
-      "notes": "The 10-second Wolf-knock prompt and UI settings are documented. The clip has not been uploaded or reviewed. Acceptance requires exact Wolf reference continuity, recognizable rabbit-cottage exterior, three visible knocks, a closed door, no extra characters/text, and inspection of actual file metadata. Approval of this shot would still be partial Scene 3 coverage.",
+      "notes": "The 10-second Wolf-knock prompt and UI settings are documented, but no new clip has been received or registered. Acceptance requires exact Wolf reference continuity, recognizable rabbit-cottage exterior, three visible knocks, closed door, no extra characters/text, and actual-file metadata inspection. Approval would still be partial Scene 3 coverage.",
       "timecode": null,
       "evidence_ref": "projects/the-clever-little-rabbits/visual-prompts.md"
     },
     {
       "check_id": "scene_coverage",
       "result": "warning",
-      "notes": "Scenes 1–3 have partial coverage only. Scene 2 still needs a clear visual safety-instruction pickup before assembly. Scene 3 still needs the Wolf knock, rabbit reaction, imitation and refusal clips. No scene is complete.",
+      "notes": "Scenes 1–3 have partial coverage only. Scene 2 still needs a clear visual safety-instruction pickup before assembly. Scene 3 still needs the Wolf knock, rabbit reaction, imitation and refusal clips. No scene is complete; no new footage was registered in this audit.",
       "timecode": null,
       "evidence_ref": "projects/the-clever-little-rabbits/visual-prompts.md"
     },
