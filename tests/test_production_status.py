@@ -1,5 +1,6 @@
 import json
 import unittest
+from pathlib import Path
 
 from scripts.production_status import build_report, render_markdown
 
@@ -103,6 +104,22 @@ class ProductionStatusTests(unittest.TestCase):
         report = build_report(sample_project())
         decoded = json.loads(json.dumps(report))
         self.assertEqual(decoded["project_id"], "test-film")
+
+
+    def test_canonical_story_manifests_can_be_reported(self):
+        root = Path(__file__).resolve().parents[1]
+        for relative in (
+            "projects/the-clever-little-rabbits/project.json",
+            "projects/mother-magpie/project.json",
+        ):
+            project = json.loads((root / relative).read_text(encoding="utf-8"))
+            report = build_report(project)
+            self.assertEqual(report["summary"]["scene_count"], len(project["scenes"]))
+            self.assertAlmostEqual(
+                report["summary"]["planned_scene_seconds"],
+                project["settings"]["runtime_seconds"],
+                delta=1,
+            )
 
 
 if __name__ == "__main__":
