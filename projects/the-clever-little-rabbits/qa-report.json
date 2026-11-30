@@ -1,8 +1,8 @@
 {
-  "report_id": "rabbits-pre-render-baseline-2026-11-29",
+  "report_id": "rabbits-pre-render-baseline-2026-11-30",
   "project_id": "clever-little-rabbits",
   "render_id": "not-rendered-yet",
-  "created_at": "2026-11-29T08:11:00Z",
+  "created_at": "2026-11-30T08:31:00Z",
   "reviewer": "Production tracker audit",
   "checks": [
     {
@@ -15,7 +15,7 @@
     {
       "check_id": "asset_inventory",
       "result": "pass",
-      "notes": "Four partial user-generated video clips and one approved Wolf character reference remain registered as of the 2026-11-29 audit. No new Wolf-knock or later sequence clip was received and registered. The opening reference remains 6.04 seconds, 1920x1080, 16:9 and partial Scene 1 coverage.",
+      "notes": "Live manifest audit on 2026-11-30: four partial user-generated video clips and one approved Wolf character image reference remain registered. The opening reference is 6.041667 seconds, 1920x1080, 16:9 and partial Scene 1 coverage. The Rabbit-family opening is a video asset, not a still image; no Rabbit character stills are registered. No new Wolf-knock or later sequence clip was received or registered in this audit.",
       "timecode": null,
       "evidence_ref": "projects/the-clever-little-rabbits/project.json"
     },
@@ -29,28 +29,28 @@
     {
       "check_id": "next_shot_readiness",
       "result": "warning",
-      "notes": "The 10-second Wolf-knock prompt and UI settings are documented, but no new clip has been received or registered. Acceptance requires exact Wolf reference continuity, recognizable rabbit-cottage exterior, three visible knocks, closed door, no extra characters/text, and actual-file metadata inspection. Approval would still be partial Scene 3 coverage.",
+      "notes": "The 10-second Wolf-knock prompt and UI settings are documented. No new clip has been received or registered. Use wolf-character-reference-001 and, if supported, the final frame of rabbit-scene3-wolf-arrival-001 as the location anchor. Acceptance requires exact Wolf continuity, three visible knocks, closed door, no extra characters/text, and actual-file metadata inspection. Approval would still be partial Scene 3 coverage.",
       "timecode": null,
       "evidence_ref": "projects/the-clever-little-rabbits/visual-prompts.md"
     },
     {
       "check_id": "scene_coverage",
       "result": "warning",
-      "notes": "Scenes 1–3 have partial coverage only. Scene 2 still needs a clear visual safety-instruction pickup before assembly. Scene 3 still needs the Wolf knock, rabbit reaction, imitation and refusal clips. No scene is complete; no new footage was registered in this audit.",
+      "notes": "Scenes 1–3 have partial coverage only. Scene 2 still needs a clear visual safety-instruction pickup before assembly. Scene 3 still needs the Wolf knock, rabbit reaction, imitation and refusal clips. Scenes 4–10 have no registered assets. No new footage was registered in the 2026-11-30 audit.",
       "timecode": null,
       "evidence_ref": "projects/the-clever-little-rabbits/visual-prompts.md"
     },
     {
       "check_id": "character_continuity",
-      "result": "pass",
-      "notes": "Wolf appearance matches the approved blue-violet fur, brown floppy hat and green outfit reference. Rabbit character references still need to be captured/locked as image assets.",
+      "result": "warning",
+      "notes": "Wolf appearance has an approved image reference (blue-violet fur, brown floppy hat and green outfit). The Rabbit-family opening is an approved video visual reference, but no Rabbit character still-image assets are registered. For interior reaction/pickup shots, use the opening clip if video references are supported; otherwise capture/export a still and register it before treating it as an approved image reference.",
       "timecode": null,
       "evidence_ref": "projects/the-clever-little-rabbits/project.json"
     },
     {
       "check_id": "location_continuity",
       "result": "warning",
-      "notes": "Wolf-arrival cottage differs somewhat from earlier rabbit-cottage shots. Use an established cottage exterior still as an additional reference for the next door shot.",
+      "notes": "The Wolf-arrival cottage differs somewhat from earlier family shots. For the immediate Wolf-knock continuation, anchor to a still from the final seconds of rabbit-scene3-wolf-arrival-001 (or the clip itself if supported) so the cottage does not change between arrival and knocking. Keep the earlier-versus-arrival mismatch open for later review; do not substitute an unrelated cottage image.",
       "timecode": null,
       "evidence_ref": "projects/the-clever-little-rabbits/visual-prompts.md"
     },
