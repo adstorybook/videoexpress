@@ -71,7 +71,7 @@ Until VideoExpress provides official API documentation and support confirms the 
 
 ## 6. Current handoff
 
-- **Rabbit:** generate the 10-second Wolf-knocking shot next. Use `wolf-character-reference-001`; add an established rabbit-cottage exterior still as a second reference if supported. Keep the door closed and show three distinct knocks. The new clip review gate is in `projects/the-clever-little-rabbits/visual-prompts.md`. Continue in strict order with rabbit reaction, Wolf imitation, and refusal. No clips for those beats have been received as of 2026-11-29.
+- **Rabbit:** generate the 10-second Wolf-knocking shot next. Use `wolf-character-reference-001`; for the second reference, prefer a still from the final seconds of `rabbit-scene3-wolf-arrival-001` (or that clip itself if video references are supported) so the knock matches the cottage immediately preceding it. The arrival cottage differs somewhat from earlier family shots; keep that mismatch flagged rather than switching cottages mid-sequence. The approved Rabbit-family opening is a video reference, not a registered still; capture a still from it if image-only reference is required. Keep the door closed and show three distinct knocks. The new clip review gate is in `projects/the-clever-little-rabbits/visual-prompts.md`. Continue in strict order with rabbit reaction, Wolf imitation, and refusal. No clips for those beats have been received as of 2026-11-30.
 - **Magpie:** begin character references and establishing-tree shot once the character design/canon is reconciled.
 - **Repository:** record every generated/reviewed asset in the manifest and production log; run validation after edits.
 - **QA baselines:** both projects now have `qa-report.json` linked from their manifests. Both reports are `incomplete`, pre-render only, with `full_watch_completed=false` and `approval.approved=false`.
@@ -119,3 +119,9 @@ The Rabbit knock prompt now includes explicit VideoExpress setup and clip accept
 - Runway is connected, but this workspace has image models only; video, speech, music and sound-effect models are unavailable, and no saved workflows exist. No credits were spent.
 - The FFprobe inspector and FFmpeg assembler remain in unmerged draft PR branches (#2 and #3); neither is in the active foundation branch. PR #3 depends on PR #2. No merge was attempted.
 - No new VideoExpress clip was received. The next Rabbit shot remains the 10-second Wolf knock, then rabbit reaction, Wolf imitation and refusal.
+
+
+## 2026-11-30 reference continuity clarification
+- Rabbit-family opening `rabbit-opening-clip-001` is a registered approved **video** visual reference (6.041667s, 1920×1080, 16:9), not an image asset. No Rabbit character still images are registered. Use the clip as a reference only if supported; otherwise capture/export a still before relying on an image-only reference slot.
+- For the next Wolf knock, use the last frame of `rabbit-scene3-wolf-arrival-001` as the immediate cottage/location anchor if a second reference is supported. This preserves the Scene 3 cut; the difference from earlier family-cottage shots remains an open QA warning.
+- Live inventory remains four partial Rabbit videos plus one approved Wolf image reference; Mother Magpie has zero registered assets and seven character-reference gaps. No new media was received in this audit.
