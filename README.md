@@ -23,20 +23,20 @@ After exporting media from VideoExpress, inspect and register it with the safe l
 
 To see the current registered inventory without changing project files:
 
-\`\`\`bash
+```bash
 python scripts/production_status.py projects/the-clever-little-rabbits/project.json
 python scripts/production_status.py projects/mother-magpie/project.json
-\`\`\`
+```
 
 ## Validation
 Python 3.12+:
 
-\`\`\`bash
+```bash
 python -m pip install -r requirements.txt
 python scripts/validate_project.py projects/the-clever-little-rabbits/project.json
 python scripts/validate_project.py projects/mother-magpie/project.json
 python -m unittest discover -s tests -v
-\`\`\`
+```
 
 GitHub Actions validates manifests and tests on pushes to the development branch and pull requests to main.
 

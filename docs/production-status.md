@@ -6,11 +6,11 @@ Use scripts/production_status.py to audit a project's registered scenes, assets,
 
 From the repository root:
 
-\`\`\`bash
+```bash
 python scripts/production_status.py projects/the-clever-little-rabbits/project.json
 python scripts/production_status.py projects/mother-magpie/project.json
 python scripts/production_status.py projects/the-clever-little-rabbits/project.json --format json
-\`\`\`
+```
 
 No third-party dependency or FFmpeg installation is required.
 
