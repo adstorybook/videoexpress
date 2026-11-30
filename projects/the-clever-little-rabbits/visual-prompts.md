@@ -13,6 +13,11 @@ Family-friendly cinematic 3D storybook animation, soft fluffy fur, expressive ey
 - Wolf: large blue-violet furry wolf, brown floppy hat, green outfit, expressive but comically sly; keep his silhouette, hat, clothing, and fur color identical.
 - Cottage: cozy small timber cottage, rounded wooden door, meadow flowers; consistent interior and exterior geography.
 
+## Reference-source truth (audited 2026-11-30)
+- The approved Rabbit-family opening asset `rabbit-opening-clip-001` is a **video clip** (6.041667 seconds, 1920×1080, 16:9), not a registered still image. No individual Rabbit character image references are registered in the manifest.
+- For Rabbit interior shots, use that opening clip as a reference only if VideoExpress accepts video references. If the editor accepts images only, capture/export a still frame from the clip and load that still. Until such a still is registered, do not describe a separate approved “three-rabbit reference” image as already available.
+- The only registered approved character image reference is `wolf-character-reference-001`. Keep this distinction explicit in prompts and QA records.
+
 ## Scene prompts (visual clips; narration is in script.md)
 1. **Cozy rabbit home (30s):** Establishing wide of flower meadow and cottage, push in through window to mother and three white rabbit siblings sharing carrots, playing gently; show each outfit clearly, sunlight and birds.
 2. **Mother goes out (30s):** Build as five short shots using the saved opening image as the character reference: (A) 6s medium shot, Mother Rabbit crouches at the children's eye level and gently reminds them to stay inside and never open the door to a stranger; (B) 6s close shot, all three children listen seriously, their outfit colors and faces unchanged; (C) 6s warm group hug, mother embraces each child; (D) 6s medium-wide from cottage doorway, mother steps outside and walks down the flower path, door closes; (E) 6s inside looking toward the window, three children wave as mother walks away, then turn back indoors. Keep cottage layout, morning light, character sizes and outfits consistent. No new characters, no text, no cut to unrelated locations. Generate each short clip separately, using the saved rabbit-family reference image and consistent-character option where available.
@@ -51,13 +56,13 @@ Cinematic 3D animated children's story. The same blue-violet furry wolf wearing 
 4. Rabbits refuse (pending; prompt shared). Generate and review each in order to preserve cause-and-effect.
 
 ## After the knock — Rabbits hear it (10 seconds)
-Use the three-rabbit reference. Inside the cozy cottage, the three white rabbit siblings hear three knocks from the closed front door. They stop what they are doing, turn their ears toward the door, exchange surprised and cautious looks, and move close together. The rabbit in red-orange steps slightly forward; yellow looks worried; green raises a paw to signal quiet. Medium interior shot, warm cottage lighting, gentle suspense, family-friendly animation. Preserve the exact three rabbit designs and red-orange, yellow, green outfits. The door stays closed; no wolf visible; no text or subtitles.
+Use a still captured from the approved Rabbit-family opening clip as the Rabbit-group image reference (or the clip itself only if VideoExpress accepts video references); no separate Rabbit still is currently registered. Inside the cozy cottage, the three white rabbit siblings hear three knocks from the closed front door. They stop what they are doing, turn their ears toward the door, exchange surprised and cautious looks, and move close together. The rabbit in red-orange steps slightly forward; yellow looks worried; green raises a paw to signal quiet. Medium interior shot, warm cottage lighting, gentle suspense, family-friendly animation. Preserve the exact three rabbit designs and red-orange, yellow, green outfits. The door stays closed; no wolf visible; no text or subtitles.
 
 ## Wolf imitation — exterior (10 seconds)
-Use the approved wolf reference and, if possible, the cottage exterior frame. Outside the closed cottage door, the blue-violet wolf in the brown floppy hat and green clothes tries to imitate a sweet motherly voice. He straightens up, clears his throat, puts on an exaggerated gentle smile, and calls toward the door as if he is Mother Rabbit. His fake sweetness slips into a sly impatient expression as he waits. Medium shot; same door and path; playful suspense, not scary. Keep exact character continuity. No text, no subtitles, no other characters visible.
+Use the approved Wolf reference and a still from the final seconds of `rabbit-scene3-wolf-arrival-001` as the immediate location anchor (or the clip itself if video references are supported). Outside the closed cottage door, the blue-violet wolf in the brown floppy hat and green clothes tries to imitate a sweet motherly voice. He straightens up, clears his throat, puts on an exaggerated gentle smile, and calls toward the door as if he is Mother Rabbit. His fake sweetness slips into a sly impatient expression as he waits. Medium shot; same door and path; playful suspense, not scary. Keep exact character continuity. No text, no subtitles, no other characters visible.
 
 ## Rabbit refusal — interior (10 seconds)
-Use the three-rabbit reference. The three little white rabbits hear the wolf's rough, growly voice through the closed door. They exchange knowing looks, shake their heads, whisper that it does not sound like their mother, and hold the door shut together. One rabbit points toward the door while another gently signals the others to stay back. Medium interior shot, warm lighting, gentle suspense, teamwork, family-friendly. Keep exact outfits (red-orange, yellow, green), no door opening, no wolf visible, no text/subtitles.
+Use a still captured from the approved Rabbit-family opening clip as the Rabbit-group image reference (or the clip itself only if VideoExpress accepts video references); no separate Rabbit still is currently registered. The three little white rabbits hear the wolf's rough, growly voice through the closed door. They exchange knowing looks, shake their heads, whisper that it does not sound like their mother, and hold the door shut together. One rabbit points toward the door while another gently signals the others to stay back. Medium interior shot, warm lighting, gentle suspense, teamwork, family-friendly. Keep exact outfits (red-orange, yellow, green), no door opening, no wolf visible, no text/subtitles.
 
 **Assembly reminder:** Each 10-second clip is coverage, not a full scene. Add narration/audio separately in the edit and use cutaways/reaction shots to reach the storyboard timing without stretching or looping visibly.
 
@@ -71,7 +76,7 @@ A clip is not a completed scene. Keep every newly generated 5–10 second shot i
 **VideoExpress UI setup**
 - Create a video clip (not a still image); set manual duration to 10 seconds.
 - Image Type: 3D; Consistent Character: ON; use `wolf-character-reference-001`.
-- If a second reference slot is available, use a still from the approved rabbit-cottage exterior. Do not substitute a different cottage image.
+- If a second reference slot is available, use a still from the final seconds of `rabbit-scene3-wolf-arrival-001` (or the clip itself if VideoExpress accepts video references). This anchors the knock to the cottage the Wolf has just approached. The arrival cottage differs somewhat from earlier family shots; do not switch to a different cottage mid-Scene 3. Keep the earlier-versus-arrival cottage mismatch flagged for later review.
 - Target 1920×1080, 16:9 and 24 fps where the editor exposes those controls. Record the actual exported metadata rather than assuming the requested settings were honored.
 - Keep Public Gallery OFF. Do not add generated dialogue as a dependency; narration and sound are handled in editing.
 
@@ -94,10 +99,14 @@ This is a missing visual coverage beat, not a replacement for the existing hug o
 Cinematic family-friendly 3D storybook animation inside the same cozy wooden rabbit cottage. Mother Rabbit, the same adult white rabbit in her blue puff-sleeve dress and cream apron, crouches to the children's eye level beside the closed front door. She gently points to the door and clearly explains that the three little white rabbits must stay safely inside and must never open the door to anyone while she is away. The three siblings in their exact red-orange, yellow and green outfits listen carefully and each nods. Mother gives them a reassuring smile before the shot ends. Medium interior shot, warm morning light, soft fluffy fur, expressive eyes, calm protective mood, polished animated-film quality. Preserve the approved character designs, outfit colors, cottage interior and door geography. The door remains closed; no wolf or extra character appears. No generated text, subtitles, logos or watermark.
 
 **Reference and review**
-- Use the approved rabbit-family opening reference and the clearest available mother/rabbit group reference; keep the mother blue dress/cream apron and sibling outfit colors unchanged.
+- Use the approved Rabbit-family opening clip as the source continuity reference; if VideoExpress requires a still image, capture/export a frame from that clip. Keep the mother blue dress/cream apron and sibling outfit colors unchanged. Do not assume a separate Rabbit still is already registered.
 - Accept only if the mother visibly communicates the stay-inside / do-not-open-to-strangers rule and all three children visibly listen.
 - Keep as partial Scene 2 coverage. Do not mark Scene 2 complete until its coverage is assembled to 30 seconds and reviewed with narration.
 
 
 ### 2026-11-29 next-shot handoff
 No new Rabbit MP4 or still reference has been received and registered since the 2026-11-28 inventory. The next user-generated shot remains the 10-second Wolf knocking at the closed cottage door. Use the approved Wolf reference and, if VideoExpress supports a second reference, the established cottage exterior still. Inspect the uploaded MP4's actual duration, resolution, frame rate, character design, three visible knocks, and door/location continuity before approval. Even if accepted, this is partial Scene 3 coverage only.
+
+
+### 2026-11-30 continuity handoff
+The immediate Scene 3 location anchor for the Wolf-knocking shot is the final seconds of the existing Wolf-arrival clip, not an unrelated cottage image. The earlier cottage mismatch remains a QA warning for later correction. For Rabbit reaction shots, the opening family asset is a video reference; capture a still only if the VideoExpress UI requires an image reference. No new clip or Rabbit still was registered in this audit.
