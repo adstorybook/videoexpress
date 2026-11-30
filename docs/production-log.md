@@ -111,3 +111,15 @@ Generate the **10-second Wolf knocks at the cottage door** clip in VideoExpress 
 - Added tests/test_register_asset.py and docs/media-ingestion.md; README now links to the intake guide.
 - GitHub Actions run [#129](https://github.com/adstorybook/videoexpress/actions/runs/46242874341) for commit 9c7214193143ca13a7a66e251e6c7c2132504586 completed successfully: all 22 unit tests passed and both project-manifest validations passed.
 - No production media, credentials, or API keys were added to Git. No VideoExpress/Runway credits were spent; no merge, deployment, or publishing occurred.
+
+
+## 2026-11-30 — Read-only production inventory report
+- Re-audited the live foundation branch, project manifests, visual prompt packs, media-intake tool, CI workflow, and open draft pull requests. The pre-update comparison with main was 117 commits ahead and 2 behind; the branch remains diverged. No merge or main-branch write was performed.
+- Added scripts/production_status.py, a read-only Markdown/JSON report for project runtime targets, scene status, linked assets, partial visual assets, character-reference gaps, missing references, duplicate IDs, and planned-runtime mismatches. It never changes manifests, approves media, or treats clip duration as proof of scene completion.
+- Added tests/test_production_status.py and docs/production-status.md; updated README with the report command.
+- GitHub Actions run [#46381043133](https://github.com/adstorybook/videoexpress/actions/runs/46381043133) succeeded on commit 853eb3de897da755b149fe934c394fab8cbebea8: all 30 unit tests passed and both canonical project manifests passed validation.
+- Live inventory: Rabbit has five registered assets (four partial video clips and one approved Wolf image reference); Scenes 1–3 contain partial visual assets and Scenes 4–10 have no registered assets. Mother Magpie has zero registered assets, nine planned scenes totaling 300 seconds, and seven character-reference gaps.
+- Rabbit's next production shot remains the 10-second Wolf knock at the closed cottage door, followed by the rabbit reaction, Wolf imitation, and refusal beats. No new VideoExpress media was received or registered in this audit.
+- Runway is authenticated. Image models are available, but no video, speech, music, or sound-effect models are enabled in the connected workspace; no saved workflows were found. No generation credits were spent.
+- Repository tree verification found that the FFprobe inspector (PR #2) and FFmpeg assembler (PR #3) remain in separate, unmerged draft branches; they are not present on the foundation branch. PR #3 is stacked on PR #2, while PR #2 currently reports non-mergeable. Do not treat those utilities as available in the foundation branch until the PR dependency is deliberately reconciled.
+- The VideoExpress browser editor was not controllable from this automation context. No generation, final render, upload, publishing, deployment, or merge occurred. No credentials or media binaries were added to Git.

@@ -1,6 +1,6 @@
 # Start here — VideoExpress production reset and audit
 
-**Audited:** 2026-11-29  
+**Audited:** 2026-11-30  
 **Active development branch:** `feat/video-pipeline-foundation`  
 **Repository:** https://github.com/adstorybook/videoexpress  
 **Channel:** TheStorybook_ad
@@ -11,7 +11,7 @@ This is the current source of truth for restarting the production workflow from 
 
 - The foundation branch contains story manifests, scripts, storyboards, scene prompts, schemas, validation, tests, workflow documentation, and GitHub Actions.
 - The validator and regression suite were extended on 2026-11-25. The latest branch-head push validation for commit `61333cae3b7bef9e5587192b85434e0a2cb06e9f` completed successfully on 2026-11-29 ([run #128](https://github.com/adstorybook/videoexpress/actions/runs/46241703392)). Read back later runs before claiming their CI status.
-- **Branch safety:** the development branch is diverged from `main` (the 2026-11-29 pre-update comparison showed 104 commits ahead and 2 behind; today's audit commits increase the ahead count). The two main-only commits add separate Hare-and-Tortoise workflow notes and a future five-story series handler; these are not part of the current two-film scope. Do not merge or cherry-pick without explicit approval.
+- **Branch safety:** the development branch is diverged from `main` (the 2026-11-29 pre-update comparison showed 117 commits ahead and 2 behind; today's audit commits increase the ahead count). The two main-only commits add separate Hare-and-Tortoise workflow notes and a future five-story series handler; these are not part of the current two-film scope. Do not merge or cherry-pick without explicit approval.
 - VideoExpress 3.5 is available through the signed-in browser editor. A field labelled API key is not proof of a documented API; the API integration remains unverified.
 - The original scanned story PDF is not currently available in the Library search. Existing GitHub scripts were previously source-checked; if exact source re-verification is needed, re-upload the PDF.
 - A separate user workflow document contains expanded 14-scene retellings and character names (e.g. Mama Hazel/Pip/Clover/Nutmeg/Grizzle and Mama Nell/Tilly/Dot/Dash/Pebble/Button). It differs from the GitHub drafts' scene counts and some character descriptions. **Do not silently mix these versions.** The GitHub source-checked drafts remain the working canon until the user approves a reconciliation.
@@ -107,3 +107,15 @@ The Rabbit knock prompt now includes explicit VideoExpress setup and clip accept
 - Rabbit remains blocked on the 10-second Wolf-knocking clip; no new MP4 was received in this run. The next scene sequence remains knock → rabbit reaction → Wolf imitation → rabbit refusal.
 - Mother Magpie remains at reference-image preparation; no generated assets are registered. Runway is authenticated, but the connected workspace currently exposes image models only; video, speech, music, and sound-effect models are unavailable. No Runway generation was initiated.
 - The current VideoExpress browser editor could not be operated from this automation context. No VideoExpress credits were spent and no publishing occurred.
+
+
+## 2026-11-30 audit update
+- Added a read-only production inventory command:
+  - python scripts/production_status.py projects/the-clever-little-rabbits/project.json
+  - python scripts/production_status.py projects/mother-magpie/project.json
+- The report distinguishes registered video duration from actual scene coverage and surfaces missing scene assets and character-reference gaps. It does not change manifests or approvals.
+- Latest CI validation: [run #46381043133](https://github.com/adstorybook/videoexpress/actions/runs/46381043133) passed on commit 853eb3de897da755b149fe934c394fab8cbebea8 (30 tests plus both project-manifest validators).
+- Current inventory is unchanged: Rabbit has four partial videos and one approved Wolf reference; Magpie has no generated assets and seven character references still to create.
+- Runway is connected, but this workspace has image models only; video, speech, music and sound-effect models are unavailable, and no saved workflows exist. No credits were spent.
+- The FFprobe inspector and FFmpeg assembler remain in unmerged draft PR branches (#2 and #3); neither is in the active foundation branch. PR #3 depends on PR #2. No merge was attempted.
+- No new VideoExpress clip was received. The next Rabbit shot remains the 10-second Wolf knock, then rabbit reaction, Wolf imitation and refusal.
