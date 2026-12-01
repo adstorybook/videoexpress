@@ -27,7 +27,7 @@
   },
   "workflow": {
     "status": "script_draft",
-    "updated_at": "2026-11-29T08:11:00Z",
+    "updated_at": "2026-12-01T08:26:00Z",
     "history": [
       {
         "status": "idea",
@@ -64,6 +64,12 @@
         "at": "2026-11-29T08:11:00Z",
         "note": "2026-11-29 audit: no new Magpie reference images or video assets are registered. Reconciled all nine prompt headings to the exact manifest scene beats and split every 30/35-second scene into four 7–9-second clip prompts that sum to its target duration. Added a regression test for prompt/manifest alignment and clip-duration totals. Character and two-nest reference images remain the first user-generation milestone; no paid generation was initiated.",
         "actor": "assistant"
+      },
+      {
+        "status": "script_draft",
+        "at": "2026-12-01T08:26:00Z",
+        "actor": "assistant",
+        "note": "2026-12-01 live audit: nine storyboard scenes still total 300 seconds; no generated character-reference images or video clips are registered. All seven character reference gaps remain open. No generation was initiated and no project/scene status was advanced."
       }
     ]
   },
