@@ -1,6 +1,6 @@
 # Start here — VideoExpress production reset and audit
 
-**Audited:** 2026-11-30  
+**Audited:** 2026-12-01  
 **Active development branch:** `feat/video-pipeline-foundation`  
 **Repository:** https://github.com/adstorybook/videoexpress  
 **Channel:** TheStorybook_ad
@@ -125,3 +125,13 @@ The Rabbit knock prompt now includes explicit VideoExpress setup and clip accept
 - Rabbit-family opening `rabbit-opening-clip-001` is a registered approved **video** visual reference (6.041667s, 1920×1080, 16:9), not an image asset. No Rabbit character still images are registered. Use the clip as a reference only if supported; otherwise capture/export a still before relying on an image-only reference slot.
 - For the next Wolf knock, use the last frame of `rabbit-scene3-wolf-arrival-001` as the immediate cottage/location anchor if a second reference is supported. This preserves the Scene 3 cut; the difference from earlier family-cottage shots remains an open QA warning.
 - Live inventory remains four partial Rabbit videos plus one approved Wolf image reference; Mother Magpie has zero registered assets and seven character-reference gaps. No new media was received in this audit.
+
+
+## 2026-12-01 handoff note
+- Live comparison at audit start: `feat/video-pipeline-foundation` is **127 commits ahead and 2 behind** `main` (diverged). The checked branch head was `9a12df5f722afe554e47e4515d6d8a6c23f10855`; do not merge, cherry-pick, or modify `main`.
+- Live manifest audit: Rabbit has 10 planned scenes / 300 seconds, five registered assets (four partial videos plus one approved Wolf image), and four Rabbit character still-reference gaps. The approved opening is a 6.041667-second 1920×1080 16:9 **video** reference, not a still. Mother Magpie has nine planned scenes / 300 seconds, zero registered assets, and seven character-reference gaps.
+- Corrected stale Scene 2 wording that called the Rabbit-family opening a saved image. The prompt pack now consistently says it is a video; use it only if VideoExpress supports video references, otherwise capture/export and register a still before selecting an image-only reference slot.
+- Separated Scene 3 arrival from the dedicated knock pickup. The 10-second knock prompt now specifies 0–1.5s match-in, 1.5–5.5s exactly three visible knocks, 5.5–7.5s listening pause, and 7.5–10s reaction. Match the first frame to the final frame of the Wolf-arrival clip; keep the door closed and preserve the camera axis/cottage geography. Add three knock SFX in editing rather than relying on generated dialogue.
+- No new MP4/still was received or registered. Scene statuses and asset approvals were not advanced. No VideoExpress UI action or generation occurred; no credits were spent.
+- Latest verified code/test workflow remains run [#46381277091](https://github.com/adstorybook/videoexpress/actions/runs/46381277091) on commit `ceaafecdf271a6a2fa122bb09c9c5868ccae958a` (31 tests and both manifest validators passed). The later branch-head commit `9a12df5f722afe554e47e4515d6d8a6c23f10855` is a production-log-only commit; its combined status endpoint returned no status entries. Do not claim a fresh CI pass for the current head.
+- Current user action: generate the 10-second Wolf-knocking shot with the approved Wolf reference and, if supported, a still from the final frame of `rabbit-scene3-wolf-arrival-001`; upload the MP4 for metadata/frame review. Mother Magpie remains at character/location reference generation.
