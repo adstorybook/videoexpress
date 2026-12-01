@@ -9,6 +9,7 @@ GitHub is the versioned **production brain** for the VideoExpress workflow: stor
 - [Channel publishing, QA and feedback](docs/channel-publishing-and-feedback.md)
 - [Read-only production status report](docs/production-status.md) — scene, asset, and character-reference inventory
 - [Local media intake](docs/media-ingestion.md) — inspect and register exported clips and audio
+- [Copy-ready scene packets](docs/scene-packets.md) — compile canonical prompts, narration, character locks, and reference warnings
 
 ## Projects
 - [The Clever Little Rabbits](projects/the-clever-little-rabbits/) — source-checked 5-minute draft, 10-scene storyboard and partial generated assets.
@@ -28,6 +29,22 @@ python scripts/production_status.py projects/the-clever-little-rabbits/project.j
 python scripts/production_status.py projects/mother-magpie/project.json
 ```
 
+## Scene packet preparation
+
+Prepare the next Rabbit knock shot from the canonical manifest and prompt pack:
+
+```bash
+python scripts/prepare_scene.py projects/the-clever-little-rabbits/project.json scene-03 --shot-heading "Next clip — Wolf knocks (10 seconds)"
+```
+
+Prepare a full Magpie scene packet (including its short clip prompts):
+
+```bash
+python scripts/prepare_scene.py projects/mother-magpie/project.json scene-01
+```
+
+See [Copy-ready scene packets](docs/scene-packets.md) for JSON output and safe file export.
+
 ## Validation
 Python 3.12+:
 
@@ -38,7 +55,7 @@ python scripts/validate_project.py projects/mother-magpie/project.json
 python -m unittest discover -s tests -v
 ```
 
-GitHub Actions validates manifests and tests on pushes to the development branch and pull requests to main.
+GitHub Actions validates manifests and tests on pushes to `main` and `feat/**` branches, and pull requests targeting `main` or `feat/video-pipeline-foundation`.
 
 - [Project manifest schema](schemas/project.schema.json)
 - [Correction entry schema](schemas/correction.schema.json)

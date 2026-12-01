@@ -134,3 +134,11 @@ Generate the **10-second Wolf knocks at the cottage door** clip in VideoExpress 
 - Updated Rabbit and Magpie pre-render QA timestamps/inventory notes and refreshed the start-here handoff. No new MP4/still was received in this run; no VideoExpress UI generation was performed and no credits were spent.
 - Draft PR #2 (FFprobe render inspector) and PR #3 (FFmpeg assembly) remain open, separate from the foundation branch; PR #3 is stacked on PR #2. No merge or PR changes were made.
 - Current user action remains: generate the 10-second Wolf knock in VideoExpress with the approved Wolf reference and the Wolf-arrival clip's final frame as the second location reference if supported; upload the MP4 for metadata/frame review. No scene is complete, no final render exists, and no publication approval is recorded.
+
+
+## 2026-12-01 — Copy-ready scene packet helper
+- Added `scripts/prepare_scene.py` to compile canonical project settings, selected scene/shot prompt, character descriptions, registered reference assets/statuses, narration/dialogue source, continuity notes, and review warnings into Markdown or JSON.
+- Supports the Rabbit numbered prompt list, Rabbit's named shot queue (including the 10-second Wolf-knock prompt), and Magpie's numbered H3 scene prompt blocks with their multi-clip coverage prompts.
+- Added `tests/test_prepare_scene.py` with seven unit tests covering Rabbit scene/shot selection, reference approval and missing-reference warnings, narration/review-gate inclusion, invalid scene/heading rejection, and Magpie multi-clip prompt preservation. Local validation: 7/7 tests passed; Python bytecode compilation passed.
+- Added `docs/scene-packets.md`, README usage examples, and feature-branch CI triggers so the new feature branch and PR targeting the foundation branch run the repository's full tests and manifest validators.
+- No canonical manifest, storyboard, prompt pack, or script was changed. No provider call, generation credit, credential, or generated media was used. GitHub Actions verification is pending for the new branch head.

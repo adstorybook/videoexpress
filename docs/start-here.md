@@ -125,3 +125,10 @@ The Rabbit knock prompt now includes explicit VideoExpress setup and clip accept
 - Rabbit-family opening `rabbit-opening-clip-001` is a registered approved **video** visual reference (6.041667s, 1920×1080, 16:9), not an image asset. No Rabbit character still images are registered. Use the clip as a reference only if supported; otherwise capture/export a still before relying on an image-only reference slot.
 - For the next Wolf knock, use the last frame of `rabbit-scene3-wolf-arrival-001` as the immediate cottage/location anchor if a second reference is supported. This preserves the Scene 3 cut; the difference from earlier family-cottage shots remains an open QA warning.
 - Live inventory remains four partial Rabbit videos plus one approved Wolf image reference; Mother Magpie has zero registered assets and seven character-reference gaps. No new media was received in this audit.
+
+
+## 2026-12-01 — Copy-ready scene packet helper
+- Added `scripts/prepare_scene.py` on the separate `feat/scene-production-packets` branch. It compiles one canonical scene or named shot from the manifest, visual prompt pack, and script into Markdown or JSON; includes exact character descriptions, reference status, missing-reference warnings, narration/dialogue source, and a human review gate.
+- Rabbit shot usage: `python scripts/prepare_scene.py projects/the-clever-little-rabbits/project.json scene-03 --shot-heading "Next clip — Wolf knocks (10 seconds)"`. Magpie usage: `python scripts/prepare_scene.py projects/mother-magpie/project.json scene-01`.
+- The command is read-only, does not call a provider, does not spend credits, and refuses to overwrite an existing output file. Canonical GitHub manifests/scripts remain authoritative; alternate expanded retellings are not substituted.
+- This helper is intended to reduce copy/paste mistakes in VideoExpress 3.5; it does not generate media or mark scenes complete.
