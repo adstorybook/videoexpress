@@ -1,8 +1,8 @@
 {
-  "report_id": "rabbits-pre-render-baseline-2026-11-30",
+  "report_id": "rabbits-pre-render-baseline-2026-12-01",
   "project_id": "clever-little-rabbits",
   "render_id": "not-rendered-yet",
-  "created_at": "2026-11-30T08:31:00Z",
+  "created_at": "2026-12-01T08:26:00Z",
   "reviewer": "Production tracker audit",
   "checks": [
     {
@@ -15,7 +15,7 @@
     {
       "check_id": "asset_inventory",
       "result": "pass",
-      "notes": "Live manifest audit on 2026-11-30: four partial user-generated video clips and one approved Wolf character image reference remain registered. The opening reference is 6.041667 seconds, 1920x1080, 16:9 and partial Scene 1 coverage. The Rabbit-family opening is a video asset, not a still image; no Rabbit character stills are registered. No new Wolf-knock or later sequence clip was received or registered in this audit.",
+      "notes": "Live manifest audit on 2026-12-01: five assets remain registered—four partial user-generated video clips and one approved Wolf character image reference. The opening is a 6.041667-second 1920x1080 16:9 video reference, not a still. No Rabbit character still images and no new knock/reaction/imitation/refusal clips are registered.",
       "timecode": null,
       "evidence_ref": "projects/the-clever-little-rabbits/project.json"
     },
@@ -29,14 +29,14 @@
     {
       "check_id": "next_shot_readiness",
       "result": "warning",
-      "notes": "The 10-second Wolf-knock prompt and UI settings are documented. No new clip has been received or registered. Use wolf-character-reference-001 and, if supported, the final frame of rabbit-scene3-wolf-arrival-001 as the location anchor. Acceptance requires exact Wolf continuity, three visible knocks, closed door, no extra characters/text, and actual-file metadata inspection. Approval would still be partial Scene 3 coverage.",
+      "notes": "The 10-second Wolf-knock prompt now has four time-coded action beats, a first-frame match to the final frame of rabbit-scene3-wolf-arrival-001, a fixed camera/door axis, exactly three visible paw contacts, and explicit rejection criteria. No clip has been received. Use the approved Wolf image reference; use the Wolf-arrival final frame as the second location reference if supported. Approval would still be partial Scene 3 coverage.",
       "timecode": null,
       "evidence_ref": "projects/the-clever-little-rabbits/visual-prompts.md"
     },
     {
       "check_id": "scene_coverage",
       "result": "warning",
-      "notes": "Scenes 1–3 have partial coverage only. Scene 2 still needs a clear visual safety-instruction pickup before assembly. Scene 3 still needs the Wolf knock, rabbit reaction, imitation and refusal clips. Scenes 4–10 have no registered assets. No new footage was registered in the 2026-11-30 audit.",
+      "notes": "Scenes 1–3 have partial coverage only. Scene 2 still needs a clear visual safety-instruction pickup. Scene 3 still needs the dedicated three-knock shot, rabbit reaction, Wolf imitation, and refusal clips. Scenes 4–10 have no registered assets. No new footage was registered in the 2026-12-01 audit.",
       "timecode": null,
       "evidence_ref": "projects/the-clever-little-rabbits/visual-prompts.md"
     },
@@ -116,6 +116,13 @@
       "notes": "Final packaging has not been prepared.",
       "timecode": null,
       "evidence_ref": null
+    },
+    {
+      "check_id": "knock_shot_prompt_spec",
+      "result": "pass",
+      "notes": "Documentation-only check: the next 10-second pickup defines four time-coded beats, exactly three visible knocks, first-frame/location continuity, camera-axis constraints, separate knock-SFX handoff, and reject criteria. This does not indicate that footage exists or has passed review.",
+      "timecode": null,
+      "evidence_ref": "projects/the-clever-little-rabbits/visual-prompts.md"
     }
   ],
   "overall_status": "incomplete",
