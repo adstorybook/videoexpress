@@ -6,6 +6,10 @@ GitHub is the versioned **production brain** for the VideoExpress workflow: stor
 - [Production restart and current audit](docs/start-here.md) — current status and next actions
 - [Production brain architecture](docs/production-brain.md)
 - [Workflow foundation](docs/workflow-foundation.md)
+- [VideoExpress 3.5 operator guide](docs/videoexpress-3-5-operator-guide.md) — supported browser workflow for references, clips, voices, timeline, and export
+- [Local production toolchain](docs/production-toolchain.md) — export, register, assemble, inspect, and review
+- [Local video assembly](docs/video-assembly.md)
+- [Export inspection and QA report](docs/render-inspection.md)
 - [Channel publishing, QA and feedback](docs/channel-publishing-and-feedback.md)
 - [Read-only production status report](docs/production-status.md) — scene, asset, and character-reference inventory
 - [Local media intake](docs/media-ingestion.md) — inspect and register exported clips and audio
@@ -28,8 +32,15 @@ python scripts/production_status.py projects/the-clever-little-rabbits/project.j
 python scripts/production_status.py projects/mother-magpie/project.json
 ```
 
+## Local render toolchain
+
+The repository includes local FFmpeg assembly and FFprobe inspection utilities. They work on exported media; they do not call VideoExpress or Runway APIs and do not spend generation credits.
+
+See [Local production toolchain](docs/production-toolchain.md) for the safe end-to-end sequence. Generated video/audio files and render outputs should remain outside Git.
+
 ## Validation
-Python 3.12+:
+
+Python 3.12+ and FFmpeg/FFprobe for media operations:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -38,13 +49,15 @@ python scripts/validate_project.py projects/mother-magpie/project.json
 python -m unittest discover -s tests -v
 ```
 
-GitHub Actions validates manifests and tests on pushes to the development branch and pull requests to main.
+GitHub Actions validates manifests and tests on pushes to feature branches and pull requests to main or the foundation branch.
 
 - [Project manifest schema](schemas/project.schema.json)
 - [Correction entry schema](schemas/correction.schema.json)
 - [QA report schema](schemas/qa-report.schema.json)
+- [Assembly plan schema](schemas/assembly-plan.schema.json)
 
 ## Scope and safety
-This repository is not yet a working web app or automatic VideoExpress renderer. VideoExpress API availability is unverified. Use the signed-in browser editor unless official API documentation/support confirms a supported integration. Store large media outside Git and reference them with metadata/checksums. Never commit credentials.
 
-The final video must be watched end-to-end and checked before approval. Publishing, visibility, or scheduling require explicit user approval and upload readback verification.
+This repository is not a web app or automatic VideoExpress renderer. VideoExpress API availability is unverified. Use the signed-in browser editor unless official API documentation/support confirms a supported integration. Store large media outside Git and reference them with metadata/checksums. Never commit credentials.
+
+The assembly utility creates a local linear draft only; transitions, captions, and visual effects should be completed in VideoExpress or an editor. The final video must be watched end-to-end and checked before approval. Publishing, visibility, or scheduling require explicit user approval and upload readback verification.

@@ -1,0 +1,16 @@
+# Local generated media and render outputs (keep outside Git)
+/media/
+/audio/
+/renders/
+/exports/
+/tmp/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
