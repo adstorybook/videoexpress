@@ -27,7 +27,7 @@
   },
   "workflow": {
     "status": "assets_generating",
-    "updated_at": "2026-11-29T08:11:00Z",
+    "updated_at": "2026-12-01T08:26:00Z",
     "history": [
       {
         "status": "idea",
@@ -100,6 +100,12 @@
         "at": "2026-11-29T08:11:00Z",
         "note": "2026-11-29 audit: no new Rabbit MP4 or still reference has been received and registered since the 2026-11-28 inventory. The tracked inventory remains four partial videos plus the approved Wolf image reference. The first family opening remains 6.041667 seconds, 1920x1080, 16:9 and partial Scene 1 coverage. Next user-generated shot remains the 10-second Wolf knocking at the closed cottage door; rabbit reaction, Wolf imitation, and refusal remain pending. No VideoExpress credits were spent.",
         "actor": "assistant"
+      },
+      {
+        "status": "assets_generating",
+        "at": "2026-12-01T08:26:00Z",
+        "actor": "assistant",
+        "note": "2026-12-01 live audit: no new VideoExpress MP4 or still was received or registered. Inventory remains four partial video clips plus one approved Wolf character image reference. The approved Rabbit-family opening is a 6.041667-second 1920x1080 16:9 video reference, not a registered still; Mother Rabbit and the three sibling still-reference IDs remain unregistered. Tightened Scene 3 knock prompt with a time-coded 10-second action, first-frame match to the Wolf-arrival clip, fixed camera/door geography, exactly three visible knocks, and explicit rejection criteria. Scene statuses and asset approvals were not changed."
       }
     ]
   },
