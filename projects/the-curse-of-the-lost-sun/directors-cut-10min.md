@@ -183,7 +183,7 @@ Explorer stopped, gaze fixed on the glint; camera and horizon locked for Clip 02
 ### CLIP 02 — A Mark Beneath the Sand
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; previous final frame as exact opening  
-**Incoming state:** Explorer kneels at the glint in the same dune; his right hand reaches toward the sand, obelisk remains distant behind him.  
+**Incoming state:** Explorer stopped, gaze fixed on the glint; camera and horizon locked for Clip 02.
 **Outgoing handoff:** The revealed sun engraving fills centre frame; explorer’s right hand rests at lower-left. Clip 03 starts on this exact layout.
 
 **IMAGE PROMPT — left field**
@@ -191,7 +191,7 @@ Explorer stopped, gaze fixed on the glint; camera and horizon locked for Clip 02
 [IMAGE: LOSTSUN_CLIP_02_A_MARK_BENEATH_THE_SAND]
 
 [SUBJECT]
-The same explorer kneeling beside the same half-buried stone, right hand poised beside a newly exposed circular sun engraving in the sand, obelisk distant in background, identical golden light and camera axis.
+Use the actual approved final-frame still from Clip 01 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -247,7 +247,7 @@ The revealed sun engraving fills centre frame; explorer’s right hand rests at 
 ### CLIP 03 — The Ancient Emblem
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer portrait; previous final frame as exact opening  
-**Incoming state:** The circular sun engraving remains centred; explorer’s face appears above it, studying the mark.  
+**Incoming state:** The revealed sun engraving fills centre frame; explorer’s right hand rests at lower-left
 **Outgoing handoff:** His gaze drops toward his satchel; glowing mark remains in lower frame. Clip 04 begins as he reaches into the satchel.
 
 **IMAGE PROMPT — left field**
@@ -255,7 +255,7 @@ The revealed sun engraving fills centre frame; explorer’s right hand rests at 
 [IMAGE: LOSTSUN_CLIP_03_THE_ANCIENT_EMBLEM]
 
 [SUBJECT]
-Close three-quarter portrait of the approved explorer crouched over a circular engraved sun symbol, one faint turquoise groove glowing, his exact face and burgundy scarf visible, desert softly blurred behind.
+Use the actual approved final-frame still from Clip 02 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -311,7 +311,7 @@ His gaze drops toward his satchel; glowing mark remains in lower frame. Clip 04 
 ### CLIP 04 — The Compass Heirloom
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; C1 Sun Compass  
-**Incoming state:** Explorer opens his worn leather satchel; the original golden Sun Compass rests inside, crystal unlit.  
+**Incoming state:** His gaze drops toward his satchel; glowing mark remains in lower frame
 **Outgoing handoff:** Compass held at chest height, crystal facing camera; Clip 05 opens on same hold.
 
 **IMAGE PROMPT — left field**
@@ -319,7 +319,7 @@ His gaze drops toward his satchel; glowing mark remains in lower frame. Clip 04 
 [IMAGE: LOSTSUN_CLIP_04_THE_COMPASS_HEIRLOOM]
 
 [SUBJECT]
-The approved explorer holds the exact approved golden-brass Sun Compass with engraved casing and turquoise centre crystal, crystal just beginning to glow, desert dune behind him.
+Use the actual approved final-frame still from Clip 03 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -375,7 +375,7 @@ Compass held at chest height, crystal facing camera; Clip 05 opens on same hold.
 ### CLIP 05 — A Needle Without North
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; C1 compass  
-**Incoming state:** Explorer holds the compass at chest height, same grip and orientation as Clip 04.  
+**Incoming state:** Compass held at chest height, crystal facing camera; Clip 05 opens on same hold.
 **Outgoing handoff:** Needle fixed east; compass remains level in his hands. Clip 06 begins with the explorer turning toward that direction.
 
 **IMAGE PROMPT — left field**
@@ -383,7 +383,7 @@ Compass held at chest height, crystal facing camera; Clip 05 opens on same hold.
 [IMAGE: LOSTSUN_CLIP_05_A_NEEDLE_WITHOUT_NORTH]
 
 [SUBJECT]
-Close view of the exact Sun Compass held level by the approved explorer, needle visibly pointing east, his profile and burgundy scarf behind it, warm desert light.
+Use the actual approved final-frame still from Clip 04 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -439,7 +439,7 @@ Needle fixed east; compass remains level in his hands. Clip 06 begins with the e
 ### CLIP 06 — The City Beneath the Dunes
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; previous final frame as exact opening  
-**Incoming state:** Explorer stands on the same dune, facing east; compass held low in his left hand.  
+**Incoming state:** Needle fixed east; compass remains level in his hands
 **Outgoing handoff:** Temple fills the horizon; explorer remains at lower centre, still facing it. Clip 07 opens on same vista.
 
 **IMAGE PROMPT — left field**
@@ -447,7 +447,7 @@ Needle fixed east; compass remains level in his hands. Clip 06 begins with the e
 [IMAGE: LOSTSUN_CLIP_06_THE_CITY_BENEATH_THE_DUNES]
 
 [SUBJECT]
-The approved explorer stands on a dune ridge holding the exact compass, enormous ancient sandstone temple complex emerging from the desert beyond, golden dawn, monumental scale.
+Use the actual approved final-frame still from Clip 05 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -503,7 +503,7 @@ Temple fills the horizon; explorer remains at lower centre, still facing it. Cli
 ### CLIP 07 — The First Warning
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; C1 compass  
-**Incoming state:** Explorer stands in foreground facing temple; compass in his left hand; wind moves scarf.  
+**Incoming state:** Temple fills the horizon; explorer remains at lower centre, still facing it
 **Outgoing handoff:** Explorer shields compass, eyes fixed on the darkening temple. Clip 08 starts with same pose and storm direction.
 
 **IMAGE PROMPT — left field**
@@ -511,7 +511,7 @@ Temple fills the horizon; explorer remains at lower centre, still facing it. Cli
 [IMAGE: LOSTSUN_CLIP_07_THE_FIRST_WARNING]
 
 [SUBJECT]
-Approved explorer in side profile on the dune, left hand holding exact Sun Compass, right hand beginning to shield it, temple under an approaching storm shadow.
+Use the actual approved final-frame still from Clip 06 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -567,7 +567,7 @@ Explorer shields compass, eyes fixed on the darkening temple. Clip 08 starts wit
 ### CLIP 08 — The Sandstorm
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; C1 compass  
-**Incoming state:** Explorer braces on the dune with compass protected in both hands; temple remains ahead through blowing sand.  
+**Incoming state:** Explorer shields compass, eyes fixed on the darkening temple
 **Outgoing handoff:** He faces the rock overhang, compass secured against chest. Clip 09 opens with overhang at same screen position.
 
 **IMAGE PROMPT — left field**
@@ -575,7 +575,7 @@ Explorer shields compass, eyes fixed on the darkening temple. Clip 08 starts wit
 [IMAGE: LOSTSUN_CLIP_08_THE_SANDSTORM]
 
 [SUBJECT]
-The same explorer bracing against a desert sandstorm, scarf lifted across his mouth, both hands protecting the exact golden compass, dark rock overhang visible at screen-left.
+Use the actual approved final-frame still from Clip 07 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -631,7 +631,7 @@ He faces the rock overhang, compass secured against chest. Clip 09 opens with ov
 ### CLIP 09 — Shelter in the Storm
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; previous final frame as exact opening  
-**Incoming state:** Explorer faces the rock overhang, compass held to chest; sandstorm blows from screen-right.  
+**Incoming state:** He faces the rock overhang, compass secured against chest
 **Outgoing handoff:** Explorer looks down at compass; storm remains visible through opening. Clip 10 starts on same seated pose.
 
 **IMAGE PROMPT — left field**
@@ -639,7 +639,7 @@ He faces the rock overhang, compass secured against chest. Clip 09 opens with ov
 [IMAGE: LOSTSUN_CLIP_09_SHELTER_IN_THE_STORM]
 
 [SUBJECT]
-The approved explorer crouched beneath a dark desert rock overhang, holding the exact compass, sandstorm sweeping past the opening, warm reflected light on his face.
+Use the actual approved final-frame still from Clip 08 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -695,7 +695,7 @@ Explorer looks down at compass; storm remains visible through opening. Clip 10 s
 ### CLIP 10 — The Promise
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; C1 compass  
-**Incoming state:** Explorer sits beneath overhang, looking down at compass; storm still moves beyond entrance.  
+**Incoming state:** Explorer looks down at compass; storm remains visible through opening
 **Outgoing handoff:** He stands facing the shelter exit with compass in right hand; Clip 11 begins as he steps out.
 
 **IMAGE PROMPT — left field**
@@ -703,7 +703,7 @@ Explorer looks down at compass; storm remains visible through opening. Clip 10 s
 [IMAGE: LOSTSUN_CLIP_10_THE_PROMISE]
 
 [SUBJECT]
-The approved explorer beneath the overhang examines the back of the exact golden compass, tiny sun engraving visible, determined expression, storm fading beyond.
+Use the actual approved final-frame still from Clip 09 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -763,7 +763,7 @@ He stands facing the shelter exit with compass in right hand; Clip 11 begins as 
 ### CLIP 11 — After the Storm
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; previous final frame as exact opening  
-**Incoming state:** Explorer stands at shelter exit, compass in right hand; storm has passed and temple is visible again.  
+**Incoming state:** He stands facing the shelter exit with compass in right hand; Clip 11 begins as he steps out.
 **Outgoing handoff:** Explorer walks screen-right toward temple; footprints lead from lower frame. Clip 12 continues the same direction.
 
 **IMAGE PROMPT — left field**
@@ -771,7 +771,7 @@ He stands facing the shelter exit with compass in right hand; Clip 11 begins as 
 [IMAGE: LOSTSUN_CLIP_11_AFTER_THE_STORM]
 
 [SUBJECT]
-The same explorer stepping out from the rock shelter into clear dawn, exact compass in right hand, temple visible in distance, fresh footprints in wet sand.
+Use the actual approved final-frame still from Clip 10 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -827,7 +827,7 @@ Explorer walks screen-right toward temple; footprints lead from lower frame. Cli
 ### CLIP 12 — The Long Approach
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; T1 temple entrance  
-**Incoming state:** Explorer walks screen-right across open sand toward the same temple; its monumental doorway is now larger.  
+**Incoming state:** Explorer walks screen-right toward temple; footprints lead from lower frame. Clip 12 continues the same direction.
 **Outgoing handoff:** Explorer's right boot rests on first stone step, facing upward toward doorway. Clip 13 opens on same foot placement.
 
 **IMAGE PROMPT — left field**
@@ -835,7 +835,7 @@ Explorer walks screen-right toward temple; footprints lead from lower frame. Cli
 [IMAGE: LOSTSUN_CLIP_12_THE_LONG_APPROACH]
 
 [SUBJECT]
-Approved explorer approaching the established sandstone temple entrance, first carved step directly before his right boot, same morning light and architecture.
+Use the actual approved final-frame still from Clip 11 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -891,7 +891,7 @@ Explorer's right boot rests on first stone step, facing upward toward doorway. C
 ### CLIP 13 — The Door of Kings
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; T1 temple entrance  
-**Incoming state:** Explorer stands at base of temple steps, right boot on first step, looking up at closed entrance.  
+**Incoming state:** Explorer's right boot rests on first stone step, facing upward toward doorway
 **Outgoing handoff:** Compass aligned visually beneath the lintel symbol; Clip 14 opens on same alignment.
 
 **IMAGE PROMPT — left field**
@@ -899,7 +899,7 @@ Explorer's right boot rests on first stone step, facing upward toward doorway. C
 [IMAGE: LOSTSUN_CLIP_13_THE_DOOR_OF_KINGS]
 
 [SUBJECT]
-The approved explorer on the temple steps, holding the exact compass up toward the matching sun engraving above the closed sandstone doors.
+Use the actual approved final-frame still from Clip 12 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -955,7 +955,7 @@ Compass aligned visually beneath the lintel symbol; Clip 14 opens on same alignm
 ### CLIP 14 — A Door That Remembers
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; C1 compass  
-**Incoming state:** Compass raised beneath the temple lintel symbol; explorer's face visible in three-quarter profile.  
+**Incoming state:** Compass aligned visually beneath the lintel symbol; Clip 14 opens on same alignment.
 **Outgoing handoff:** His palm remains on the door; turquoise line glows beneath it. Clip 15 starts with same hand contact.
 
 **IMAGE PROMPT — left field**
@@ -963,7 +963,7 @@ Compass aligned visually beneath the lintel symbol; Clip 14 opens on same alignm
 [IMAGE: LOSTSUN_CLIP_14_A_DOOR_THAT_REMEMBERS]
 
 [SUBJECT]
-Close three-quarter view of the approved explorer touching the closed sandstone temple door, exact compass glowing in other hand, matching sun symbol above.
+Use the actual approved final-frame still from Clip 13 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1019,7 +1019,7 @@ His palm remains on the door; turquoise line glows beneath it. Clip 15 starts wi
 ### CLIP 15 — The First Test
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; T1 temple entrance  
-**Incoming state:** Explorer's palm rests on the door; compass glows faintly in his other hand.  
+**Incoming state:** His palm remains on the door; turquoise line glows beneath it
 **Outgoing handoff:** Compass crystal points toward a floor engraving at his feet. Clip 16 begins on this downward direction.
 
 **IMAGE PROMPT — left field**
@@ -1027,7 +1027,7 @@ His palm remains on the door; turquoise line glows beneath it. Clip 15 starts wi
 [IMAGE: LOSTSUN_CLIP_15_THE_FIRST_TEST]
 
 [SUBJECT]
-The explorer at the temple threshold, one palm on sun carving, exact compass rotated crystal-down and aimed toward a matching floor engraving.
+Use the actual approved final-frame still from Clip 14 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1083,7 +1083,7 @@ Compass crystal points toward a floor engraving at his feet. Clip 16 begins on t
 ### CLIP 16 — The Hidden Floor
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; M1 mechanism  
-**Incoming state:** Explorer looks down at a circular floor engraving just inside threshold; compass aimed toward it.  
+**Incoming state:** Compass crystal points toward a floor engraving at his feet
 **Outgoing handoff:** The central socket is fully visible; explorer's hands frame it. Clip 17 opens on same overhead layout.
 
 **IMAGE PROMPT — left field**
@@ -1091,7 +1091,7 @@ Compass crystal points toward a floor engraving at his feet. Clip 16 begins on t
 [IMAGE: LOSTSUN_CLIP_16_THE_HIDDEN_FLOOR]
 
 [SUBJECT]
-Overhead view of the explorer kneeling beside the exact circular sandstone mechanism, central socket exposed, compass beside his right hand.
+Use the actual approved final-frame still from Clip 15 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1147,7 +1147,7 @@ The central socket is fully visible; explorer's hands frame it. Clip 17 opens on
 ### CLIP 17 — The Key Fits
 **Duration:** 10 seconds exactly requested  
 **References:** C1 compass; M1 mechanism  
-**Incoming state:** The circular socket is centred; exact compass lies beside explorer's right hand.  
+**Incoming state:** The central socket is fully visible; explorer's hands frame it
 **Outgoing handoff:** Compass seated flush, crystal centred. Clip 18 opens with same top-down composition.
 
 **IMAGE PROMPT — left field**
@@ -1155,7 +1155,7 @@ The central socket is fully visible; explorer's hands frame it. Clip 17 opens on
 [IMAGE: LOSTSUN_CLIP_17_THE_KEY_FITS]
 
 [SUBJECT]
-Exact golden Sun Compass fitted into the central socket of the ancient circular sandstone mechanism, engraved rings around it, no hands obscuring the crystal.
+Use the actual approved final-frame still from Clip 16 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1211,7 +1211,7 @@ Compass seated flush, crystal centred. Clip 18 opens with same top-down composit
 ### CLIP 18 — The Temple Opens
 **Duration:** 10 seconds exactly requested  
 **References:** C1 compass; M1 mechanism  
-**Incoming state:** Compass seated flush in socket; rings still.  
+**Incoming state:** Compass seated flush, crystal centred
 **Outgoing handoff:** Door has opened a narrow dark gap; compass remains fixed in mechanism. Clip 19 opens on same gap.
 
 **IMAGE PROMPT — left field**
@@ -1219,7 +1219,7 @@ Compass seated flush, crystal centred. Clip 18 opens with same top-down composit
 [IMAGE: LOSTSUN_CLIP_18_THE_TEMPLE_OPENS]
 
 [SUBJECT]
-Ancient mechanism glowing turquoise with exact compass seated centrally, concentric stone rings rotating, temple door opening a narrow dark gap behind.
+Use the actual approved final-frame still from Clip 17 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1275,7 +1275,7 @@ Door has opened a narrow dark gap; compass remains fixed in mechanism. Clip 19 o
 ### CLIP 19 — Beyond the Threshold
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; T1 temple entrance  
-**Incoming state:** The temple door stands partly open; explorer at threshold, compass now retrieved and in right hand.  
+**Incoming state:** Door has opened a narrow dark gap; compass remains fixed in mechanism
 **Outgoing handoff:** Explorer inside, facing a long dark corridor; doorway behind him. Clip 20 starts from same corridor axis.
 
 **IMAGE PROMPT — left field**
@@ -1283,7 +1283,7 @@ Door has opened a narrow dark gap; compass remains fixed in mechanism. Clip 19 o
 [IMAGE: LOSTSUN_CLIP_19_BEYOND_THE_THRESHOLD]
 
 [SUBJECT]
-The approved explorer just inside the opened temple doorway, exact compass in right hand, long dark sandstone corridor extending ahead.
+Use the actual approved final-frame still from Clip 18 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1339,7 +1339,7 @@ Explorer inside, facing a long dark corridor; doorway behind him. Clip 20 starts
 ### CLIP 20 — The First Hall
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; H1 chamber/location style  
-**Incoming state:** Explorer stands just inside corridor, doorway behind; corridor stretches forward.  
+**Incoming state:** Explorer inside, facing a long dark corridor; doorway behind him
 **Outgoing handoff:** Explorer stops at stairwell edge and looks down. Clip 21 begins with same position.
 
 **IMAGE PROMPT — left field**
@@ -1347,7 +1347,7 @@ Explorer inside, facing a long dark corridor; doorway behind him. Clip 20 starts
 [IMAGE: LOSTSUN_CLIP_20_THE_FIRST_HALL]
 
 [SUBJECT]
-Approved explorer at the edge of a descending sandstone stairwell inside the ancient temple, corridor behind, compass in right hand.
+Use the actual approved final-frame still from Clip 19 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1407,7 +1407,7 @@ Explorer stops at stairwell edge and looks down. Clip 21 begins with same positi
 ### CLIP 21 — The Descent
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; H1 chamber  
-**Incoming state:** Explorer stands at top of descending stairs, looking down into blue-green darkness.  
+**Incoming state:** Explorer stops at stairwell edge and looks down
 **Outgoing handoff:** Explorer reaches chamber floor, facing a vast underground room. Clip 22 opens in same orientation.
 
 **IMAGE PROMPT — left field**
@@ -1415,7 +1415,7 @@ Explorer stops at stairwell edge and looks down. Clip 21 begins with same positi
 [IMAGE: LOSTSUN_CLIP_21_THE_DESCENT]
 
 [SUBJECT]
-The approved explorer reaching the bottom of ancient sandstone stairs, turquoise-lit underground chamber opening ahead, exact compass in hand.
+Use the actual approved final-frame still from Clip 20 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1471,7 +1471,7 @@ Explorer reaches chamber floor, facing a vast underground room. Clip 22 opens in
 ### CLIP 22 — The Chamber Below
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; H1 chamber  
-**Incoming state:** Explorer stands at bottom of stairs, chamber ahead; turquoise pool and distant throne visible.  
+**Incoming state:** Explorer reaches chamber floor, facing a vast underground room
 **Outgoing handoff:** Explorer stops facing the throne; pool at screen-left. Clip 23 starts on same composition.
 
 **IMAGE PROMPT — left field**
@@ -1479,7 +1479,7 @@ Explorer reaches chamber floor, facing a vast underground room. Clip 22 opens in
 [IMAGE: LOSTSUN_CLIP_22_THE_CHAMBER_BELOW]
 
 [SUBJECT]
-The approved explorer inside the established underground chamber, turquoise pool at screen-left and monumental throne ahead, no guardian movement yet.
+Use the actual approved final-frame still from Clip 21 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1535,7 +1535,7 @@ Explorer stops facing the throne; pool at screen-left. Clip 23 starts on same co
 ### CLIP 23 — The Silent Throne
 **Duration:** 10 seconds exactly requested  
 **References:** G1 guardian; H1 chamber  
-**Incoming state:** The same throne is centred in the chamber; approved guardian sits completely motionless, staff beside its body.  
+**Incoming state:** Explorer stops facing the throne; pool at screen-left
 **Outgoing handoff:** Guardian finger remains lifted; rest of body still. Clip 24 opens on same hand.
 
 **IMAGE PROMPT — left field**
@@ -1543,7 +1543,7 @@ Explorer stops facing the throne; pool at screen-left. Clip 23 starts on same co
 [IMAGE: LOSTSUN_CLIP_23_THE_SILENT_THRONE]
 
 [SUBJECT]
-Approved guardian seated motionless on the same ancient throne, exact bronze-stone armour, pharaonic helmet, cyan visor unlit, turquoise crystal staff beside it.
+Use the actual approved final-frame still from Clip 22 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1599,7 +1599,7 @@ Guardian finger remains lifted; rest of body still. Clip 24 opens on same hand.
 ### CLIP 24 — A Light in the Dark
 **Duration:** 10 seconds exactly requested  
 **References:** G1 guardian; H1 chamber  
-**Incoming state:** Guardian's lifted finger and motionless torso; visor still dark.  
+**Incoming state:** Guardian finger remains lifted; rest of body still
 **Outgoing handoff:** Visor fully illuminated, guardian still seated. Clip 25 begins with same bright visor.
 
 **IMAGE PROMPT — left field**
@@ -1607,7 +1607,7 @@ Guardian finger remains lifted; rest of body still. Clip 24 opens on same hand.
 [IMAGE: LOSTSUN_CLIP_24_A_LIGHT_IN_THE_DARK]
 
 [SUBJECT]
-Close view of the exact approved guardian, turquoise energy reaching its helmet and horizontal cyan visor just igniting, same chamber background.
+Use the actual approved final-frame still from Clip 23 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1663,7 +1663,7 @@ Visor fully illuminated, guardian still seated. Clip 25 begins with same bright 
 ### CLIP 25 — The Keeper Rises
 **Duration:** 10 seconds exactly requested  
 **References:** G2 guardian; E2 explorer  
-**Incoming state:** Guardian sits with cyan visor glowing; explorer stands several metres away, lower in frame.  
+**Incoming state:** Visor fully illuminated, guardian still seated
 **Outgoing handoff:** Guardian upright facing explorer; staff grounded at its right side. Clip 26 begins same two-shot.
 
 **IMAGE PROMPT — left field**
@@ -1671,7 +1671,7 @@ Visor fully illuminated, guardian still seated. Clip 25 begins with same bright 
 [IMAGE: LOSTSUN_CLIP_25_THE_KEEPER_RISES]
 
 [SUBJECT]
-Exactly one approved explorer facing exactly one approved towering guardian in the underground chamber, guardian upright with staff grounded, cyan visor lit.
+Use the actual approved final-frame still from Clip 24 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1727,7 +1727,7 @@ Guardian upright facing explorer; staff grounded at its right side. Clip 26 begi
 ### CLIP 26 — The Wrong Accusation
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; G1 guardian  
-**Incoming state:** Explorer faces the upright guardian; both hold their positions from Clip 25.  
+**Incoming state:** Guardian upright facing explorer; staff grounded at its right side
 **Outgoing handoff:** Explorer's open hand remains raised; guardian looks at compass. Clip 27 begins on same sightline.
 
 **IMAGE PROMPT — left field**
@@ -1735,7 +1735,7 @@ Guardian upright facing explorer; staff grounded at its right side. Clip 26 begi
 [IMAGE: LOSTSUN_CLIP_26_THE_WRONG_ACCUSATION]
 
 [SUBJECT]
-The approved explorer holding the exact compass, one hand raised defensively, facing the approved guardian whose cyan visor is fixed on the compass.
+Use the actual approved final-frame still from Clip 25 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1791,7 +1791,7 @@ Explorer's open hand remains raised; guardian looks at compass. Clip 27 begins o
 ### CLIP 27 — The Staff Strikes Stone
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; G2 guardian  
-**Incoming state:** Guardian's visor fixed on compass; explorer's hand raised, chamber floor between them.  
+**Incoming state:** Explorer's open hand remains raised; guardian looks at compass
 **Outgoing handoff:** Dust ring expands toward explorer's boots; guardian remains between him and crack. Clip 28 starts with same dust ring.
 
 **IMAGE PROMPT — left field**
@@ -1799,7 +1799,7 @@ Explorer's open hand remains raised; guardian looks at compass. Clip 27 begins o
 [IMAGE: LOSTSUN_CLIP_27_THE_STAFF_STRIKES_STONE]
 
 [SUBJECT]
-Approved explorer and guardian in same positions, guardian's staff touching floor beside a narrow glowing crack, dust ring beginning to spread.
+Use the actual approved final-frame still from Clip 26 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1855,7 +1855,7 @@ Dust ring expands toward explorer's boots; guardian remains between him and crac
 ### CLIP 28 — The Darkness Stirs
 **Duration:** 10 seconds exactly requested  
 **References:** G1 guardian; H1 chamber  
-**Incoming state:** A narrow black crack glows across the chamber floor in front of guardian; turquoise pool behind.  
+**Incoming state:** Dust ring expands toward explorer's boots; guardian remains between him and crack
 **Outgoing handoff:** Guardian stands between shadow and explorer; shadow reaches toward guardian's feet. Clip 29 opens on same barrier.
 
 **IMAGE PROMPT — left field**
@@ -1863,7 +1863,7 @@ Dust ring expands toward explorer's boots; guardian remains between him and crac
 [IMAGE: LOSTSUN_CLIP_28_THE_DARKNESS_STIRS]
 
 [SUBJECT]
-Approved guardian with staff raised between a small creeping shadow mist and the explorer, same chamber and turquoise pool.
+Use the actual approved final-frame still from Clip 27 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1919,7 +1919,7 @@ Guardian stands between shadow and explorer; shadow reaches toward guardian's fe
 ### CLIP 29 — The Guardian Protects
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; G2 guardian  
-**Incoming state:** Guardian stands as shield, explorer behind at screen-left, shadow mist at its feet.  
+**Incoming state:** Guardian stands between shadow and explorer; shadow reaches toward guardian's feet
 **Outgoing handoff:** Crack dims; guardian's staff remains extended. Clip 30 begins with same staff position.
 
 **IMAGE PROMPT — left field**
@@ -1927,7 +1927,7 @@ Guardian stands between shadow and explorer; shadow reaches toward guardian's fe
 [IMAGE: LOSTSUN_CLIP_29_THE_GUARDIAN_PROTECTS]
 
 [SUBJECT]
-The approved guardian shielding the explorer with a turquoise arc from its staff, shadow mist recoiling toward a floor crack.
+Use the actual approved final-frame still from Clip 28 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -1983,7 +1983,7 @@ Crack dims; guardian's staff remains extended. Clip 30 begins with same staff po
 ### CLIP 30 — A Misunderstood Enemy
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; G1 guardian  
-**Incoming state:** The protective arc fades; guardian remains between explorer and dark crack.  
+**Incoming state:** Crack dims; guardian's staff remains extended
 **Outgoing handoff:** Explorer's hand fully lowered; guardian turns slightly toward him. Clip 31 begins same pose.
 
 **IMAGE PROMPT — left field**
@@ -1991,7 +1991,7 @@ Crack dims; guardian's staff remains extended. Clip 30 begins with same staff po
 [IMAGE: LOSTSUN_CLIP_30_A_MISUNDERSTOOD_ENEMY]
 
 [SUBJECT]
-The approved explorer with lowered hand looking toward the guardian, guardian turned slightly toward him, dim floor crack between them.
+Use the actual approved final-frame still from Clip 29 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2051,7 +2051,7 @@ Explorer's hand fully lowered; guardian turns slightly toward him. Clip 31 begin
 ### CLIP 31 — The Keeper's Vow
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; G1 guardian  
-**Incoming state:** Explorer stands calmer, guardian faces him; staff lowered but still held.  
+**Incoming state:** Explorer's hand fully lowered; guardian turns slightly toward him
 **Outgoing handoff:** Guardian points toward a carved mural at screen-right. Clip 32 starts on same pointing direction.
 
 **IMAGE PROMPT — left field**
@@ -2059,7 +2059,7 @@ Explorer's hand fully lowered; guardian turns slightly toward him. Clip 31 begin
 [IMAGE: LOSTSUN_CLIP_31_THE_KEEPER_S_VOW]
 
 [SUBJECT]
-Approved explorer and guardian in the chamber, guardian's staff lowered, free hand pointing toward an ancient wall mural at screen-right.
+Use the actual approved final-frame still from Clip 30 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2115,7 +2115,7 @@ Guardian points toward a carved mural at screen-right. Clip 32 starts on same po
 ### CLIP 32 — The Story in Stone
 **Duration:** 10 seconds exactly requested  
 **References:** H1 chamber mural; G1 guardian  
-**Incoming state:** Guardian's hand points toward the ancient mural; explorer stands at edge of frame.  
+**Incoming state:** Guardian points toward a carved mural at screen-right
 **Outgoing handoff:** Mural's sun and sealed dark symbol centred. Clip 33 opens on same carving.
 
 **IMAGE PROMPT — left field**
@@ -2123,7 +2123,7 @@ Guardian points toward a carved mural at screen-right. Clip 32 starts on same po
 [IMAGE: LOSTSUN_CLIP_32_THE_STORY_IN_STONE]
 
 [SUBJECT]
-Ancient sandstone mural in the underground chamber, one carved radiant sun above a circular sealed darkness symbol, guardian's stone finger beside the carving, no text.
+Use the actual approved final-frame still from Clip 31 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2179,7 +2179,7 @@ Mural's sun and sealed dark symbol centred. Clip 33 opens on same carving.
 ### CLIP 33 — Before the Darkness
 **Duration:** 10 seconds exactly requested  
 **References:** H1 mural; C1 compass  
-**Incoming state:** Carved sun and sealed darkness symbol fill frame; compass held just below the carving.  
+**Incoming state:** Mural's sun and sealed dark symbol centred
 **Outgoing handoff:** Compass and sun symbol aligned; Clip 34 opens with guardian beside them.
 
 **IMAGE PROMPT — left field**
@@ -2187,7 +2187,7 @@ Mural's sun and sealed dark symbol centred. Clip 33 opens on same carving.
 [IMAGE: LOSTSUN_CLIP_33_BEFORE_THE_DARKNESS]
 
 [SUBJECT]
-Exact golden Sun Compass beneath the carved sun symbol on the same ancient mural, turquoise crystal pulsing, matching engravings visible.
+Use the actual approved final-frame still from Clip 32 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2243,7 +2243,7 @@ Compass and sun symbol aligned; Clip 34 opens with guardian beside them.
 ### CLIP 34 — The Price of the Seal
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; G1 guardian  
-**Incoming state:** Explorer faces guardian, compass held close to chest; guardian stands beside mural.  
+**Incoming state:** Compass and sun symbol aligned; Clip 34 opens with guardian beside them.
 **Outgoing handoff:** Explorer turns toward the dark crack. Clip 35 begins with same turn.
 
 **IMAGE PROMPT — left field**
@@ -2251,7 +2251,7 @@ Compass and sun symbol aligned; Clip 34 opens with guardian beside them.
 [IMAGE: LOSTSUN_CLIP_34_THE_PRICE_OF_THE_SEAL]
 
 [SUBJECT]
-The approved explorer holding the exact compass and the approved guardian touching its chest emblem, both beside the ancient mural.
+Use the actual approved final-frame still from Clip 33 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2307,7 +2307,7 @@ Explorer turns toward the dark crack. Clip 35 begins with same turn.
 ### CLIP 35 — The Shadow Grows
 **Duration:** 10 seconds exactly requested  
 **References:** G1 guardian; H1 chamber  
-**Incoming state:** Guardian and explorer face the floor crack; turquoise pool and pillars visible.  
+**Incoming state:** Explorer turns toward the dark crack
 **Outgoing handoff:** Shadow touches the engraved floor groove leading toward the altar. Clip 36 opens on same groove.
 
 **IMAGE PROMPT — left field**
@@ -2315,7 +2315,7 @@ Explorer turns toward the dark crack. Clip 35 begins with same turn.
 [IMAGE: LOSTSUN_CLIP_35_THE_SHADOW_GROWS]
 
 [SUBJECT]
-Same underground chamber, guardian facing a widening black shadow mist creeping from a floor crack toward a carved groove, turquoise pool dimming.
+Use the actual approved final-frame still from Clip 34 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2371,7 +2371,7 @@ Shadow touches the engraved floor groove leading toward the altar. Clip 36 opens
 ### CLIP 36 — The Last Boundary
 **Duration:** 10 seconds exactly requested  
 **References:** G2 guardian; H1 chamber  
-**Incoming state:** Shadow mist reaches the carved groove; guardian stands between it and the altar corridor.  
+**Incoming state:** Shadow touches the engraved floor groove leading toward the altar
 **Outgoing handoff:** Barrier flickers but holds; guardian looks toward corridor. Clip 37 begins on same gaze.
 
 **IMAGE PROMPT — left field**
@@ -2379,7 +2379,7 @@ Shadow touches the engraved floor groove leading toward the altar. Clip 36 opens
 [IMAGE: LOSTSUN_CLIP_36_THE_LAST_BOUNDARY]
 
 [SUBJECT]
-Approved guardian holding staff across a carved floor groove, thin turquoise barrier blocking shadow mist, same chamber.
+Use the actual approved final-frame still from Clip 35 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2435,7 +2435,7 @@ Barrier flickers but holds; guardian looks toward corridor. Clip 37 begins on sa
 ### CLIP 37 — A Way to Restore It
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; G1 guardian  
-**Incoming state:** Guardian's gaze points toward corridor; explorer stands beside him with compass.  
+**Incoming state:** Barrier flickers but holds; guardian looks toward corridor
 **Outgoing handoff:** Both face corridor, explorer holds compass forward. Clip 38 begins from same direction.
 
 **IMAGE PROMPT — left field**
@@ -2443,7 +2443,7 @@ Barrier flickers but holds; guardian looks toward corridor. Clip 37 begins on sa
 [IMAGE: LOSTSUN_CLIP_37_A_WAY_TO_RESTORE_IT]
 
 [SUBJECT]
-Approved explorer holding the exact compass beside the guardian, both facing a dark sandstone corridor leading deeper into the temple.
+Use the actual approved final-frame still from Clip 36 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2499,7 +2499,7 @@ Both face corridor, explorer holds compass forward. Clip 38 begins from same dir
 ### CLIP 38 — The Path to the Heart
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; G2 guardian  
-**Incoming state:** Explorer and guardian face the corridor; guardian slightly behind and taller.  
+**Incoming state:** Both face corridor, explorer holds compass forward
 **Outgoing handoff:** They stop before the fallen pillar, explorer at left and guardian at right. Clip 39 starts same arrangement.
 
 **IMAGE PROMPT — left field**
@@ -2507,7 +2507,7 @@ Both face corridor, explorer holds compass forward. Clip 38 begins from same dir
 [IMAGE: LOSTSUN_CLIP_38_THE_PATH_TO_THE_HEART]
 
 [SUBJECT]
-Approved explorer and guardian together in the sandstone corridor, approaching a massive fallen pillar blocking the passage.
+Use the actual approved final-frame still from Clip 37 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2563,7 +2563,7 @@ They stop before the fallen pillar, explorer at left and guardian at right. Clip
 ### CLIP 39 — The Obstacle
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; G2 guardian  
-**Incoming state:** Both stand before the fallen pillar, explorer left and guardian right.  
+**Incoming state:** They stop before the fallen pillar, explorer at left and guardian at right
 **Outgoing handoff:** Guardian braced under pillar; explorer crouches beside it. Clip 40 opens same pose.
 
 **IMAGE PROMPT — left field**
@@ -2571,7 +2571,7 @@ They stop before the fallen pillar, explorer at left and guardian at right. Clip
 [IMAGE: LOSTSUN_CLIP_39_THE_OBSTACLE]
 
 [SUBJECT]
-Approved explorer crouched beside the fallen sandstone pillar while the guardian braces beneath its edge, same corridor.
+Use the actual approved final-frame still from Clip 38 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2627,7 +2627,7 @@ Guardian braced under pillar; explorer crouches beside it. Clip 40 opens same po
 ### CLIP 40 — Stronger Together
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; G2 guardian  
-**Incoming state:** Guardian braces beneath pillar; explorer crouches at its side.  
+**Incoming state:** Guardian braced under pillar; explorer crouches beside it
 **Outgoing handoff:** Pillar rests aside; narrow passage open, both face through it. Clip 41 begins at same gap.
 
 **IMAGE PROMPT — left field**
@@ -2635,7 +2635,7 @@ Guardian braced under pillar; explorer crouches beside it. Clip 40 opens same po
 [IMAGE: LOSTSUN_CLIP_40_STRONGER_TOGETHER]
 
 [SUBJECT]
-Approved explorer and guardian jointly shifting the same fallen sandstone pillar, narrow passage opening, dust falling.
+Use the actual approved final-frame still from Clip 39 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2695,7 +2695,7 @@ Pillar rests aside; narrow passage open, both face through it. Clip 41 begins at
 ### CLIP 41 — The Flooded Passage
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; G2 guardian  
-**Incoming state:** Explorer and guardian stand at narrow passage, facing into a shallow flooded corridor.  
+**Incoming state:** Pillar rests aside; narrow passage open, both face through it
 **Outgoing handoff:** Explorer stops over a submerged sun engraving; guardian behind him. Clip 42 opens same view.
 
 **IMAGE PROMPT — left field**
@@ -2703,7 +2703,7 @@ Pillar rests aside; narrow passage open, both face through it. Clip 41 begins at
 [IMAGE: LOSTSUN_CLIP_41_THE_FLOODED_PASSAGE]
 
 [SUBJECT]
-Approved explorer in ankle-deep turquoise water inside a narrow sandstone passage, guardian following behind with crystal staff.
+Use the actual approved final-frame still from Clip 40 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2759,7 +2759,7 @@ Explorer stops over a submerged sun engraving; guardian behind him. Clip 42 open
 ### CLIP 42 — The Water Remembers
 **Duration:** 10 seconds exactly requested  
 **References:** C1 compass; M1/altar symbol  
-**Incoming state:** Explorer's hand holds compass above a submerged sun engraving; guardian blurred behind.  
+**Incoming state:** Explorer stops over a submerged sun engraving; guardian behind him
 **Outgoing handoff:** Revealed engraved path leads toward frame top. Clip 43 starts on same path.
 
 **IMAGE PROMPT — left field**
@@ -2767,7 +2767,7 @@ Explorer stops over a submerged sun engraving; guardian behind him. Clip 42 open
 [IMAGE: LOSTSUN_CLIP_42_THE_WATER_REMEMBERS]
 
 [SUBJECT]
-Exact golden compass held above a submerged circular sun engraving in clear turquoise water, concentric ripples reveal a carved path.
+Use the actual approved final-frame still from Clip 41 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2823,7 +2823,7 @@ Revealed engraved path leads toward frame top. Clip 43 starts on same path.
 ### CLIP 43 — The Guardian Holds the Arch
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; G2 guardian  
-**Incoming state:** Explorer follows the revealed submerged path; guardian stands beneath a cracked stone arch behind him.  
+**Incoming state:** Revealed engraved path leads toward frame top
 **Outgoing handoff:** Explorer reaches far side and turns back; guardian still braced. Clip 44 opens on same positions.
 
 **IMAGE PROMPT — left field**
@@ -2831,7 +2831,7 @@ Revealed engraved path leads toward frame top. Clip 43 starts on same path.
 [IMAGE: LOSTSUN_CLIP_43_THE_GUARDIAN_HOLDS_THE_ARCH]
 
 [SUBJECT]
-Approved explorer safely beyond a cracked sandstone arch, looking back at the guardian holding the arch overhead.
+Use the actual approved final-frame still from Clip 42 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2887,7 +2887,7 @@ Explorer reaches far side and turns back; guardian still braced. Clip 44 opens o
 ### CLIP 44 — The Fading Compass
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; C1 compass  
-**Incoming state:** Explorer stands beyond arch, turns back; compass in right hand; guardian holds arch in background.  
+**Incoming state:** Explorer reaches far side and turns back; guardian still braced
 **Outgoing handoff:** Explorer holds dim compass at chest; Clip 45 starts with same grip. The arch is behind him.
 
 **IMAGE PROMPT — left field**
@@ -2895,7 +2895,7 @@ Explorer reaches far side and turns back; guardian still braced. Clip 44 opens o
 [IMAGE: LOSTSUN_CLIP_44_THE_FADING_COMPASS]
 
 [SUBJECT]
-Approved explorer holding the exact Sun Compass with its turquoise crystal nearly dark, guardian blurred behind holding the cracked arch.
+Use the actual approved final-frame still from Clip 43 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -2951,7 +2951,7 @@ Explorer holds dim compass at chest; Clip 45 starts with same grip. The arch is 
 ### CLIP 45 — The Heart Chamber
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; A1 altar  
-**Incoming state:** Explorer emerges into the heart chamber; large circular altar with central socket visible ahead.  
+**Incoming state:** Explorer holds dim compass at chest; Clip 45 starts with same grip. The arch is behind him.
 **Outgoing handoff:** Explorer stops directly before cracked altar; compass in right hand. Clip 46 opens same.
 
 **IMAGE PROMPT — left field**
@@ -2959,7 +2959,7 @@ Explorer holds dim compass at chest; Clip 45 starts with same grip. The arch is 
 [IMAGE: LOSTSUN_CLIP_45_THE_HEART_CHAMBER]
 
 [SUBJECT]
-Approved explorer before the Lost Sun altar in the heart chamber, central socket visibly cracked, exact compass in right hand.
+Use the actual approved final-frame still from Clip 44 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3015,7 +3015,7 @@ Explorer stops directly before cracked altar; compass in right hand. Clip 46 ope
 ### CLIP 46 — A Broken Lock
 **Duration:** 10 seconds exactly requested  
 **References:** A1 altar; C1 compass  
-**Incoming state:** Cracked circular altar socket centred; exact compass held above it by explorer's hand.  
+**Incoming state:** Explorer stops directly before cracked altar; compass in right hand
 **Outgoing handoff:** Compass held just above socket; misaligned rings visible. Clip 47 begins same overhead composition.
 
 **IMAGE PROMPT — left field**
@@ -3023,7 +3023,7 @@ Explorer stops directly before cracked altar; compass in right hand. Clip 46 ope
 [IMAGE: LOSTSUN_CLIP_46_A_BROKEN_LOCK]
 
 [SUBJECT]
-Exact golden compass hovering above the cracked Lost Sun altar socket, concentric engraved rings visibly misaligned, turquoise crystal dim.
+Use the actual approved final-frame still from Clip 45 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3079,7 +3079,7 @@ Compass held just above socket; misaligned rings visible. Clip 47 begins same ov
 ### CLIP 47 — The Guardian's Last Strength
 **Duration:** 10 seconds exactly requested  
 **References:** G2 guardian; A1 altar  
-**Incoming state:** Guardian enters the heart chamber and stands beside the cracked altar; explorer holds compass above socket.  
+**Incoming state:** Compass held just above socket; misaligned rings visible
 **Outgoing handoff:** Guardian holds staff against altar; explorer studies the rings. Clip 48 opens same.
 
 **IMAGE PROMPT — left field**
@@ -3087,7 +3087,7 @@ Compass held just above socket; misaligned rings visible. Clip 47 begins same ov
 [IMAGE: LOSTSUN_CLIP_47_THE_GUARDIAN_S_LAST_STRENGTH]
 
 [SUBJECT]
-Approved guardian beside cracked Lost Sun altar, staff planted against stone, turquoise energy stabilizing the rings, explorer nearby with compass.
+Use the actual approved final-frame still from Clip 46 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3143,7 +3143,7 @@ Guardian holds staff against altar; explorer studies the rings. Clip 48 opens sa
 ### CLIP 48 — Align the Sun
 **Duration:** 10 seconds exactly requested  
 **References:** C1 compass; A1 altar  
-**Incoming state:** The altar rings glow under guardian's staff; explorer holds exact compass above central socket.  
+**Incoming state:** Guardian holds staff against altar; explorer studies the rings
 **Outgoing handoff:** Compass and altar symbols aligned; compass still above socket. Clip 49 starts exact same alignment.
 
 **IMAGE PROMPT — left field**
@@ -3151,7 +3151,7 @@ Guardian holds staff against altar; explorer studies the rings. Clip 48 opens sa
 [IMAGE: LOSTSUN_CLIP_48_ALIGN_THE_SUN]
 
 [SUBJECT]
-Overhead view of the exact golden compass aligned with the engraved sun mark on the Lost Sun altar, turquoise crystal beginning to brighten.
+Use the actual approved final-frame still from Clip 47 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3207,7 +3207,7 @@ Compass and altar symbols aligned; compass still above socket. Clip 49 starts ex
 ### CLIP 49 — The Darkness Breaks Through
 **Duration:** 10 seconds exactly requested  
 **References:** G2 guardian; A1 altar  
-**Incoming state:** Guardian braces staff beside altar; aligned compass hovers above socket; shadow at chamber edge.  
+**Incoming state:** Compass and altar symbols aligned; compass still above socket
 **Outgoing handoff:** Guardian holds barrier at screen-left; explorer at altar screen-right. Clip 50 opens same arrangement.
 
 **IMAGE PROMPT — left field**
@@ -3215,7 +3215,7 @@ Compass and altar symbols aligned; compass still above socket. Clip 49 starts ex
 [IMAGE: LOSTSUN_CLIP_49_THE_DARKNESS_BREAKS_THROUGH]
 
 [SUBJECT]
-Approved guardian holding a turquoise energy barrier against a spreading shadow, explorer beside the aligned altar ready to place compass.
+Use the actual approved final-frame still from Clip 48 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3271,7 +3271,7 @@ Guardian holds barrier at screen-left; explorer at altar screen-right. Clip 50 o
 ### CLIP 50 — The Choice to Stay
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; G1 guardian  
-**Incoming state:** Guardian holds barrier; explorer stands beside altar with compass in hand, escape corridor visible behind.  
+**Incoming state:** Guardian holds barrier at screen-left; explorer at altar screen-right
 **Outgoing handoff:** Explorer's hand holds compass over socket; eyes fixed on it. Clip 51 opens same.
 
 **IMAGE PROMPT — left field**
@@ -3279,7 +3279,7 @@ Guardian holds barrier at screen-left; explorer at altar screen-right. Clip 50 o
 [IMAGE: LOSTSUN_CLIP_50_THE_CHOICE_TO_STAY]
 
 [SUBJECT]
-Approved explorer beside the Lost Sun altar, determined expression, exact compass held above central socket, guardian defending behind.
+Use the actual approved final-frame still from Clip 49 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3339,7 +3339,7 @@ Explorer's hand holds compass over socket; eyes fixed on it. Clip 51 opens same.
 ### CLIP 51 — The Key Returns
 **Duration:** 10 seconds exactly requested  
 **References:** C1 compass; A1 altar  
-**Incoming state:** Explorer's hand holds exact compass directly above the aligned central socket; guardian's barrier visible behind.  
+**Incoming state:** Explorer's hand holds compass over socket; eyes fixed on it
 **Outgoing handoff:** Compass seated flush, crystal dark for a beat. Clip 52 opens on same frame.
 
 **IMAGE PROMPT — left field**
@@ -3347,7 +3347,7 @@ Explorer's hand holds compass over socket; eyes fixed on it. Clip 51 opens same.
 [IMAGE: LOSTSUN_CLIP_51_THE_KEY_RETURNS]
 
 [SUBJECT]
-Exact approved golden Sun Compass fully seated in the aligned central socket of the Lost Sun altar, top-down composition.
+Use the actual approved final-frame still from Clip 50 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3403,7 +3403,7 @@ Compass seated flush, crystal dark for a beat. Clip 52 opens on same frame.
 ### CLIP 52 — The First Light
 **Duration:** 10 seconds exactly requested  
 **References:** C1 compass; A1 altar  
-**Incoming state:** Compass seated flush in altar, crystal dark; engraved rings still.  
+**Incoming state:** Compass seated flush, crystal dark for a beat
 **Outgoing handoff:** Innermost ring glowing turquoise; next ring dark. Clip 53 starts same.
 
 **IMAGE PROMPT — left field**
@@ -3411,7 +3411,7 @@ Compass seated flush, crystal dark for a beat. Clip 52 opens on same frame.
 [IMAGE: LOSTSUN_CLIP_52_THE_FIRST_LIGHT]
 
 [SUBJECT]
-Close-up of the exact compass locked into altar, first concentric ring illuminated turquoise, surrounding rings still dark.
+Use the actual approved final-frame still from Clip 51 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3467,7 +3467,7 @@ Innermost ring glowing turquoise; next ring dark. Clip 53 starts same.
 ### CLIP 53 — The Rings Turn
 **Duration:** 10 seconds exactly requested  
 **References:** A1 altar; C1 compass  
-**Incoming state:** First ring glows turquoise; compass remains locked in centre.  
+**Incoming state:** Innermost ring glowing turquoise; next ring dark
 **Outgoing handoff:** Half the rings glow and rotate; compass remains fixed. Clip 54 opens same.
 
 **IMAGE PROMPT — left field**
@@ -3475,7 +3475,7 @@ Innermost ring glowing turquoise; next ring dark. Clip 53 starts same.
 [IMAGE: LOSTSUN_CLIP_53_THE_RINGS_TURN]
 
 [SUBJECT]
-Overhead Lost Sun altar with exact compass fixed in centre, concentric rings half illuminated turquoise and rotating in sequence.
+Use the actual approved final-frame still from Clip 52 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3531,7 +3531,7 @@ Half the rings glow and rotate; compass remains fixed. Clip 54 opens same.
 ### CLIP 54 — The Sun Remembers
 **Duration:** 10 seconds exactly requested  
 **References:** A1 altar; G2 guardian  
-**Incoming state:** Half the altar rings glow; guardian holds barrier in background.  
+**Incoming state:** Half the rings glow and rotate; compass remains fixed
 **Outgoing handoff:** Golden beam rises vertically; guardian remains braced. Clip 55 begins same.
 
 **IMAGE PROMPT — left field**
@@ -3539,7 +3539,7 @@ Half the rings glow and rotate; compass remains fixed. Clip 54 opens same.
 [IMAGE: LOSTSUN_CLIP_54_THE_SUN_REMEMBERS]
 
 [SUBJECT]
-Lost Sun altar emitting a growing golden-turquoise beam, approved guardian holding staff barrier behind, same heart chamber.
+Use the actual approved final-frame still from Clip 53 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3595,7 +3595,7 @@ Golden beam rises vertically; guardian remains braced. Clip 55 begins same.
 ### CLIP 55 — The Darkness Resists
 **Duration:** 10 seconds exactly requested  
 **References:** G2 guardian; A1 altar  
-**Incoming state:** Golden beam rises; shadow presses against guardian's barrier at edge of frame.  
+**Incoming state:** Golden beam rises vertically; guardian remains braced
 **Outgoing handoff:** Guardian drops to one knee, staff still braced; beam continues. Clip 56 opens same pose.
 
 **IMAGE PROMPT — left field**
@@ -3603,7 +3603,7 @@ Golden beam rises vertically; guardian remains braced. Clip 55 begins same.
 [IMAGE: LOSTSUN_CLIP_55_THE_DARKNESS_RESISTS]
 
 [SUBJECT]
-Approved guardian on one knee holding crystal staff against a powerful shadow surge, golden beam from altar remains visible.
+Use the actual approved final-frame still from Clip 54 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3659,7 +3659,7 @@ Guardian drops to one knee, staff still braced; beam continues. Clip 56 opens sa
 ### CLIP 56 — The Guardian's Sacrifice
 **Duration:** 10 seconds exactly requested  
 **References:** G1 guardian; A1 altar  
-**Incoming state:** Guardian kneels, staff braced; golden beam continues from altar.  
+**Incoming state:** Guardian drops to one knee, staff still braced; beam continues
 **Outgoing handoff:** Guardian's staff crystal burns bright; visor dimmer. Clip 57 opens same.
 
 **IMAGE PROMPT — left field**
@@ -3667,7 +3667,7 @@ Guardian drops to one knee, staff still braced; beam continues. Clip 56 opens sa
 [IMAGE: LOSTSUN_CLIP_56_THE_GUARDIAN_S_SACRIFICE]
 
 [SUBJECT]
-Close view of approved guardian kneeling, exact staff crystal intensely turquoise, cyan visor dimmed, golden altar beam behind.
+Use the actual approved final-frame still from Clip 55 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3723,7 +3723,7 @@ Guardian's staff crystal burns bright; visor dimmer. Clip 57 opens same.
 ### CLIP 57 — The Final Turn
 **Duration:** 10 seconds exactly requested  
 **References:** E1 explorer; A1 altar  
-**Incoming state:** Explorer stands at altar beside rotating rings; compass locked in centre; guardian holds barrier behind.  
+**Incoming state:** Guardian's staff crystal burns bright; visor dimmer
 **Outgoing handoff:** Final sun engraving aligned, all rings poised; Clip 58 opens same.
 
 **IMAGE PROMPT — left field**
@@ -3731,7 +3731,7 @@ Guardian's staff crystal burns bright; visor dimmer. Clip 57 opens same.
 [IMAGE: LOSTSUN_CLIP_57_THE_FINAL_TURN]
 
 [SUBJECT]
-Approved explorer turning the outer engraved ring of the Lost Sun altar, final sun symbol almost aligned, compass fixed centrally.
+Use the actual approved final-frame still from Clip 56 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3787,7 +3787,7 @@ Final sun engraving aligned, all rings poised; Clip 58 opens same.
 ### CLIP 58 — The Lost Sun Restored
 **Duration:** 10 seconds exactly requested  
 **References:** A1 altar; G2 guardian  
-**Incoming state:** All altar rings align; compass fixed in centre; guardian's barrier still raised.  
+**Incoming state:** Final sun engraving aligned, all rings poised; Clip 58 opens same.
 **Outgoing handoff:** Chamber now peaceful, altar glowing steadily; guardian lowers staff. Clip 59 opens from same golden light.
 
 **IMAGE PROMPT — left field**
@@ -3795,7 +3795,7 @@ Final sun engraving aligned, all rings poised; Clip 58 opens same.
 [IMAGE: LOSTSUN_CLIP_58_THE_LOST_SUN_RESTORED]
 
 [SUBJECT]
-The restored Lost Sun altar glowing gold and turquoise, sealed floor crack, clear bright chamber, approved guardian lowering staff in relief.
+Use the actual approved final-frame still from Clip 57 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3851,7 +3851,7 @@ Chamber now peaceful, altar glowing steadily; guardian lowers staff. Clip 59 ope
 ### CLIP 59 — The Keeper at Rest
 **Duration:** 10 seconds exactly requested  
 **References:** G2 guardian; E2 explorer  
-**Incoming state:** Guardian stands beside restored altar, staff lowered; explorer faces it, golden light fills chamber.  
+**Incoming state:** Chamber now peaceful, altar glowing steadily; guardian lowers staff
 **Outgoing handoff:** Guardian remains still; explorer turns toward the stairway. Clip 60 opens on that turn.
 
 **IMAGE PROMPT — left field**
@@ -3859,7 +3859,7 @@ Chamber now peaceful, altar glowing steadily; guardian lowers staff. Clip 59 ope
 [IMAGE: LOSTSUN_CLIP_59_THE_KEEPER_AT_REST]
 
 [SUBJECT]
-Approved explorer beside the guardian in the restored golden chamber, guardian bowing respectfully, exact character designs and staff preserved.
+Use the actual approved final-frame still from Clip 58 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -3915,7 +3915,7 @@ Guardian remains still; explorer turns toward the stairway. Clip 60 opens on tha
 ### CLIP 60 — A New Dawn
 **Duration:** 10 seconds exactly requested  
 **References:** E2 explorer; T1 temple exterior  
-**Incoming state:** Explorer exits the same temple into golden sunrise; temple behind, desert peaceful; compass held safely at chest.  
+**Incoming state:** Guardian remains still; explorer turns toward the stairway
 **Outgoing handoff:** Final frame: explorer small against sunrise, temple and calm desert visible; hold for title added in editing.
 
 **IMAGE PROMPT — left field**
@@ -3923,7 +3923,7 @@ Guardian remains still; explorer turns toward the stairway. Clip 60 opens on tha
 [IMAGE: LOSTSUN_CLIP_60_A_NEW_DAWN]
 
 [SUBJECT]
-The approved explorer leaving the same ancient sandstone temple at sunrise, exact compass held close, peaceful golden desert horizon, final wide vertical composition.
+Use the actual approved final-frame still from Clip 59 as this clip's exact opening keyframe, unchanged. Preserve every visible subject, pose, hand/prop contact, screen position, framing, camera axis, lighting and background exactly. Do not invent or recompose the opening image.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
