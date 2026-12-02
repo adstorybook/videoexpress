@@ -3,6 +3,8 @@
 GitHub is the versioned **production brain** for the VideoExpress workflow: story/script versions, storyboard and scene instructions, character bibles, prompts/assets references, corrections, render metadata, QA reports, approvals, publishing records, and analytics insights.
 
 ## Start here
+- [Repository guidance for AI assistants](AGENTS.md) — required reading before writing or revising VideoExpress prompts
+- [VideoExpress 3.5 cheatsheet and prompting playbook](docs/videoexpress-35-cheatsheet.md) — tutorial-derived UI guidance, prompt structure, character lock, clip chaining, audio, troubleshooting, and QA
 - [Production restart and current audit](docs/start-here.md) — current status and next actions
 - [Production brain architecture](docs/production-brain.md)
 - [Workflow foundation](docs/workflow-foundation.md)
@@ -23,20 +25,20 @@ After exporting media from VideoExpress, inspect and register it with the safe l
 
 To see the current registered inventory without changing project files:
 
-```bash
+~~~bash
 python scripts/production_status.py projects/the-clever-little-rabbits/project.json
 python scripts/production_status.py projects/mother-magpie/project.json
-```
+~~~
 
 ## Validation
 Python 3.12+:
 
-```bash
+~~~bash
 python -m pip install -r requirements.txt
 python scripts/validate_project.py projects/the-clever-little-rabbits/project.json
 python scripts/validate_project.py projects/mother-magpie/project.json
 python -m unittest discover -s tests -v
-```
+~~~
 
 GitHub Actions validates manifests and tests on pushes to the development branch and pull requests to main.
 
