@@ -1,7 +1,7 @@
 # THE CURSE OF THE LOST SUN
 ## 10-Minute Director's Cut — VideoExpress 3.5 Production Pack
 
-**Status:** Provisional draft for user review; not generated, not approved, no credits spent. The foundation branch has no Lost Sun-specific project manifest, Character Bible, storyboard, correction history or registered reference assets. E1/G1/C1 and similar labels below are temporary prompt-slot aliases, not verified GitHub asset IDs. Do not generate until the user confirms the story canon and the exact explorer, guardian and compass references.
+**Status:** Provisional draft for user review; not generated, not approved, no credits spent. The foundation branch has no Lost Sun-specific project manifest, Character Bible, storyboard, correction history or registered reference assets. E1/G1/C1 and similar labels below are temporary prompt-slot aliases only, not verified GitHub asset IDs or approved VideoExpress references. The original vertical short is reference material only; it is not the 10-minute production and is not registered as a generated asset here. Do not generate until the user confirms the story canon and the exact explorer, guardian and compass references.
 **Production branch:** `feat/lost-sun-10min-directors-cut`
 **Format:** Landscape 16:9, 1920×1080, 60 separate clips, each requested at exactly 10 seconds (never exceed 10 seconds).
 **Target assembled runtime:** 600 seconds / 10:00. Actual VideoExpress outputs may be slightly over 10.000 seconds (the repository has recorded 10.041667-second outputs); trim each selected clip to its approved 10-second timeline slot during assembly.
@@ -43,7 +43,7 @@ Select the exact user-provided guardian portrait/full-body image before generati
 Select the exact user-provided golden-brass circular compass reference before generation; this repository currently has no registered Lost Sun compass asset. Do not generate a substitute. Use only that confirmed reference with its exact engraved casing and central turquoise crystal. Never substitute a generic compass, a different compass face, a needle-only compass, a pocket watch or a newly designed artefact. Keep it in the explorer's right or left hand exactly as specified in each shot; show transfers explicitly.
 
 ### Visual style anchor
-Photorealistic cinematic archaeological fantasy adventure; tactile sandstone, aged bronze, natural skin and fabric, physically believable dust, water and stone; restrained turquoise supernatural light against warm desert gold; theatrical contrast, atmospheric depth, controlled highlights, realistic scale and motivated camera movement. The explorer and guardian designs remain identical in every clip. Vertical 16:9 composition with important faces, compass and action kept within the central safe area. Do not imitate a specific living filmmaker or reproduce a particular film frame.
+Photorealistic cinematic archaeological fantasy adventure; tactile sandstone, aged bronze, natural skin and fabric, physically believable dust, water and stone; restrained turquoise supernatural light against warm desert gold; theatrical contrast, atmospheric depth, controlled highlights, realistic scale and motivated camera movement. The explorer and guardian designs remain identical in every clip. Landscape 16:9 composition (1920×1080) with important faces, compass and action kept within the central safe area. Do not imitate a specific living filmmaker or reproduce a particular film frame.
 
 ### Location geography
 1. Exterior desert: golden dunes, one half-buried black obelisk, the same distant sandstone temple.
