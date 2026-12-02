@@ -27,7 +27,7 @@
   },
   "workflow": {
     "status": "assets_generating",
-    "updated_at": "2026-12-01T08:26:00Z",
+    "updated_at": "2026-12-02T08:03:48Z",
     "history": [
       {
         "status": "idea",
@@ -106,6 +106,12 @@
         "at": "2026-12-01T08:26:00Z",
         "actor": "assistant",
         "note": "2026-12-01 live audit: no new VideoExpress MP4 or still was received or registered. Inventory remains four partial video clips plus one approved Wolf character image reference. The approved Rabbit-family opening is a 6.041667-second 1920x1080 16:9 video reference, not a registered still; Mother Rabbit and the three sibling still-reference IDs remain unregistered. Tightened Scene 3 knock prompt with a time-coded 10-second action, first-frame match to the Wolf-arrival clip, fixed camera/door geography, exactly three visible knocks, and explicit rejection criteria. Scene statuses and asset approvals were not changed."
+      },
+      {
+        "status": "assets_generating",
+        "at": "2026-12-02T08:03:48Z",
+        "actor": "assistant",
+        "note": "2026-12-02 audit: Library metadata scan found no new Rabbit MP4 or still-reference assets since the prior audit; the four partial videos plus approved Wolf image remain the registered inventory. Added a mandatory adjacent-clip handoff contract: extract the approved prior clip's actual final frame, use it as the next clip's exact first frame, preserve pose/camera/axis/location/lighting, and use a 0.3–0.5s match-in hold before any intentional HARD CUT. Added structured 10-second Wolf-knock and following Rabbit-reaction prompts plus a regression test. No media was generated, no asset/scene status was advanced, and no credits were spent."
       }
     ]
   },
