@@ -1,7 +1,7 @@
 # THE CURSE OF THE LOST SUN
 ## 10-Minute Director's Cut — VideoExpress 3.5 Production Pack
 
-**Status:** Draft production script for user review; not generated, not approved, no credits spent.
+**Status:** Provisional draft for user review; not generated, not approved, no credits spent. The foundation branch has no Lost Sun-specific project manifest, Character Bible, storyboard, correction history or registered reference assets. E1/G1/C1 and similar labels below are temporary prompt-slot aliases, not verified GitHub asset IDs. Do not generate until the user confirms the story canon and the exact explorer, guardian and compass references.
 **Production branch:** `feat/lost-sun-10min-directors-cut`
 **Format:** Landscape 16:9, 1920×1080, 60 separate clips, each requested at exactly 10 seconds (never exceed 10 seconds).
 **Target assembled runtime:** 600 seconds / 10:00. Actual VideoExpress outputs may be slightly over 10.000 seconds (the repository has recorded 10.041667-second outputs); trim each selected clip to its approved 10-second timeline slot during assembly.
@@ -33,14 +33,14 @@ An explorer follows an inherited compass into a forgotten desert temple. By acti
 
 ## 2. Canonical visual and audio Bible
 
-### Explorer — approved identity lock
-Use the user's approved explorer portrait/full-body image. Preserve exactly: young adult man; same face, eye colour, dark wavy/curly hair, facial proportions and skin tone; burgundy scarf; dusty beige tunic; dark brown leather vest; cross-body leather strap and satchel; dark trousers; brown boots; leather belt. Do not add a hat, armour, jewellery, weapons or a new costume. His voice is a natural young adult male, restrained and emotionally believable.
+### Explorer — provisional identity lock; verify against the user's reference
+Select the exact user-provided explorer portrait/full-body image before generation; this repository currently has no registered Lost Sun explorer reference asset. Preserve exactly: young adult man; same face, eye colour, dark wavy/curly hair, facial proportions and skin tone; burgundy scarf; dusty beige tunic; dark brown leather vest; cross-body leather strap and satchel; dark trousers; brown boots; leather belt. Do not add a hat, armour, jewellery, weapons or a new costume. His voice is a natural young adult male, restrained and emotionally believable.
 
-### Guardian — approved identity lock
-Use the user's approved guardian portrait/full-body image. Preserve exactly: one towering ancient humanoid guardian; weathered stone-textured body; aged bronze Egyptian armour; same pharaonic helmet; single horizontal cyan visor; same turquoise-crystal staff; same armour engravings and proportions. It is one being, not a statue plus a second robot. Voice: deep, resonant, ancient male, measured and compassionate beneath its stern exterior.
+### Guardian — provisional identity lock; verify against the user's reference
+Select the exact user-provided guardian portrait/full-body image before generation; this repository currently has no registered Lost Sun guardian reference asset. Preserve exactly: one towering ancient humanoid guardian; weathered stone-textured body; aged bronze Egyptian armour; same pharaonic helmet; single horizontal cyan visor; same turquoise-crystal staff; same armour engravings and proportions. It is one being, not a statue plus a second robot. Voice: deep, resonant, ancient male, measured and compassionate beneath its stern exterior.
 
-### Sun Compass — approved prop lock
-Use only the original approved golden-brass circular compass reference with its exact engraved casing and central turquoise crystal. Never substitute a generic compass, a different compass face, a needle-only compass, a pocket watch or a newly designed artefact. Keep it in the explorer's right or left hand exactly as specified in each shot; show transfers explicitly.
+### Sun Compass — provisional prop lock; verify against the user's reference
+Select the exact user-provided golden-brass circular compass reference before generation; this repository currently has no registered Lost Sun compass asset. Do not generate a substitute. Use only that confirmed reference with its exact engraved casing and central turquoise crystal. Never substitute a generic compass, a different compass face, a needle-only compass, a pocket watch or a newly designed artefact. Keep it in the explorer's right or left hand exactly as specified in each shot; show transfers explicitly.
 
 ### Visual style anchor
 Photorealistic cinematic archaeological fantasy adventure; tactile sandstone, aged bronze, natural skin and fabric, physically believable dust, water and stone; restrained turquoise supernatural light against warm desert gold; theatrical contrast, atmospheric depth, controlled highlights, realistic scale and motivated camera movement. The explorer and guardian designs remain identical in every clip. Vertical 16:9 composition with important faces, compass and action kept within the central safe area. Do not imitate a specific living filmmaker or reproduce a particular film frame.
