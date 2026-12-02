@@ -5,7 +5,7 @@
 **Production branch:** `feat/lost-sun-10min-directors-cut`
 **Format:** Landscape 16:9, 1920×1080, 60 separate clips, each requested at exactly 10 seconds (never exceed 10 seconds).
 **Target assembled runtime:** 600 seconds / 10:00. Actual VideoExpress outputs may be slightly over 10.000 seconds (the repository has recorded 10.041667-second outputs); trim each selected clip to its approved 10-second timeline slot during assembly.
-**Story basis:** Expanded original adventure developed from the user's current *Curse of the Lost Sun* short-film concept and the previously discussed 14-beat outline. The GitHub project did not contain a canonical Lost Sun script or character Bible, so this document creates a separate project draft. It does not alter the Rabbit or Magpie projects.
+**Story basis:** Expanded original adventure developed from the user's current *Curse of the Lost Sun* short-film concept and the previously discussed 14-beat outline. The GitHub project still does not contain a user-approved canonical Lost Sun script; the provisional Character Bible is maintained separately in `character-bible.md` and remains subject to reference confirmation. It does not alter the Rabbit or Magpie projects.
 
 ---
 
