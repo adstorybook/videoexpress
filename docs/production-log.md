@@ -169,3 +169,7 @@ Generate the **10-second Wolf knocks at the cottage door** clip in VideoExpress 
 ### 2026-12-02 regression-contract audit correction
 - Static readback of the new handoff regression test exposed two missing literal markers in the Rabbit prompt pack and one missing “exact opening frame” phrase in the Magpie pack. Added the explicit INCOMING FIRST FRAME / OUTGOING FINAL FRAME labels and exact-opening-frame wording to both prompt packs before relying on the test.
 - The three assertions in the new test now match the authored prompt contract by source inspection. This is not a substitute for executing the Python suite; the current branch-head Actions result remains unconfirmed.
+
+
+### 2026-12-02 Rabbit marker follow-up
+- A second source readback caught that the Rabbit handoff rule was numbered item 3, so the first literal-marker replacement had not matched that line. Corrected the Rabbit prompt pack with explicit INCOMING FIRST FRAME / OUTGOING FINAL FRAME labels and the phrase “exact opening frame”. The regression test's literal assertions were rechecked against both prompt files; Python execution and current-head CI remain unconfirmed.
