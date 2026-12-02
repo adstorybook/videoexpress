@@ -3,7 +3,7 @@
 
 **Status:** Draft production script for user review; not generated, not approved, no credits spent.
 **Production branch:** `feat/lost-sun-10min-directors-cut`
-**Format:** Vertical 9:16, 1080×1920, 60 separate clips, each requested at exactly 10 seconds (never exceed 10 seconds).
+**Format:** Landscape 16:9, 1920×1080, 60 separate clips, each requested at exactly 10 seconds (never exceed 10 seconds).
 **Target assembled runtime:** 600 seconds / 10:00. Actual VideoExpress outputs may be slightly over 10.000 seconds (the repository has recorded 10.041667-second outputs); trim each selected clip to its approved 10-second timeline slot during assembly.
 **Story basis:** Expanded original adventure developed from the user's current *Curse of the Lost Sun* short-film concept and the previously discussed 14-beat outline. The GitHub project did not contain a canonical Lost Sun script or character Bible, so this document creates a separate project draft. It does not alter the Rabbit or Magpie projects.
 
@@ -43,7 +43,7 @@ Use the user's approved guardian portrait/full-body image. Preserve exactly: one
 Use only the original approved golden-brass circular compass reference with its exact engraved casing and central turquoise crystal. Never substitute a generic compass, a different compass face, a needle-only compass, a pocket watch or a newly designed artefact. Keep it in the explorer's right or left hand exactly as specified in each shot; show transfers explicitly.
 
 ### Visual style anchor
-Photorealistic cinematic archaeological fantasy adventure; tactile sandstone, aged bronze, natural skin and fabric, physically believable dust, water and stone; restrained turquoise supernatural light against warm desert gold; theatrical contrast, atmospheric depth, controlled highlights, realistic scale and motivated camera movement. The explorer and guardian designs remain identical in every clip. Vertical 9:16 composition with important faces, compass and action kept within the central safe area. Do not imitate a specific living filmmaker or reproduce a particular film frame.
+Photorealistic cinematic archaeological fantasy adventure; tactile sandstone, aged bronze, natural skin and fabric, physically believable dust, water and stone; restrained turquoise supernatural light against warm desert gold; theatrical contrast, atmospheric depth, controlled highlights, realistic scale and motivated camera movement. The explorer and guardian designs remain identical in every clip. Vertical 16:9 composition with important faces, compass and action kept within the central safe area. Do not imitate a specific living filmmaker or reproduce a particular film frame.
 
 ### Location geography
 1. Exterior desert: golden dunes, one half-buried black obelisk, the same distant sandstone temple.
@@ -71,7 +71,7 @@ The mandatory source is `AGENTS.md`; the operational guide is `docs/videoexpress
 1. Keep **Automatically enhance my image prompt** OFF for finalized prompts.
 2. Keep **Automatically enhance my video prompt** OFF in Advanced Mode.
 3. Use **Manual Video Length = 10 seconds** for each clip. Verify it before every generation.
-4. Use **Vertical 9:16** every time. Verify it before every generation.
+4. Use **Landscape 16:9** every time. Verify it before every generation.
 5. Use **Use Consistent Character** when the shot contains the explorer and/or guardian; load the exact approved references.
 6. Use **Image Type: Human** for explorer-led photorealistic shots if that matches the chosen workflow; use the closest appropriate available image type for the guardian/prop-only shot. The exact dropdown options can vary; do not guess if the UI differs.
 7. Public gallery sharing OFF.
@@ -127,7 +127,7 @@ For clip N:
 [IMAGE: LOSTSUN_CLIP_01_THE_LAST_DUNE]
 
 [SUBJECT]
-The exact approved explorer, seen full body from behind on a vast golden desert dune, black half-buried obelisk far ahead, tiny turquoise glint in sand near his boots, late-afternoon sun from camera-left, vertical cinematic composition.
+The exact approved explorer, seen full body from behind on a vast golden desert dune, black half-buried obelisk far ahead, tiny turquoise glint in sand near his boots, late-afternoon sun from camera-left, landscape cinematic composition.
 
 [FRAMING AND POSITION]
 Create the exact opening keyframe for this clip, not a poster or a collage. Match the previous approved clip's final frame where applicable. Preserve the stated subject count, screen position, facing, pose, prop ownership and location geography.
@@ -136,7 +136,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer alone, back three-quarter, walking screen-right along a high ochre dune; distant half-buried black obelisk on horizon.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -161,7 +161,7 @@ Explorer alone, back three-quarter, walking screen-right along a high ochre dune
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-One continuous rear three-quarter tracking shot, ending with explorer stopped in left third and obelisk centred in distance. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+One continuous rear three-quarter tracking shot, ending with explorer stopped in left third and obelisk centred in distance. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -200,7 +200,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer kneels at the glint in the same dune; his right hand reaches toward the sand, obelisk remains distant behind him.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -225,7 +225,7 @@ Explorer kneels at the glint in the same dune; his right hand reaches toward the
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Locked medium close shot from low three-quarter angle; end with engraving centred and hand resting beside it. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Locked medium close shot from low three-quarter angle; end with engraving centred and hand resting beside it. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -264,7 +264,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 The circular sun engraving remains centred; explorer’s face appears above it, studying the mark.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -289,7 +289,7 @@ The circular sun engraving remains centred; explorer’s face appears above it, 
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Slow controlled push-in from the engraving to his eyes; finish with his eyes and the glowing mark both visible. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Slow controlled push-in from the engraving to his eyes; finish with his eyes and the glowing mark both visible. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -328,7 +328,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer opens his worn leather satchel; the original golden Sun Compass rests inside, crystal unlit.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -353,7 +353,7 @@ Explorer opens his worn leather satchel; the original golden Sun Compass rests i
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Locked close-up on hands and compass, then slight tilt to include his face; no cut; finish with compass at chest height. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Locked close-up on hands and compass, then slight tilt to include his face; no cut; finish with compass at chest height. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -392,7 +392,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer holds the compass at chest height, same grip and orientation as Clip 04.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -417,7 +417,7 @@ Explorer holds the compass at chest height, same grip and orientation as Clip 04
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Gentle push-in to compass face, ending with needle direction readable and his profile behind it. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Gentle push-in to compass face, ending with needle direction readable and his profile behind it. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -456,7 +456,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer stands on the same dune, facing east; compass held low in his left hand.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -481,7 +481,7 @@ Explorer stands on the same dune, facing east; compass held low in his left hand
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-One continuous rising crane from behind his shoulder to reveal the temple; finish with temple dominating upper frame. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+One continuous rising crane from behind his shoulder to reveal the temple; finish with temple dominating upper frame. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -520,7 +520,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer stands in foreground facing temple; compass in his left hand; wind moves scarf.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -545,7 +545,7 @@ Explorer stands in foreground facing temple; compass in his left hand; wind move
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Medium side profile, slow push toward the compass; end with cloud shadow crossing his face. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Medium side profile, slow push toward the compass; end with cloud shadow crossing his face. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -584,7 +584,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer braces on the dune with compass protected in both hands; temple remains ahead through blowing sand.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -609,7 +609,7 @@ Explorer braces on the dune with compass protected in both hands; temple remains
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-One continuous medium tracking shot moving with his turn; end with him facing a dark rock overhang at screen-left. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+One continuous medium tracking shot moving with his turn; end with him facing a dark rock overhang at screen-left. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -648,7 +648,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer faces the rock overhang, compass held to chest; sandstorm blows from screen-right.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -673,7 +673,7 @@ Explorer faces the rock overhang, compass held to chest; sandstorm blows from sc
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Locked medium-wide from inside the shelter looking out; end with explorer seated at right and storm visible outside. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Locked medium-wide from inside the shelter looking out; end with explorer seated at right and storm visible outside. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -712,7 +712,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer sits beneath overhang, looking down at compass; storm still moves beyond entrance.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -737,7 +737,7 @@ Explorer sits beneath overhang, looking down at compass; storm still moves beyon
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Slow close push from compass back to his eyes; end with him rising into frame. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Slow close push from compass back to his eyes; end with him rising into frame. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -780,7 +780,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer stands at shelter exit, compass in right hand; storm has passed and temple is visible again.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -805,7 +805,7 @@ Explorer stands at shelter exit, compass in right hand; storm has passed and tem
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Rear tracking shot at waist height, one gentle follow; end with his footprints leading toward the temple. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Rear tracking shot at waist height, one gentle follow; end with his footprints leading toward the temple. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -844,7 +844,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer walks screen-right across open sand toward the same temple; its monumental doorway is now larger.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -869,7 +869,7 @@ Explorer walks screen-right across open sand toward the same temple; its monumen
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Side-on medium-wide tracking shot, camera keeps same walking speed; finish at foot of first step. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Side-on medium-wide tracking shot, camera keeps same walking speed; finish at foot of first step. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -908,7 +908,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer stands at base of temple steps, right boot on first step, looking up at closed entrance.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -933,7 +933,7 @@ Explorer stands at base of temple steps, right boot on first step, looking up at
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Low-angle locked shot from behind, doors fill upper frame; end with compass raised toward lintel. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Low-angle locked shot from behind, doors fill upper frame; end with compass raised toward lintel. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -972,7 +972,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Compass raised beneath the temple lintel symbol; explorer's face visible in three-quarter profile.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -997,7 +997,7 @@ Compass raised beneath the temple lintel symbol; explorer's face visible in thre
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Slow push-in along the matching symbols; end on his palm touching the door. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Slow push-in along the matching symbols; end on his palm touching the door. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1036,7 +1036,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer's palm rests on the door; compass glows faintly in his other hand.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1061,7 +1061,7 @@ Explorer's palm rests on the door; compass glows faintly in his other hand. Keep
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Locked medium close shot, hands and symbol visible; finish with compass turned crystal-down. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Locked medium close shot, hands and symbol visible; finish with compass turned crystal-down. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1100,7 +1100,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer looks down at a circular floor engraving just inside threshold; compass aimed toward it.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1125,7 +1125,7 @@ Explorer looks down at a circular floor engraving just inside threshold; compass
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Overhead-to-medium single tilt down, ending with ring and explorer's hands centred. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Overhead-to-medium single tilt down, ending with ring and explorer's hands centred. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1164,7 +1164,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 The circular socket is centred; exact compass lies beside explorer's right hand.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1189,7 +1189,7 @@ The circular socket is centred; exact compass lies beside explorer's right hand.
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Locked overhead close shot, no camera move; end with compass seated perfectly in socket. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Locked overhead close shot, no camera move; end with compass seated perfectly in socket. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1228,7 +1228,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Compass seated flush in socket; rings still.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1253,7 +1253,7 @@ Compass seated flush in socket; rings still. Keep the established location geogr
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Slow overhead pull back to reveal rotating rings; end with door visibly separating in background. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Slow overhead pull back to reveal rotating rings; end with door visibly separating in background. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1292,7 +1292,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 The temple door stands partly open; explorer at threshold, compass now retrieved and in right hand.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1317,7 +1317,7 @@ The temple door stands partly open; explorer at threshold, compass now retrieved
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Rear medium shot, camera follows one step inside; finish with his silhouette just within doorway. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Rear medium shot, camera follows one step inside; finish with his silhouette just within doorway. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1356,7 +1356,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer stands just inside corridor, doorway behind; corridor stretches forward.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1381,7 +1381,7 @@ Explorer stands just inside corridor, doorway behind; corridor stretches forward
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-One continuous forward tracking shot behind explorer; end at stairwell edge. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+One continuous forward tracking shot behind explorer; end at stairwell edge. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1424,7 +1424,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer stands at top of descending stairs, looking down into blue-green darkness.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1449,7 +1449,7 @@ Explorer stands at top of descending stairs, looking down into blue-green darkne
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Rear follow shot descending at walking pace; end as his boot reaches the chamber floor. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Rear follow shot descending at walking pace; end as his boot reaches the chamber floor. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1488,7 +1488,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer stands at bottom of stairs, chamber ahead; turquoise pool and distant throne visible.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1513,7 +1513,7 @@ Explorer stands at bottom of stairs, chamber ahead; turquoise pool and distant t
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Slow lateral track revealing pool and throne while keeping explorer in foreground; end with throne centred. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Slow lateral track revealing pool and throne while keeping explorer in foreground; end with throne centred. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1552,7 +1552,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 The same throne is centred in the chamber; approved guardian sits completely motionless, staff beside its body.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1577,7 +1577,7 @@ The same throne is centred in the chamber; approved guardian sits completely mot
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Slow controlled push toward guardian hand and torso; end with finger lifted slightly. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Slow controlled push toward guardian hand and torso; end with finger lifted slightly. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1616,7 +1616,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Guardian's lifted finger and motionless torso; visor still dark.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1641,7 +1641,7 @@ Guardian's lifted finger and motionless torso; visor still dark. Keep the establ
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Single slow tilt following the pulse from hand to helmet; finish on bright cyan visor. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Single slow tilt following the pulse from hand to helmet; finish on bright cyan visor. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1680,7 +1680,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Guardian sits with cyan visor glowing; explorer stands several metres away, lower in frame.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1705,7 +1705,7 @@ Guardian sits with cyan visor glowing; explorer stands several metres away, lowe
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Low-angle medium-wide locked shot, both visible; finish with guardian upright and staff grounded. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Low-angle medium-wide locked shot, both visible; finish with guardian upright and staff grounded. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1744,7 +1744,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer faces the upright guardian; both hold their positions from Clip 25.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1769,7 +1769,7 @@ Explorer faces the upright guardian; both hold their positions from Clip 25. Kee
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Medium two-shot, gentle push toward explorer without crossing axis; end with compass visible between them. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Medium two-shot, gentle push toward explorer without crossing axis; end with compass visible between them. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1808,7 +1808,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Guardian's visor fixed on compass; explorer's hand raised, chamber floor between them.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1833,7 +1833,7 @@ Guardian's visor fixed on compass; explorer's hand raised, chamber floor between
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Low-angle medium-wide locked camera, both bodies visible; end with dust ring between them. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Low-angle medium-wide locked camera, both bodies visible; end with dust ring between them. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1872,7 +1872,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 A narrow black crack glows across the chamber floor in front of guardian; turquoise pool behind.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1897,7 +1897,7 @@ A narrow black crack glows across the chamber floor in front of guardian; turquo
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-One continuous low tracking shot following the shadow along floor; end with guardian blocking its path. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+One continuous low tracking shot following the shadow along floor; end with guardian blocking its path. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -1936,7 +1936,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Guardian stands as shield, explorer behind at screen-left, shadow mist at its feet.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -1961,7 +1961,7 @@ Guardian stands as shield, explorer behind at screen-left, shadow mist at its fe
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Medium-wide locked shot, arc travels across frame; end with crack dimming. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Medium-wide locked shot, arc travels across frame; end with crack dimming. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2000,7 +2000,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 The protective arc fades; guardian remains between explorer and dark crack.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2025,7 +2025,7 @@ The protective arc fades; guardian remains between explorer and dark crack. Keep
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Slow push to explorer's face, guardian remains visible over shoulder; finish with his hand lowered. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Slow push to explorer's face, guardian remains visible over shoulder; finish with his hand lowered. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2068,7 +2068,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer stands calmer, guardian faces him; staff lowered but still held.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2093,7 +2093,7 @@ Explorer stands calmer, guardian faces him; staff lowered but still held. Keep t
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Medium two-shot, camera locked; end with guardian's open hand pointing to wall. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Medium two-shot, camera locked; end with guardian's open hand pointing to wall. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2132,7 +2132,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Guardian's hand points toward the ancient mural; explorer stands at edge of frame.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2157,7 +2157,7 @@ Guardian's hand points toward the ancient mural; explorer stands at edge of fram
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-One continuous lateral close tracking shot across the mural; end on carved sun and dark seal together. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+One continuous lateral close tracking shot across the mural; end on carved sun and dark seal together. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2196,7 +2196,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Carved sun and sealed darkness symbol fill frame; compass held just below the carving.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2221,7 +2221,7 @@ Carved sun and sealed darkness symbol fill frame; compass held just below the ca
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Locked close-up, slow tilt from mural to compass; finish with both symbols aligned vertically. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Locked close-up, slow tilt from mural to compass; finish with both symbols aligned vertically. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2260,7 +2260,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer faces guardian, compass held close to chest; guardian stands beside mural.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2285,7 +2285,7 @@ Explorer faces guardian, compass held close to chest; guardian stands beside mur
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Medium two-shot, slow push; finish with guardian's chest emblem and compass in same frame. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Medium two-shot, slow push; finish with guardian's chest emblem and compass in same frame. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2324,7 +2324,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Guardian and explorer face the floor crack; turquoise pool and pillars visible.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2349,7 +2349,7 @@ Guardian and explorer face the floor crack; turquoise pool and pillars visible. 
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Low wide locked shot, shadow movement visible across foreground; end with mist reaching a floor groove. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Low wide locked shot, shadow movement visible across foreground; end with mist reaching a floor groove. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2388,7 +2388,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Shadow mist reaches the carved groove; guardian stands between it and the altar corridor.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2413,7 +2413,7 @@ Shadow mist reaches the carved groove; guardian stands between it and the altar 
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Low medium shot, one restrained push-in; end with barrier visibly flickering. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Low medium shot, one restrained push-in; end with barrier visibly flickering. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2452,7 +2452,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Guardian's gaze points toward corridor; explorer stands beside him with compass.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2477,7 +2477,7 @@ Guardian's gaze points toward corridor; explorer stands beside him with compass.
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Medium two-shot, camera follows the pointing gesture without cutting; finish with corridor visible behind them. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Medium two-shot, camera follows the pointing gesture without cutting; finish with corridor visible behind them. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2516,7 +2516,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer and guardian face the corridor; guardian slightly behind and taller.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2541,7 +2541,7 @@ Explorer and guardian face the corridor; guardian slightly behind and taller. Ke
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-One continuous rear tracking shot, both remain visible; end at a fallen pillar blocking the way. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+One continuous rear tracking shot, both remain visible; end at a fallen pillar blocking the way. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2580,7 +2580,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Both stand before the fallen pillar, explorer left and guardian right.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2605,7 +2605,7 @@ Both stand before the fallen pillar, explorer left and guardian right. Keep the 
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Medium-wide side view, fixed axis; end with guardian braced and explorer ready to help. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Medium-wide side view, fixed axis; end with guardian braced and explorer ready to help. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2644,7 +2644,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Guardian braces beneath pillar; explorer crouches at its side.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2669,7 +2669,7 @@ Guardian braces beneath pillar; explorer crouches at its side. Keep the establis
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-One continuous lateral medium-wide shot; end with clear gap and both still pushing. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+One continuous lateral medium-wide shot; end with clear gap and both still pushing. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2712,7 +2712,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer and guardian stand at narrow passage, facing into a shallow flooded corridor.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2737,7 +2737,7 @@ Explorer and guardian stand at narrow passage, facing into a shallow flooded cor
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Rear tracking shot along corridor at water level; end as explorer reaches a submerged floor symbol. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Rear tracking shot along corridor at water level; end as explorer reaches a submerged floor symbol. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2776,7 +2776,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer's hand holds compass above a submerged sun engraving; guardian blurred behind.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2801,7 +2801,7 @@ Explorer's hand holds compass above a submerged sun engraving; guardian blurred 
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Locked overhead close shot, end with the newly revealed path pointing forward. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Locked overhead close shot, end with the newly revealed path pointing forward. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2840,7 +2840,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer follows the revealed submerged path; guardian stands beneath a cracked stone arch behind him.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2865,7 +2865,7 @@ Explorer follows the revealed submerged path; guardian stands beneath a cracked 
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-One continuous side tracking shot, no cut; end with explorer safely beyond arch and guardian still holding it. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+One continuous side tracking shot, no cut; end with explorer safely beyond arch and guardian still holding it. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2904,7 +2904,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer stands beyond arch, turns back; compass in right hand; guardian holds arch in background.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2929,7 +2929,7 @@ Explorer stands beyond arch, turns back; compass in right hand; guardian holds a
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Slow push from compass to explorer's worried face; end with crystal nearly dark. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Slow push from compass to explorer's worried face; end with crystal nearly dark. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -2968,7 +2968,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer emerges into the heart chamber; large circular altar with central socket visible ahead.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -2993,7 +2993,7 @@ Explorer emerges into the heart chamber; large circular altar with central socke
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Slow forward tracking shot, altar grows in frame; end with cracked socket centred. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Slow forward tracking shot, altar grows in frame; end with cracked socket centred. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3032,7 +3032,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Cracked circular altar socket centred; exact compass held above it by explorer's hand.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3057,7 +3057,7 @@ Cracked circular altar socket centred; exact compass held above it by explorer's
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Locked overhead close-up, show clear mismatch; end with compass lifted slightly. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Locked overhead close-up, show clear mismatch; end with compass lifted slightly. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3096,7 +3096,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Guardian enters the heart chamber and stands beside the cracked altar; explorer holds compass above socket.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3121,7 +3121,7 @@ Guardian enters the heart chamber and stands beside the cracked altar; explorer 
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Medium-wide two-shot, camera fixed; end with stable glowing rings and guardian visibly straining. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Medium-wide two-shot, camera fixed; end with stable glowing rings and guardian visibly straining. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3160,7 +3160,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 The altar rings glow under guardian's staff; explorer holds exact compass above central socket.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3185,7 +3185,7 @@ The altar rings glow under guardian's staff; explorer holds exact compass above 
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Overhead close shot, no camera move; end with symbols aligned precisely. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Overhead close shot, no camera move; end with symbols aligned precisely. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3224,7 +3224,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Guardian braces staff beside altar; aligned compass hovers above socket; shadow at chamber edge.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3249,7 +3249,7 @@ Guardian braces staff beside altar; aligned compass hovers above socket; shadow 
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-One continuous medium-wide shot, no axis crossing; end with guardian holding barrier and explorer protected behind. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+One continuous medium-wide shot, no axis crossing; end with guardian holding barrier and explorer protected behind. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3288,7 +3288,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Guardian holds barrier; explorer stands beside altar with compass in hand, escape corridor visible behind.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3313,7 +3313,7 @@ Guardian holds barrier; explorer stands beside altar with compass in hand, escap
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Slow push to explorer's face and hand; finish with compass directly above socket. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Slow push to explorer's face and hand; finish with compass directly above socket. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3356,7 +3356,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer's hand holds exact compass directly above the aligned central socket; guardian's barrier visible behind.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3381,7 +3381,7 @@ Explorer's hand holds exact compass directly above the aligned central socket; g
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Locked overhead close-up, exact placement visible; end with crystal centred and dark for one beat. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Locked overhead close-up, exact placement visible; end with crystal centred and dark for one beat. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3420,7 +3420,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Compass seated flush in altar, crystal dark; engraved rings still.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3445,7 +3445,7 @@ Compass seated flush in altar, crystal dark; engraved rings still. Keep the esta
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Slow controlled push toward crystal, end with first ring glowing. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Slow controlled push toward crystal, end with first ring glowing. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3484,7 +3484,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 First ring glows turquoise; compass remains locked in centre.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3509,7 +3509,7 @@ First ring glows turquoise; compass remains locked in centre. Keep the establish
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Overhead locked camera, no angle change; finish with half the rings illuminated. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Overhead locked camera, no angle change; finish with half the rings illuminated. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3548,7 +3548,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Half the altar rings glow; guardian holds barrier in background.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3573,7 +3573,7 @@ Half the altar rings glow; guardian holds barrier in background. Keep the establ
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Slow pull back to include altar and guardian; end with golden beam rising from centre. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Slow pull back to include altar and guardian; end with golden beam rising from centre. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3612,7 +3612,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Golden beam rises; shadow presses against guardian's barrier at edge of frame.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3637,7 +3637,7 @@ Golden beam rises; shadow presses against guardian's barrier at edge of frame. K
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Medium-wide locked shot, keep altar and guardian visible; end with guardian nearly kneeling but barrier intact. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Medium-wide locked shot, keep altar and guardian visible; end with guardian nearly kneeling but barrier intact. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3676,7 +3676,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Guardian kneels, staff braced; golden beam continues from altar.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3701,7 +3701,7 @@ Guardian kneels, staff braced; golden beam continues from altar. Keep the establ
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Slow push toward guardian's visor and staff contact; end with staff crystal glowing intensely. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Slow push toward guardian's visor and staff contact; end with staff crystal glowing intensely. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3740,7 +3740,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer stands at altar beside rotating rings; compass locked in centre; guardian holds barrier behind.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3765,7 +3765,7 @@ Explorer stands at altar beside rotating rings; compass locked in centre; guardi
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Locked medium close shot, hands and face visible; end on final symbol aligned. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Locked medium close shot, hands and face visible; end on final symbol aligned. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3804,7 +3804,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 All altar rings align; compass fixed in centre; guardian's barrier still raised.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3829,7 +3829,7 @@ All altar rings align; compass fixed in centre; guardian's barrier still raised.
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-One continuous slow pull back as light fills frame; end with shadow gone and altar glowing steadily. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+One continuous slow pull back as light fills frame; end with shadow gone and altar glowing steadily. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3868,7 +3868,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Guardian stands beside restored altar, staff lowered; explorer faces it, golden light fills chamber.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3893,7 +3893,7 @@ Guardian stands beside restored altar, staff lowered; explorer faces it, golden 
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-Medium two-shot, slow gentle push; end with guardian motionless and explorer looking at it. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+Medium two-shot, slow gentle push; end with guardian motionless and explorer looking at it. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -3932,7 +3932,7 @@ Create the exact opening keyframe for this clip, not a poster or a collage. Matc
 Explorer exits the same temple into golden sunrise; temple behind, desert peaceful; compass held safely at chest.
 
 [LIGHT AND STYLE]
-Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; vertical 9:16 composition.
+Photorealistic cinematic archaeological fantasy; warm desert gold and restrained turquoise supernatural light; realistic sandstone, bronze, fabric and skin; landscape 16:9 composition.
 
 [NEGATIVES]
 No extra people, no duplicate explorer or guardian, no alternate compass, no costume changes, no distorted hands, no new weapons, no text, no subtitles, no logos, no watermark, no unexplained location change.
@@ -3957,7 +3957,7 @@ Explorer exits the same temple into golden sunrise; temple behind, desert peacef
 7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
-One continuous rear three-quarter pull-back, ending wide with explorer walking toward the bright horizon and temple behind. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
+One continuous rear three-quarter pull-back, ending wide with explorer walking toward the bright horizon and temple behind. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the landscape safe area.
 
 [LIGHT AND IMAGE]
 Maintain the same cinematic photorealistic archaeological fantasy style, motivated light direction, warm sandstone palette and controlled turquoise effects. Keep exposure and colour stable through the clip.
@@ -4062,7 +4062,7 @@ Final frame: explorer small against sunrise, temple and calm desert visible; hol
 ## 7. Acceptance checklist per clip
 
 - [ ] Correct clip ID and 10-second manual length read back.
-- [ ] Vertical 9:16 read back.
+- [ ] Vertical 16:9 read back.
 - [ ] Correct opening frame reference used.
 - [ ] Correct character and featured prop references assigned.
 - [ ] Character face, clothing, proportions and identity preserved.
