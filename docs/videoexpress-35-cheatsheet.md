@@ -1,0 +1,266 @@
+# VideoExpress 3.5 — Cheatsheet and Prompting Playbook
+
+**Status:** Working guidance derived from the linked tutorial transcript/visual analysis and inspection of the linked community skill repository.  
+**Tutorial:** https://youtu.be/-859w5Tr024  
+**Tutorial GitHub project:** https://github.com/ratava/videoexpress-scripting-skill  
+**Last reviewed:** 2026-12-02
+
+> This is an operational guide for our production workflow, not official VideoExpress documentation. UI labels and capabilities can change. Verify current UI behaviour before relying on version-specific details.
+
+## 1. Operating workflow
+
+1. Open VideoExpress and choose **Create with AI → Create Video From Prompt**.
+2. Choose **Landscape 16:9** for standard YouTube films or **Vertical 9:16** for Shorts.
+3. Prepare the start image and character reference images before writing the motion prompt.
+4. Enter the structured image prompt or video/audio prompt.
+5. Configure Consistent Character, Advanced Mode, sound, manual length and lip-sync options as needed.
+6. Generate a small test or first take; inspect it before scaling to a batch.
+7. Save approved takes and their final frames, assemble clips in story order, and save the project.
+8. Export a preview, inspect the entire video, correct defects, then obtain approval before publishing.
+
+## 2. Image prompt recipe
+
+Use a searchable label and stable, concrete descriptions:
+
+~~~text
+[IMAGE: CHARACTER_OR_SHOT_ID]
+
+[SUBJECT]
+Exact subject identity, count, appearance, clothing, proportions and expression.
+
+[FRAMING AND POSITION]
+Shot size, camera angle, subject placement, facing direction and amount of frame occupied.
+
+[BACKGROUND]
+Specific visible environment, objects and spatial relationships.
+
+[LIGHT AND STYLE]
+Light source and direction, time of day, palette, medium and consistent style anchor.
+
+[NEGATIVES]
+No unwanted characters, extra limbs, changed clothing, distorted faces, logos or text.
+~~~
+
+Tutorial advice: describe the subject the same way each time; make framing, position, background, light and style explicit; put exclusions at the end. The tutorial recommends a strong character reference image with one person, a large sharp face, frontal view and plain neutral background.
+
+## 3. Character references and identity lock
+
+- Prepare a clean, approved reference for each recurring character.
+- Prefer one clearly visible character per reference image; avoid collages where the UI expects a single subject.
+- Enable **Use Consistent Character** and assign the primary subject to **Reference Photo 1** and a second recurring subject to **Reference Photo 2**, where appropriate.
+- Disable the character option for shots that genuinely contain no characters if the model otherwise inserts them.
+- Repeat the canonical identity description word-for-word in each relevant clip.
+- Keep clothing, colours, markings, body proportions, accessories and voice descriptions in the project Character Bible.
+- A reference image helps identity; it does not replace a precise scene prompt or continuity instructions.
+
+For our projects, GitHub character IDs and approved image asset IDs are the canonical references. Do not invent a reference ID or claim an image is saved unless it is registered.
+
+## 4. Video/audio prompt template
+
+Use the tutorial's tagged structure. Adapt time ranges and tags to the actual clip:
+
+~~~text
+[CLIP 01 — UNIQUE_SEARCHABLE_NAME]
+
+[REFERENCE USE]
+The supplied start image is the exact opening frame. State what each character reference is used for.
+
+[IDENTITY / CONTINUITY]
+Repeat the approved character description word-for-word. List what must remain unchanged: cast, faces, clothing, markings, props and positions.
+
+[SCENE]
+Describe the location, visible background, time of day, spatial layout and relevant details just outside the frame.
+
+[ACTION 0–5s]
+Describe one clear action chronologically from beginning to end. State what moves and what remains still.
+
+[CAMERA]
+Specify framing and one camera move with its destination, or say "locked-off camera". State the final composition.
+
+[LIGHT AND IMAGE]
+Repeat the approved lighting, palette and visual-style anchor.
+
+[PRODUCTION SOUND 0–5s]
+Specify short, distinct sounds tied to visible actions and aligned to the action time range.
+
+[NEGATIVES]
+No unwanted characters, duplicated subjects, identity or costume changes, warped anatomy, unintended text, unwanted camera reversal or other known failure modes.
+~~~
+
+### Prompt-writing rules
+
+- Be concrete: the model renders nouns and visible details, not vague intentions.
+- Each generation receives only its supplied opening image and current prompt; do not assume it remembers earlier clips or unseen scene details.
+- Describe desired content positively in the body of the prompt. Put exclusions in the final **[NEGATIVES]** section.
+- Give each clip a unique identifier that can also be used in the media library and GitHub asset register.
+- One clear action beat per short clip is easier to control than several unrelated actions.
+- Time-label action and sound consistently.
+- Specify where a camera move ends. If there is no movement, explicitly request a locked-off camera.
+- Avoid asking for "silence"; the tutorial warns this can produce rumble or hiss. Specify the intended sound bed or concise action sounds instead.
+- Keep the style anchor identical across clips; do not stack conflicting styles.
+
+## 5. Multi-shot prompts and cuts
+
+A multi-shot prompt is several timed scenarios in one generation. Each scenario needs its own time range, action, camera, light/image and sound instructions.
+
+Example:
+
+~~~text
+[ACTION 0–5s]
+The rabbit looks toward the cottage door and takes one cautious step.
+
+[CAMERA]
+Medium shot, locked-off.
+
+[PRODUCTION SOUND 0–5s]
+Soft footsteps on wooden floor.
+
+[ACTION 5–10s]
+HARD CUT. Exterior close shot: the wolf raises one paw and knocks.
+
+[CAMERA]
+Hard cut to a close shot of the closed cottage door; camera remains locked.
+
+[PRODUCTION SOUND 5–10s]
+Three distinct wooden knocks.
+~~~
+
+Use **HARD CUT** in the next camera section when a deliberate cut between scenarios is wanted. Do not use a multi-shot prompt as a substitute for a separate clip when a precise handoff, independent review, or a different reference image is required.
+
+## 6. Settings from the tutorial
+
+| Setting | Tutorial guidance |
+|---|---|
+| Aspect ratio | Landscape 16:9 or Vertical 9:16 |
+| Automatic image prompt enhancement | Useful for a rough one-line idea; turn off for finalized structured prompts |
+| Advanced Mode → Enhance my video prompt | Keep off when using a carefully structured prompt |
+| Video Only | Removes generated sound entirely |
+| Manual Video Length | Tutorial shows a 3–10 second range |
+| Use Consistent Character | Use reference photo slots for recurring characters; disable for appropriate empty shots |
+| Lip Sync HD | Up to two actors; each script line under 100 characters; duration is calculated automatically |
+| Inline dialogue | Put actual spoken words in quotation marks inside an action segment; manually set duration to fit the line |
+
+These are tutorial-reported controls. Check the live interface because options and limits may change by account or product version.
+
+## 7. Dialogue and lip sync
+
+**Lip Sync HD**
+- Use for dialogue-led shots where automatic duration is useful.
+- Describe who is speaking and their position/appearance.
+- Enter each actor's spoken line in the corresponding script field.
+- Tutorial limit: up to two actors, under 100 characters per actor.
+- The clip stops when the line ends, according to the tutorial.
+
+**Inline dialogue**
+- Put only words actually spoken in quotation marks inside the timed action.
+- Describe the speaker, voice and visible mouth movement.
+- Manually choose a clip length that accommodates the line and action.
+- Prefer this when the scene needs tighter action/camera control or longer dialogue.
+
+Do not put narration in a character's dialogue unless that character is actually speaking. Keep voice identity and pronunciation guidance in the project audio/character notes.
+
+## 8. Clip chaining and visual handoff — mandatory production rule
+
+A chained clip starts from a still frame, not from the previous clip's motion history. Therefore:
+
+1. Generate and review clip N.
+2. Select the approved take, not merely the newest take.
+3. Save/extract its actual final frame.
+4. Inspect that frame and register it with a unique name.
+5. Use that exact still as clip N+1's start image when supported.
+6. In **[REFERENCE USE]**, state that it is the exact opening frame.
+7. In **[IDENTITY / CONTINUITY]**, restate all relevant locked character, costume, prop and location details.
+8. Continue the action from the visible pose and geometry. Do not restart or reverse motion accidentally.
+9. Explicitly design the new final frame for the following clip.
+
+**Match across every adjacent pair:** character identity, screen position, left/right direction, facing, scale, camera angle, lens/framing, lighting, background geography, prop position, body pose and motion direction. If any element intentionally changes, describe the change as an action.
+
+The final frame of clip N should be a deliberate visual handoff to the first frame of clip N+1. Never rely on a generic "smooth transition" instruction alone.
+
+## 9. Generation, review and timeline discipline
+
+- Start with one test take to validate the prompt and references.
+- Change one variable at a time when diagnosing a failure.
+- Review every take for character identity, action, camera, location, sound and ending frame.
+- Record the chosen take and its library position/identifier; don't rely on tile order alone.
+- Save last frames with unique project/version/clip names.
+- Add accepted clips to the timeline in story order.
+- Check timeline clip count and order; use the editor's alignment feature if gaps appear.
+- Save the project frequently, especially after adding accepted clips.
+- Keep unapproved takes and partial scene coverage marked as such in GitHub.
+
+## 10. Common failure → correction
+
+| Failure | Prompt/workflow correction |
+|---|---|
+| Character face or outfit drifts | Reuse approved reference and exact canonical description; reduce competing details |
+| Extra or missing character | State exact cast and count; specify who is in/out of frame |
+| Character appears in empty shot | Disable Consistent Character for that shot if appropriate |
+| Background/location changes | Reuse matching start frame and repeat fixed location geography |
+| Camera wanders | Request locked-off camera or one move with explicit endpoint |
+| Camera direction reverses | State screen direction, facing and start/end positions |
+| Action is vague, frozen or out of order | Use one observable action with timed beginning, progression and finish |
+| Prop changes shape or location | Describe its exact form, hand/side, grip and position |
+| Style drifts | Repeat one exact style anchor and lighting palette |
+| Hiss/rumble in audio | Avoid "silence"; request only intended short, distinct sounds |
+| Dialogue is clipped | Shorten line or increase manual duration; use Lip Sync HD when suitable |
+| Unwanted text appears | Add it to final negatives and avoid text-like objects in scene description |
+
+When a problem persists, make a controlled test: preserve the approved start frame and all stable prompt text, change only the suspected cause, compare the result, then record the correction and evidence.
+
+## 11. Production prompt pack and GitHub record
+
+For each project, keep:
+- Approved script and storyboard.
+- Character Bible and location Bible.
+- Reference images with asset IDs and approval status.
+- Clip-by-clip start-image prompts and video/audio prompts.
+- Clip IDs, generation settings, durations, output metadata and selected take.
+- Previous-clip final-frame and next-clip opening-frame handoff notes.
+- Corrections with scope (project or channel), status (proposed/approved/rejected), evidence and date.
+- QA report, export metadata, final approval and publishing readback.
+
+Only promote a correction to a reusable channel-wide rule after the user approves it. Keep project-specific rules scoped to that film.
+
+## 12. Final export and YouTube QA
+
+Before approval:
+- Watch the complete export end-to-end.
+- Check story accuracy and runtime.
+- Check character, costume, prop and location continuity.
+- Check every scene handoff and transition.
+- Check dialogue, narration, music, sound effects and clipping.
+- Check captions, spelling and safe areas.
+- Verify actual export dimensions, aspect ratio, frame rate and file integrity; don't infer metadata from a project setting.
+- Confirm no unintended text, watermarks, black gaps or frozen frames.
+- Record defects with scene and timecode, fix, rerender and re-watch.
+- Obtain explicit user approval before publishing or changing visibility/scheduling.
+
+## 13. Our channel/project defaults (confirm against project manifest)
+
+For The Clever Little Rabbits and Mother Magpie, follow the currently approved GitHub project manifests and docs/start-here.md:
+- Separate five-minute films.
+- Landscape 16:9, Full HD 1920×1080.
+- Pixar-inspired 3D storybook look (descriptive style target, not affiliation).
+- Stable narration/voice, clear dialogue and balanced sound.
+- Full end-to-end review before upload.
+
+The manifest and approved project Bible take precedence if this guide conflicts with a project-specific decision.
+
+## 14. Source and provenance
+
+**Primary tutorial analysed**
+- https://youtu.be/-859w5Tr024
+- English transcript reviewed and visual walkthrough analysed.
+- Tutorial's final GitHub reference: https://github.com/ratava/videoexpress-scripting-skill
+
+**Community skill repository inspected**
+- https://github.com/ratava/videoexpress-scripting-skill
+- README and VideoExpress Scripting skill/references inspected.
+- README identifies the project as an independent community skill, not affiliated with or endorsed by VideoExpress/PaulPonna.com.
+- Repository README states CC BY-NC 4.0. This document is an independently written operational summary; do not copy the community repository's source files wholesale. Check its licence before redistributing/adapting its actual files.
+
+**Confidence labels**
+- "Tutorial" items above are directly supported by the linked video's transcript and visual analysis.
+- Chaining, detailed production tracking, QA and approval gates are our project workflow rules, informed by the inspected community skill and this repository's production requirements.
+- Treat UI details as version-sensitive and re-verify them in the live editor.
