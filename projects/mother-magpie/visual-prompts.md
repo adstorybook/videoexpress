@@ -93,3 +93,29 @@ A full-body stylized blue-feathered eagle in a calm three-quarter standing pose,
 
 ### Tree and two-nest location reference
 A wide cinematic view of one large old leafy tree in a bright woodland clearing. Show exactly two sturdy nests: Nest A on a left branch and Nest B slightly higher and to the right. Each nest contains exactly two small chicks; include Mother A at Nest A and Mother B at Nest B. Clearly show the branch geometry and relative nest positions for reuse in every scene. Warm morning light, gentle leaves, family-friendly 3D storybook environment, no extra birds, no text.
+
+
+## Adjacent-clip handoff contract (mandatory from 2026-12-02)
+
+Apply this to every Mother Magpie video clip. The prompt pack is a plan only; there are no generated Magpie clips or approved reference images registered yet.
+
+1. Approve clip N and extract its **actual final frame** before generating clip N+1. Use that exact still as the next start image where VideoExpress supports it.
+2. Each prompt must state the **INCOMING FIRST FRAME** and **OUTGOING FINAL FRAME**. Preserve bird identities/markings, count, pose, branch geometry, nest positions, camera angle, screen direction, scale, lighting, and any food/branch props.
+3. For an intentional location change (for example, nest to sky), begin on the exact previous final frame and hold it unchanged for **0.3–0.5 seconds**, then use an explicit **HARD CUT** inside the new clip. Do not let the first frame jump to a newly composed shot.
+4. If the editor cannot use the exact extracted frame as the next start image, flag the limitation and create/review a deliberate bridge shot; do not claim the handoff passed.
+5. Register final-frame stills as separate assets only after they are actually extracted and reviewed. Never invent asset IDs or mark planned reference images as approved.
+
+### Canonical geography and count lock
+- Nest A stays on the left branch; Nest B stays slightly higher and to the right on the same tree.
+- Before Mother A is carried away: exactly two chicks in Nest A and exactly two in Nest B.
+- After the rescue move: Nest A is empty; Nest B contains exactly four chicks.
+- Preserve A1's blue crown tuft, A2's rounder face, B1's yellow chest tint and B2's pink-purple chest tint. Do not swap identities, duplicate chicks, move a nest to a different branch, or invent a return for Mother A.
+- The blue eagle remains non-graphic and does not become a recurring character in later family shots.
+
+### First planned handoff — establishing tree to Mother A departure
+- **INCOMING FIRST FRAME:** Scene 1 begins on the approved tree-and-two-nest location reference once generated and approved; until then, no still is registered.
+- **OUTGOING FINAL FRAME:** Scene 1 should end on a stable wide view with both nests visible, Nest A left and Nest B higher/right, all four chicks counted and both mothers in their correct nests. Extract the actual final frame.
+- Scene 2 must open on that exact frame for 0.3–0.5 seconds before any planned camera move or HARD CUT to Mother A preparing to leave Nest A. Keep Nest B visible or preserve its established screen direction during the cut.
+
+### Production status
+No generated Magpie footage or character/location reference images are registered as of the 2026-12-02 audit. This handoff contract is documentation readiness only; no media continuity has been tested or approved.
