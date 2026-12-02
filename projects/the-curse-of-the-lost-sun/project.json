@@ -32,6 +32,12 @@
         "at": "2026-12-02T08:00:00+02:00",
         "actor": "user+assistant",
         "note": "User confirmed the provisional story canon and the three candidate master references. Manifest created; no clips generated and no credits spent."
+      },
+      {
+        "status": "pre_generation_ready",
+        "at": "2026-12-02T08:15:00+02:00",
+        "actor": "user+assistant",
+        "note": "Explorer, mythological Guardian and Sun Compass generated references were visually reviewed and approved by the user in VideoExpress. No scene clips generated."
       }
     ]
   },
@@ -964,8 +970,9 @@
       "source_uri": "C:\\Users\\study\\Pictures\\Using my approved explorer portrait as the exact identity.jpg",
       "storage_ref": "Local user file; not uploaded to Git",
       "checksum": "sha256:C1FFFFD8FD31B8AF500DB9A06ADE416CC211ABFBF181FF264486A73C9603E810",
-      "rights_note": "User confirmed use as the canonical Explorer identity reference.",
-      "created_at": "2026-12-02T08:00:00+02:00"
+      "rights_note": "User confirmed use as the canonical Explorer identity reference. User visually approved the generated reference in VideoExpress on 2026-12-02.",
+      "created_at": "2026-12-02T08:00:00+02:00",
+      "provider_asset_id": "9c497b43-90cf-461e-99b6-ab92de116989"
     },
     {
       "asset_id": "lostsun-guardian-reference-001",
@@ -977,8 +984,9 @@
       "source_uri": "C:\\Users\\study\\Pictures\\Using my approved guardian image as the exact design.jpg",
       "storage_ref": "Local user file; not uploaded to Git",
       "checksum": "sha256:783B15A9AE6A67100CAACA5844E2CD00D96E224F95C289766A0788CB71539F08",
-      "rights_note": "User confirmed use as the canonical Guardian design reference.",
-      "created_at": "2026-12-02T08:00:00+02:00"
+      "rights_note": "User confirmed use as the canonical Guardian design reference. User visually approved the generated reference in VideoExpress on 2026-12-02.",
+      "created_at": "2026-12-02T08:00:00+02:00",
+      "provider_asset_id": "91970388-c1d7-467f-834b-4c60e8970fde"
     },
     {
       "asset_id": "lostsun-sun-compass-reference-001",
@@ -990,8 +998,9 @@
       "source_uri": "C:\\Users\\study\\Pictures\\THE SUN COMPASS_- Circular antique brass casing__-.jpg",
       "storage_ref": "Local user file; not uploaded to Git",
       "checksum": "sha256:3D886E57ACA3188629C70CA75FF55071933911A63A0E2E5258E06F42DB8706DC",
-      "rights_note": "User confirmed use as the canonical Sun Compass prop reference.",
-      "created_at": "2026-12-02T08:00:00+02:00"
+      "rights_note": "User confirmed use as the canonical Sun Compass prop reference. User visually approved the generated reference in VideoExpress on 2026-12-02.",
+      "created_at": "2026-12-02T08:00:00+02:00",
+      "provider_asset_id": "655b075e-e6c3-4a76-94b6-10b23f896acc"
     }
   ],
   "corrections_ref": null,
