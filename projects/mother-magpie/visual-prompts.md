@@ -99,7 +99,7 @@ A wide cinematic view of one large old leafy tree in a bright woodland clearing.
 
 Apply this to every Mother Magpie video clip. The prompt pack is a plan only; there are no generated Magpie clips or approved reference images registered yet.
 
-1. Approve clip N and extract its **actual final frame** before generating clip N+1. Use that exact still as the next start image where VideoExpress supports it.
+1. Approve clip N and extract its **actual final frame** before generating clip N+1. Use that exact still as the next clip's **exact opening frame** / start image where VideoExpress supports it.
 2. Each prompt must state the **INCOMING FIRST FRAME** and **OUTGOING FINAL FRAME**. Preserve bird identities/markings, count, pose, branch geometry, nest positions, camera angle, screen direction, scale, lighting, and any food/branch props.
 3. For an intentional location change (for example, nest to sky), begin on the exact previous final frame and hold it unchanged for **0.3–0.5 seconds**, then use an explicit **HARD CUT** inside the new clip. Do not let the first frame jump to a newly composed shot.
 4. If the editor cannot use the exact extracted frame as the next start image, flag the limitation and create/review a deliberate bridge shot; do not claim the handoff passed.
