@@ -1,8 +1,8 @@
 {
-  "report_id": "mother-magpie-pre-render-baseline-2026-12-01",
+  "report_id": "mother-magpie-pre-render-baseline-2026-12-02",
   "project_id": "mother-magpie",
   "render_id": "not-rendered-yet",
-  "created_at": "2026-12-01T08:26:00Z",
+  "created_at": "2026-12-02T08:03:48Z",
   "reviewer": "Production tracker audit",
   "checks": [
     {
@@ -109,6 +109,13 @@
       "notes": "Final packaging has not been prepared.",
       "timecode": null,
       "evidence_ref": null
+    },
+    {
+      "check_id": "adjacent_clip_handoff_prompt_spec",
+      "result": "pass",
+      "notes": "Documentation-only check: Magpie prompt pack now requires exact previous-final-frame to next-first-frame handoffs, explicit incoming/outgoing frame definitions, a 0.3–0.5 second match-in hold before intentional HARD CUTs, and locked nest/chick geography. No Magpie media exists yet; actual frame continuity remains not_checked.",
+      "timecode": null,
+      "evidence_ref": "projects/mother-magpie/visual-prompts.md"
     }
   ],
   "overall_status": "incomplete",
@@ -117,7 +124,7 @@
     "approved": false,
     "approved_by": null,
     "approved_at": null,
-    "notes": "Pre-render baseline only. No final render exists and no publication approval is implied."
+    "notes": "Pre-render baseline only. Handoff prompt specification is documented, but no generated Magpie reference images or footage exist. No final render exists and no publication approval is implied."
   },
   "export": null
 }
