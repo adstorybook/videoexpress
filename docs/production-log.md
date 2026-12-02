@@ -164,3 +164,8 @@ Generate the **10-second Wolf knocks at the cottage door** clip in VideoExpress 
 - Added a unit-test guard requiring both prompt packs to contain incoming/outgoing frame definitions, exact-frame handoff wording, and the match-in/HARD CUT rule. QA reports record this as a **documentation-only prompt-spec pass**; actual media continuity remains not_checked and both publication approvals remain false.
 - No VideoExpress UI action, generation, export, paid upgrade, upload, or publication occurred. No credits were spent. The latest commit's Actions status must be checked after this run's pushes; no CI result is claimed here.
 - Next user action: generate the 10-second Wolf-knocking shot using the approved Wolf character image and the actual final frame extracted from `rabbit-scene3-wolf-arrival-001` as the exact start image if VideoExpress supports it; upload the MP4 for metadata/frame review. Do not generate the Rabbit-reaction follow-up until the knock clip is approved and its real final frame is extracted.
+
+
+### 2026-12-02 regression-contract audit correction
+- Static readback of the new handoff regression test exposed two missing literal markers in the Rabbit prompt pack and one missing “exact opening frame” phrase in the Magpie pack. Added the explicit INCOMING FIRST FRAME / OUTGOING FINAL FRAME labels and exact-opening-frame wording to both prompt packs before relying on the test.
+- The three assertions in the new test now match the authored prompt contract by source inspection. This is not a substitute for executing the Python suite; the current branch-head Actions result remains unconfirmed.
