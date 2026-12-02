@@ -1,7 +1,7 @@
 # THE CURSE OF THE LOST SUN
 ## 10-Minute Director's Cut — VideoExpress 3.5 Production Pack
 
-**Status:** Pre-generation production pack; canon and three master references confirmed by the user on 2026-12-02. Not generated, no clips approved, no credits spent. The project now has a provisional Lost Sun Character Bible and reference registry, but no approved/generated Lost Sun assets, project manifest, storyboard or correction history. E1/G1/C1 and similar labels below are temporary prompt-slot aliases only, not verified GitHub asset IDs or approved VideoExpress references. The original vertical short is reference material only; it is not the 10-minute production and is not registered as a generated asset here. Do not generate until the project manifest and reference records are present; after that, generate only the approved five-clip test batch and review it before scaling.
+**Status:** Continuity-controlled production pack. Clips 01–03 exist as VideoExpress drafts; none are approved. Pause further scene generation until the opening and outgoing frames of the first connected sequence pass review. The project now has a provisional Lost Sun Character Bible and reference registry, but no approved/generated Lost Sun assets, project manifest, storyboard or correction history. E1/G1/C1 and similar labels below are temporary prompt-slot aliases only, not verified GitHub asset IDs or approved VideoExpress references. The original vertical short is reference material only; it is not the 10-minute production and is not registered as a generated asset here. Do not generate until the project manifest and reference records are present; after that, generate only the approved five-clip test batch and review it before scaling.
 **Production branch:** `feat/lost-sun-10min-directors-cut`
 **Format:** Landscape 16:9, 1920×1080, 60 separate clips, each requested at exactly 10 seconds (never exceed 10 seconds).
 **Target assembled runtime:** 600 seconds / 10:00. Actual VideoExpress outputs may be slightly over 10.000 seconds (the repository has recorded 10.041667-second outputs); trim each selected clip to its approved 10-second timeline slot during assembly.
@@ -106,6 +106,19 @@ For clip N:
 10. The next clip's final frame is already specified below.
 
 ---
+
+
+## Continuity correction gate — mandatory before further generation
+
+The first draft sequence exposed a continuity risk: VideoExpress may reinterpret a prompt instead of preserving the preceding frame. Therefore the next production pass must use a strict handoff workflow.
+
+1. Treat the actual approved final frame of clip N as the authoritative opening image for clip N+1; written prompts may describe only the action that follows that frame.
+2. Before generating clip N+1, verify the opening still against the previous clip for explorer identity, wardrobe, screen side, camera height, lens feel, horizon/location, lighting direction, prop design, prop ownership and hand position.
+3. Specify one visible action per clip and a held final pose for the last two seconds. Do not ask the model to introduce a new location, costume, prop or camera axis in the same beat as the handoff.
+4. Generate the next keyframe from the handoff still when the UI supports it; otherwise stop and record the limitation rather than substituting a new composition.
+5. Review the rendered clip and its actual last frame before starting the next clip. If the endpoint is wrong, mark the draft as rejected and regenerate or revise the shot plan; do not silently advance.
+6. Keep all existing drafts as review candidates. Deletion requires a fresh user confirmation at the moment of deletion.
+7. Do not generate clips 04–60 until the connected 01–03 sequence has passed a human visual review.
 
 ## 4. Copy-ready clip prompts
 
