@@ -1,0 +1,1009 @@
+{
+  "schema_version": "1.0",
+  "project_id": "curse-of-the-lost-sun",
+  "title": "The Curse of the Lost Sun — 10-Minute Director's Cut",
+  "source_story_ref": "User-approved current Lost Sun concept; original vertical short retained as visual reference only",
+  "channel": "TheStorybook_ad",
+  "brief": {
+    "audience": "General cinematic adventure audience",
+    "format": "10-minute cinematic short; 60 clips x 10 seconds",
+    "tone": "Photorealistic archaeological fantasy adventure with clear mystery, escalating danger, responsibility, alliance and resolved ending",
+    "goal": "Create a separate landscape director's cut from the approved story canon and supplied visual references",
+    "adaptation_summary": "Explorer follows an inherited Sun Compass, weakens an ancient seal, learns the Guardian protects the Lost Sun, accepts responsibility, restores the light and returns changed.",
+    "source_verification_required": false
+  },
+  "settings": {
+    "runtime_seconds": 600,
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "frame_rate": null,
+    "visual_style": "Photorealistic cinematic archaeological fantasy",
+    "language": "English",
+    "voice_profile_id": null,
+    "music_direction": "Single continuous score added in editing; short action-linked ambience and SFX in clips",
+    "caption_enabled": true
+  },
+  "workflow": {
+    "status": "pre_generation_ready",
+    "updated_at": "2026-12-02T08:00:00+02:00",
+    "history": [
+      {
+        "status": "pre_generation_ready",
+        "at": "2026-12-02T08:00:00+02:00",
+        "actor": "user+assistant",
+        "note": "User confirmed the provisional story canon and the three candidate master references. Manifest created; no clips generated and no credits spent."
+      }
+    ]
+  },
+  "script_ref": "directors-cut-10min.md",
+  "character_bible_ref": "character-bible.md",
+  "reference_registry_ref": "reference-registry.md",
+  "characters": [
+    {
+      "character_id": "explorer",
+      "name": "Explorer",
+      "canonical_description": "Young adult man with dark wavy hair, light blue-grey eyes, burgundy scarf, dusty beige tunic, dark brown leather vest, cross-body strap, satchel, dark trousers and worn brown boots; match the approved reference exactly.",
+      "reference_asset_ids": [
+        "lostsun-explorer-reference-001"
+      ],
+      "continuity_notes": [
+        "No face, hair, costume or accessory redesign."
+      ]
+    },
+    {
+      "character_id": "guardian",
+      "name": "Guardian",
+      "canonical_description": "One towering 3.5-metre ancient humanoid with weathered stone body, aged bronze Egyptian-inspired armour, pharaonic helmet, cyan horizontal visor and turquoise-crystal staff; match the approved reference exactly.",
+      "reference_asset_ids": [
+        "lostsun-guardian-reference-001"
+      ],
+      "continuity_notes": [
+        "One being only; preserve helmet, visor, staff, armour and scale."
+      ]
+    },
+    {
+      "character_id": "sun-compass",
+      "name": "Sun Compass",
+      "canonical_description": "Circular antique golden-brass compass with engraved radial glyphs, concentric rings and a central turquoise crystal; match the approved prop reference exactly.",
+      "reference_asset_ids": [
+        "lostsun-sun-compass-reference-001"
+      ],
+      "continuity_notes": [
+        "Never substitute a generic compass, needle-only compass or pocket watch."
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "clip-01",
+      "order": 1,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-01",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-02",
+      "order": 2,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-02",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-03",
+      "order": 3,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-03",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-04",
+      "order": 4,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-04",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-05",
+      "order": 5,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-05",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-06",
+      "order": 6,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-06",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-07",
+      "order": 7,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-07",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-08",
+      "order": 8,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-08",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-09",
+      "order": 9,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-09",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-10",
+      "order": 10,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-10",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-11",
+      "order": 11,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-11",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-12",
+      "order": 12,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-12",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-13",
+      "order": 13,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-13",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-14",
+      "order": 14,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-14",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-15",
+      "order": 15,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-15",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-16",
+      "order": 16,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-16",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-17",
+      "order": 17,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-17",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-18",
+      "order": 18,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-18",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-19",
+      "order": 19,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-19",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-20",
+      "order": 20,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-20",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-21",
+      "order": 21,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-21",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-22",
+      "order": 22,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-22",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-23",
+      "order": 23,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-23",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-24",
+      "order": 24,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-24",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-25",
+      "order": 25,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-25",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-26",
+      "order": 26,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-26",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-27",
+      "order": 27,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-27",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-28",
+      "order": 28,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-28",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-29",
+      "order": 29,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-29",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-30",
+      "order": 30,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-30",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-31",
+      "order": 31,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-31",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-32",
+      "order": 32,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-32",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-33",
+      "order": 33,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-33",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-34",
+      "order": 34,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-34",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-35",
+      "order": 35,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-35",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-36",
+      "order": 36,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-36",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-37",
+      "order": 37,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-37",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-38",
+      "order": 38,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-38",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-39",
+      "order": 39,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-39",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-40",
+      "order": 40,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-40",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-41",
+      "order": 41,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-41",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-42",
+      "order": 42,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-42",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-43",
+      "order": 43,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-43",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-44",
+      "order": 44,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-44",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-45",
+      "order": 45,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-45",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-46",
+      "order": 46,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-46",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-47",
+      "order": 47,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-47",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-48",
+      "order": 48,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-48",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-49",
+      "order": 49,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-49",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-50",
+      "order": 50,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-50",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-51",
+      "order": 51,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-51",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-52",
+      "order": 52,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-52",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-53",
+      "order": 53,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-53",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-54",
+      "order": 54,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-54",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-55",
+      "order": 55,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-55",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-56",
+      "order": 56,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-56",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-57",
+      "order": 57,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-57",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-58",
+      "order": 58,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-58",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-59",
+      "order": 59,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-59",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    },
+    {
+      "scene_id": "clip-60",
+      "order": 60,
+      "target_duration_seconds": 10,
+      "narration_ref": "directors-cut-10min.md#clip-60",
+      "visual_prompt": "directors-cut-10min.md",
+      "character_ids": [
+        "explorer",
+        "guardian",
+        "sun-compass"
+      ],
+      "asset_ids": [],
+      "status": "planned",
+      "beat": "See the corresponding copy-ready clip prompt and continuity handoff in directors-cut-10min.md."
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "lostsun-explorer-reference-001",
+      "type": "image",
+      "status": "approved_reference",
+      "provider": "User-supplied local reference",
+      "model": null,
+      "prompt_ref": "character-bible.md#explorer--master-identity-prompt",
+      "source_uri": "C:\\Users\\study\\Pictures\\Using my approved explorer portrait as the exact identity.jpg",
+      "storage_ref": "Local user file; not uploaded to Git",
+      "checksum": "sha256:C1FFFFD8FD31B8AF500DB9A06ADE416CC211ABFBF181FF264486A73C9603E810",
+      "rights_note": "User confirmed use as the canonical Explorer identity reference.",
+      "created_at": "2026-12-02T08:00:00+02:00"
+    },
+    {
+      "asset_id": "lostsun-guardian-reference-001",
+      "type": "image",
+      "status": "approved_reference",
+      "provider": "User-supplied local reference",
+      "model": null,
+      "prompt_ref": "character-bible.md#guardian--master-identity-prompt",
+      "source_uri": "C:\\Users\\study\\Pictures\\Using my approved guardian image as the exact design.jpg",
+      "storage_ref": "Local user file; not uploaded to Git",
+      "checksum": "sha256:783B15A9AE6A67100CAACA5844E2CD00D96E224F95C289766A0788CB71539F08",
+      "rights_note": "User confirmed use as the canonical Guardian design reference.",
+      "created_at": "2026-12-02T08:00:00+02:00"
+    },
+    {
+      "asset_id": "lostsun-sun-compass-reference-001",
+      "type": "image",
+      "status": "approved_reference",
+      "provider": "User-supplied local reference",
+      "model": null,
+      "prompt_ref": "character-bible.md#sun-compass--master-prop-prompt",
+      "source_uri": "C:\\Users\\study\\Pictures\\THE SUN COMPASS_- Circular antique brass casing__-.jpg",
+      "storage_ref": "Local user file; not uploaded to Git",
+      "checksum": "sha256:3D886E57ACA3188629C70CA75FF55071933911A63A0E2E5258E06F42DB8706DC",
+      "rights_note": "User confirmed use as the canonical Sun Compass prop reference.",
+      "created_at": "2026-12-02T08:00:00+02:00"
+    }
+  ],
+  "corrections_ref": null,
+  "qa_report_ref": null,
+  "render": null,
+  "publishing": {
+    "approval_required": true,
+    "approved": false,
+    "youtube_video_id": null,
+    "youtube_url": null,
+    "visibility": null,
+    "published_at": null
+  },
+  "analytics": []
+}
