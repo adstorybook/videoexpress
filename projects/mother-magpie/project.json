@@ -27,7 +27,7 @@
   },
   "workflow": {
     "status": "script_draft",
-    "updated_at": "2026-12-01T08:26:00Z",
+    "updated_at": "2026-12-02T08:03:48Z",
     "history": [
       {
         "status": "idea",
@@ -70,6 +70,12 @@
         "at": "2026-12-01T08:26:00Z",
         "actor": "assistant",
         "note": "2026-12-01 live audit: nine storyboard scenes still total 300 seconds; no generated character-reference images or video clips are registered. All seven character reference gaps remain open. No generation was initiated and no project/scene status was advanced."
+      },
+      {
+        "status": "script_draft",
+        "at": "2026-12-02T08:03:48Z",
+        "actor": "assistant",
+        "note": "2026-12-02 audit: Library metadata scan found no generated Mother Magpie reference images or footage; seven character-reference gaps remain and the asset inventory is still empty. Added a mandatory adjacent-clip handoff contract with exact previous-final-frame to next-first-frame matching, 0.3–0.5s match-in holds before intentional HARD CUTs, and locked two-nest/chick-count geography. This is documentation readiness only; no media or approvals were created."
       }
     ]
   },
