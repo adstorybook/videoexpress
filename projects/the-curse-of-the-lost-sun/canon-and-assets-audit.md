@@ -1,0 +1,42 @@
+# Lost Sun canon and reference audit
+
+**Branch:** `feat/lost-sun-10min-directors-cut`  
+**Audit status:** Open; production remains blocked pending user confirmation.  
+**Scope:** New 10-minute landscape director's cut only.
+
+## Confirmed production constraints
+
+- Separate film from the original vertical short.
+- 60 clips × 10 seconds requested; target assembled runtime 600 seconds / 10:00.
+- Landscape 16:9, 1920×1080.
+- Preserve the original vertical short as visual/story reference only; do not stretch, re-edit, publish, or treat it as the new film.
+- No generation, credits, publishing, merging, deployment, or visibility changes are authorized by this audit.
+
+## Story canon still requiring confirmation
+
+The current plan proposes, but does not establish as user-approved canon:
+
+1. An inherited Sun Compass leads the explorer to the temple.
+2. Activating the mechanism weakens the seal.
+3. The guardian is a protector, not the primary villain.
+4. The Lost Sun is restored and the darkness is contained.
+5. The guardian survives and returns to stillness.
+6. Speech is added in editing; generated clips use action-linked sound and ambience.
+
+Until confirmed, these are provisional story decisions, not approved facts.
+
+## Reference assets still missing
+
+No registered Lost Sun assets were found on this branch for:
+
+- Explorer identity reference.
+- Guardian identity reference.
+- Sun Compass prop reference.
+- Desert/temple/location master references.
+- Original vertical short as a repository asset or approved frame reference.
+
+The plan's E1/G1/C1 and related labels are temporary slot aliases. They must not be entered as asset IDs or treated as approvals. Before generation, register or otherwise identify the exact approved references and record their source, dimensions, checksum/asset ID where available, and review status.
+
+## Required next gate
+
+User confirms the five story-canon points and supplies or approves the exact explorer, guardian, compass, and location references. Then create the project manifest/Character Bible/reference registry before generating the first five-clip test batch.
