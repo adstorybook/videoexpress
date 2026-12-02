@@ -25,17 +25,11 @@ The current plan proposes, but does not establish as user-approved canon:
 
 Until confirmed, these are provisional story decisions, not approved facts.
 
-## Reference assets still missing
+## Reference assets supplied, but not yet registered
 
-No registered Lost Sun assets were found on this branch for:
+The user has now supplied nine local images used with the earlier vertical shots. The candidate master references are the explorer full-body portrait, guardian full-body design, and Sun Compass prop image listed in `reference-registry.md`. Supporting detail, composite, location and vertical-format references are also recorded there.
 
-- Explorer identity reference.
-- Guardian identity reference.
-- Sun Compass prop reference.
-- Desert/temple/location master references.
-- Original vertical short as a repository asset or approved frame reference.
-
-The plan's E1/G1/C1 and related labels are temporary slot aliases. They must not be entered as asset IDs or treated as approvals. Before generation, register or otherwise identify the exact approved references and record their source, dimensions, checksum/asset ID where available, and review status.
+These files are not yet repository asset records or VideoExpress-approved production assets. The plan's E1/G1/C1 and related labels remain temporary slot aliases. They must not be entered as asset IDs or treated as approvals. Before generation, confirm the three candidate master files, then register the approved references with source, dimensions, checksum/asset ID where available, and review status. The original vertical film remains reference material only.
 
 ## Required next gate
 
