@@ -33,4 +33,4 @@ These files are not yet repository asset records or VideoExpress-approved produc
 
 ## Required next gate
 
-User confirms the five story-canon points and supplies or approves the exact explorer, guardian, compass, and location references. Then create the project manifest/Character Bible/reference registry before generating the first five-clip test batch.
+User confirms the five story-canon points and supplies or approves the exact explorer, guardian, compass, and location references. Then review the new Character Bible and reference registry, confirm the three master candidates, and create the project manifest before generating the first five-clip test batch.
