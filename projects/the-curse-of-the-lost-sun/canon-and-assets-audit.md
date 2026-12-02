@@ -1,7 +1,7 @@
 # Lost Sun canon and reference audit
 
 **Branch:** `feat/lost-sun-10min-directors-cut`  
-**Audit status:** Open; production remains blocked pending user confirmation.  
+**Audit status:** Pre-generation ready; user confirmed the provisional canon and three master references on 2026-12-02.  
 **Scope:** New 10-minute landscape director's cut only.
 
 ## Confirmed production constraints
@@ -12,24 +12,22 @@
 - Preserve the original vertical short as visual/story reference only; do not stretch, re-edit, publish, or treat it as the new film.
 - No generation, credits, publishing, merging, deployment, or visibility changes are authorized by this audit.
 
-## Story canon still requiring confirmation
+## Confirmed story canon
 
-The current plan proposes, but does not establish as user-approved canon:
+The user confirmed these production decisions:
 
 1. An inherited Sun Compass leads the explorer to the temple.
 2. Activating the mechanism weakens the seal.
-3. The guardian is a protector, not the primary villain.
+3. The Guardian is a protector, not the primary villain.
 4. The Lost Sun is restored and the darkness is contained.
-5. The guardian survives and returns to stillness.
+5. The Guardian survives and returns to stillness.
 6. Speech is added in editing; generated clips use action-linked sound and ambience.
 
-Until confirmed, these are provisional story decisions, not approved facts.
-
-## Reference assets supplied, but not yet registered
+## Reference assets supplied and registered
 
 The user has now supplied nine local images used with the earlier vertical shots. The candidate master references are the explorer full-body portrait, guardian full-body design, and Sun Compass prop image listed in `reference-registry.md`. Supporting detail, composite, location and vertical-format references are also recorded there.
 
-These files are not yet repository asset records or VideoExpress-approved production assets. The plan's E1/G1/C1 and related labels remain temporary slot aliases. They must not be entered as asset IDs or treated as approvals. Before generation, confirm the three candidate master files, then register the approved references with source, dimensions, checksum/asset ID where available, and review status. The original vertical film remains reference material only.
+The three candidate master files are now recorded as approved reference assets in `project.json`, with local source paths, checksums and stable asset IDs. The original vertical film and composite images remain reference material only. No video clips have been generated or approved.
 
 ## Required next gate
 
