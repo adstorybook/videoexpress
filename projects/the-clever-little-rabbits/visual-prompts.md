@@ -121,3 +121,92 @@ No new Rabbit MP4 or still reference has been received and registered since the 
 
 ### 2026-11-30 continuity handoff
 The immediate Scene 3 location anchor for the Wolf-knocking shot is the final seconds of the existing Wolf-arrival clip, not an unrelated cottage image. The earlier cottage mismatch remains a QA warning for later correction. For Rabbit reaction shots, the opening family asset is a video reference; capture a still only if the VideoExpress UI requires an image reference. No new clip or Rabbit still was registered in this audit.
+
+
+## Adjacent-clip handoff contract (mandatory from 2026-12-02)
+
+Apply this to **every** generated Rabbit clip, not only the next Wolf shot. A generic request for a “smooth transition” is not a handoff.
+
+1. Review and approve clip N before chaining it. Extract its **actual final frame**; do not use a guessed frame or an unapproved take.
+2. Upload that exact still as the start image for clip N+1 when VideoExpress supports it. If the UI only supports a video reference, use the previous clip only if that reference mode is actually available. Do not silently substitute a different frame or unrelated character image.
+3. Explicitly describe both the incoming first frame and outgoing final frame in the prompt. Preserve character identity, exact pose, screen position, facing/screen direction, scale, camera angle/framing, lighting, cottage/door geography, prop placement and motion direction.
+4. For a deliberate location change, begin clip N+1 on the exact outgoing frame and hold it unchanged for **0.3–0.5 seconds**, then use an explicit **HARD CUT** inside the new clip. The first frame still matches; the cut is an authored story transition, not an accidental jump.
+5. If VideoExpress cannot honour the exact start frame, stop and flag the limitation; do not approve a continuity handoff based on prompt wording alone.
+6. Capture and register each approved clip's final-frame still before generating the next linked clip. Keep the still pending review until it is actually supplied and checked.
+
+### Next clip — Scene 3 Wolf knocks (10 seconds; copy-ready structured prompt)
+
+[CLIP ID]
+RABBIT-S03-WOLF-KNOCK-01
+
+[REFERENCE USE]
+Use the approved `wolf-character-reference-001` in the character-reference slot. Use the **actual final frame** extracted from `rabbit-scene3-wolf-arrival-001` as the exact opening/start image if the UI supports it. The opening frame must not be restaged: preserve the Wolf's real position and pose, the cottage/door geometry, camera axis, screen direction, lighting and visible props. Do not use the Rabbit-family opening video as the Wolf's location reference.
+
+[IDENTITY / CONTINUITY]
+The same blue-violet furry Wolf, long expressive muzzle, large eyes, pointed ears, fluffy tail, brown floppy hat and green outfit. No changes to face, fur colour, hat, clothing, body scale or tail. Keep the same cottage exterior and the same closed wooden door from the incoming frame.
+
+[SCENE]
+Continue at the exact woodland-cottage exterior shown in the incoming frame. The Wolf remains on the same side of the door; flowers, path, door hinges, handle and background stay fixed.
+
+[ACTION 0.0–1.5s]
+Hold the exact incoming frame and continue the existing approach motion naturally. Door stays fully closed.
+
+[ACTION 1.5–5.5s]
+The Wolf raises one paw and makes exactly three distinct, clearly visible contacts with the same door panel, approximately at 2.0s, 3.3s and 4.6s. Keep a readable pause between each contact; no extra tap.
+
+[ACTION 5.5–7.5s]
+He lowers the paw, pauses and tilts one ear toward the closed door, listening.
+
+[ACTION 7.5–10.0s]
+A restrained mischievous smile forms. End on a stable, readable exterior composition with the Wolf beside the same closed door; hold the final pose so the next clip can reuse the actual final frame.
+
+[CAMERA]
+One locked medium exterior angle, or the same very gentle push-in already established by the arrival clip. Do not cross the 180-degree line, reverse the door side, change lens/framing abruptly or teleport the camera. State and preserve the exact final composition.
+
+[LIGHT AND IMAGE]
+Match the incoming frame's time of day, light direction, colour temperature, shadows, depth of field and family-friendly polished 3D storybook look.
+
+[PRODUCTION SOUND 0.0–10.0s]
+Do not rely on generated speech. Add exactly three wooden knock effects in the edit, synchronized to the three visible paw contacts. Let the third knock's short resonance carry into the next clip if useful.
+
+[NEGATIVES]
+No fourth knock, missed contact, opening door, changed Wolf design, changed cottage, reversed camera axis, extra character, frightening close-up, graphic action, text, subtitles, logo or watermark. Reject if actual duration/resolution/aspect ratio do not match the requested export settings.
+
+**Outgoing-frame target:** use the generated take's real final frame as the next clip's exact incoming frame. Do not create or register a substitute still in advance. The knock remains partial Scene 3 coverage even if approved.
+
+### Following clip — rabbits hear the knock (10 seconds; handoff specification)
+
+[REFERENCE USE]
+Use the actual final frame extracted from the approved Wolf-knock clip as the exact opening/start image. Hold that frame unchanged for 0.3–0.5 seconds. Then make an explicit HARD CUT to the cottage interior. Use a Rabbit-group still captured from `rabbit-opening-clip-001` only after it has actually been extracted and registered; that opening asset is a video, not an existing still.
+
+[IDENTITY / CONTINUITY]
+Exactly the same three small white Rabbit siblings: red-orange outfit, yellow outfit, green outfit. Preserve each approved face, proportions, ears and outfit; do not swap or duplicate siblings. No Mother Rabbit in this shot.
+
+[SCENE]
+After the match-in hold, cut inside the same cottage. The front door remains closed in its established interior position. Keep the room layout, door orientation, warm morning light and camera axis consistent with the approved interior reference.
+
+[ACTION 0.0–0.5s]
+Exact unchanged final frame of the Wolf-knock clip; carry the third knock's resonance.
+
+[ACTION 0.5–2.0s]
+HARD CUT to a medium interior view of all three rabbits. They stop what they are doing and turn their ears toward the closed door.
+
+[ACTION 2.0–8.0s]
+They exchange cautious looks and move close together. Their expressions show surprise changing to careful attention; no one approaches or opens the door.
+
+[ACTION 8.0–10.0s]
+End on a steady group composition with all three rabbits looking toward the closed door, ears alert. Hold the final pose and capture its actual final frame for the next clip.
+
+[CAMERA]
+Use one locked medium interior composition after the cut. Preserve the established door side and screen direction; no camera-axis reversal or unmotivated reframing.
+
+[LIGHT AND IMAGE]
+Warm, soft cottage morning light; same polished 3D storybook style and fur detail as the approved Rabbit clips.
+
+[PRODUCTION SOUND 0.0–10.0s]
+Carry the third knock briefly over the match-in, then let the room tone settle. Add/align knock effects in editing; no generated dialogue is required.
+
+[NEGATIVES]
+No fourth rabbit, no Mother Rabbit, no Wolf inside, no open door, no changed outfits/faces, no duplicate limbs, no text, subtitles, logo or watermark.
+
+**Review rule:** do not generate the linked Rabbit-reaction shot until the Wolf-knock clip has been supplied, inspected, approved and its actual final frame extracted. Scene 3 remains partial until all planned coverage is assembled and reviewed.
