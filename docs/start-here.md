@@ -1,6 +1,6 @@
 # Start here — VideoExpress production reset and audit
 
-**Audited:** 2026-12-01  
+**Audited:** 2026-12-02  
 **Active development branch:** `feat/video-pipeline-foundation`  
 **Repository:** https://github.com/adstorybook/videoexpress  
 **Channel:** TheStorybook_ad
@@ -10,8 +10,8 @@ This is the current source of truth for restarting the production workflow from 
 ## 0. Project audit
 
 - The foundation branch contains story manifests, scripts, storyboards, scene prompts, schemas, validation, tests, workflow documentation, and GitHub Actions.
-- The validator and regression suite were extended on 2026-11-25. The latest branch-head push validation for commit `61333cae3b7bef9e5587192b85434e0a2cb06e9f` completed successfully on 2026-11-29 ([run #128](https://github.com/adstorybook/videoexpress/actions/runs/46241703392)). Read back later runs before claiming their CI status.
-- **Branch safety:** the development branch is diverged from `main` (the 2026-11-29 pre-update comparison showed 117 commits ahead and 2 behind; today's audit commits increase the ahead count). The two main-only commits add separate Hare-and-Tortoise workflow notes and a future five-story series handler; these are not part of the current two-film scope. Do not merge or cherry-pick without explicit approval.
+- The validator and regression suite are in place. The last independently verified full test run recorded in the production log is [#46381277091](https://github.com/adstorybook/videoexpress/actions/runs/46381277091) on commit `ceaafecdf271a6a2fa122bb09c9c5868ccae958a` (31 tests and both manifest validators passed). The branch head at the 2026-12-02 audit start (`eb95a62287d33ecf439917013261fdb2cd7f6ea2`) returned no combined status entries and no commit-associated workflow runs; do not claim CI passed for that head. Recheck the new push-triggered run after today's changes.
+- **Branch safety:** at the 2026-12-02 audit start, `feat/video-pipeline-foundation` was **141 commits ahead and 2 behind** `main`. Eight audit commits have been added before this file update; this update will make the branch **150 ahead and 2 behind** if it succeeds. The branches remain diverged. The two main-only commits add separate Hare-and-Tortoise workflow notes and a future five-story series handler; these are not part of the current two-film scope. Do not merge or cherry-pick without explicit approval.
 - VideoExpress 3.5 is available through the signed-in browser editor. A field labelled API key is not proof of a documented API; the API integration remains unverified.
 - The original scanned story PDF is not currently available in the Library search. Existing GitHub scripts were previously source-checked; if exact source re-verification is needed, re-upload the PDF.
 - A separate user workflow document contains expanded 14-scene retellings and character names (e.g. Mama Hazel/Pip/Clover/Nutmeg/Grizzle and Mama Nell/Tilly/Dot/Dash/Pebble/Button). It differs from the GitHub drafts' scene counts and some character descriptions. **Do not silently mix these versions.** The GitHub source-checked drafts remain the working canon until the user approves a reconciliation.
@@ -46,7 +46,7 @@ The four video clips are partial coverage only. Do not stretch them to fill long
 
 **Status:** Script/storyboard draft; no generated assets logged.
 
-The visual prompt pack now contains copy-ready reference prompts for both mothers, both chick pairs, the blue eagle, and the tree with two nests. Start with:
+The visual prompt pack contains copy-ready reference prompts for both mothers, both chick pairs, the blue eagle, and the tree with two nests, plus the mandatory exact-frame handoff standard. Start with:
 1. Generate and approve the character reference sheets and location reference.
 2. A wide establishing clip showing the same large tree and exactly two nests (two chicks in each nest).
 3. Lock nest geography and chick markings before scene generation.
@@ -135,3 +135,13 @@ The Rabbit knock prompt now includes explicit VideoExpress setup and clip accept
 - No new Rabbit/Magpie MP4 or still was received or registered. A separate user-uploaded 116.48-second vertical fantasy clip was reviewed on 2026-12-01; it does not depict either children's film and was deliberately excluded from both manifests. Scene statuses and asset approvals were not advanced. No VideoExpress UI action or generation occurred; no credits were spent.
 - Latest verified code/test workflow remains run [#46381277091](https://github.com/adstorybook/videoexpress/actions/runs/46381277091) on commit `ceaafecdf271a6a2fa122bb09c9c5868ccae958a` (31 tests and both manifest validators passed). The later branch-head commit `9a12df5f722afe554e47e4515d6d8a6c23f10855` is a production-log-only commit; its combined status endpoint returned no status entries. Do not claim a fresh CI pass for the current head.
 - Current user action: generate the 10-second Wolf-knocking shot with the approved Wolf reference and, if supported, a still from the final frame of `rabbit-scene3-wolf-arrival-001`; upload the MP4 for metadata/frame review. Mother Magpie remains at character/location reference generation.
+
+
+## 2026-12-02 live handoff
+- Library metadata audit found no new Rabbit or Magpie video/reference assets after 2026-12-01. Rabbit remains four partial videos plus the approved Wolf image; Magpie remains zero assets with seven character-reference gaps. A separate upload titled `THE CURSE OF THE LOST SUN(1).mp4` is outside this two-film scope and was not inspected or registered.
+- Both prompt packs now define incoming first frame and outgoing final frame, require the approved previous clip's actual final frame as the next clip's exact opening image where supported, preserve pose/camera/axis/location/lighting/props, and require a 0.3–0.5-second match-in hold before intentional HARD CUTs for location changes.
+- Rabbit has a structured 10-second Wolf-knock prompt and a following Rabbit-reaction handoff prompt. The knock remains ungenerated. Do not create the reaction clip until the knock is approved and its actual final frame is extracted.
+- Mother Magpie has the same handoff rule plus locked Nest A (left) / Nest B (higher-right) geography and exact chick-count/marking continuity. No Magpie media exists yet.
+- Both QA reports record the handoff prompt spec as a documentation-only pass. Actual clip-to-clip continuity remains not_checked; final approval remains false.
+- Added `tests/test_adjacent_clip_handoffs.py` to guard the prompt requirements. Current-head Actions result must be checked after this push; do not assume the tests passed until GitHub reports it.
+- No VideoExpress generation, export, publication, paid upgrade, merge or deployment occurred. No credits were spent.
