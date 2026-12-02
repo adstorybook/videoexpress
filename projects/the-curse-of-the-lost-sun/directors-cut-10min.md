@@ -156,9 +156,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer alone, back three-quarter, walking screen-right along a high ochre dune; distant half-buried black obelisk on horizon. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He walks steadily toward the obelisk; wind lifts the burgundy scarf; he stops as a turquoise glint appears beneath the sand.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 One continuous rear three-quarter tracking shot, ending with explorer stopped in left third and obelisk centred in distance. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -220,9 +220,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer kneels at the glint in the same dune; his right hand reaches toward the sand, obelisk remains distant behind him. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He brushes sand away with his right hand, exposing a circular sun engraving in a flat stone; he pauses without lifting it.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Locked medium close shot from low three-quarter angle; end with engraving centred and hand resting beside it. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -284,9 +284,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 The circular sun engraving remains centred; explorer’s face appears above it, studying the mark. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He traces one groove with a fingertip; a faint turquoise line glows beneath the dust; he withdraws his hand in surprise.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Slow controlled push-in from the engraving to his eyes; finish with his eyes and the glowing mark both visible. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -348,9 +348,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer opens his worn leather satchel; the original golden Sun Compass rests inside, crystal unlit. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He lifts the exact compass with both hands; the crystal gives one weak pulse; his thumb touches the rim.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Locked close-up on hands and compass, then slight tilt to include his face; no cut; finish with compass at chest height. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -412,9 +412,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer holds the compass at chest height, same grip and orientation as Clip 04. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: The needle trembles, spins once, then settles pointing toward the distant east; the explorer turns his eyes in that direction.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Gentle push-in to compass face, ending with needle direction readable and his profile behind it. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -476,9 +476,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer stands on the same dune, facing east; compass held low in his left hand. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He climbs the final few steps to the ridge; beyond it, a vast ancient temple complex emerges from the dunes.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 One continuous rising crane from behind his shoulder to reveal the temple; finish with temple dominating upper frame. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -540,9 +540,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer stands in foreground facing temple; compass in his left hand; wind moves scarf. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: A dark cloud passes over the temple; compass crystal dims, then flashes twice; explorer shields it with his right hand.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Medium side profile, slow push toward the compass; end with cloud shadow crossing his face. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -604,9 +604,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer braces on the dune with compass protected in both hands; temple remains ahead through blowing sand. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: A sudden gust drives sand across frame; he turns his back to the wind and wraps scarf across his mouth while keeping compass secure.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 One continuous medium tracking shot moving with his turn; end with him facing a dark rock overhang at screen-left. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -668,9 +668,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer faces the rock overhang, compass held to chest; sandstorm blows from screen-right. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He steps under the overhang, crouches and waits as sand streams past the entrance; the compass glow steadies.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Locked medium-wide from inside the shelter looking out; end with explorer seated at right and storm visible outside. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -732,9 +732,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer sits beneath overhang, looking down at compass; storm still moves beyond entrance. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He turns the compass over and notices a tiny matching sun engraving on its back; his expression shifts from fear to resolve.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Slow close push from compass back to his eyes; end with him rising into frame. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -800,9 +800,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer stands at shelter exit, compass in right hand; storm has passed and temple is visible again. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He steps into clear morning light and starts toward the temple, leaving a single line of footprints.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Rear tracking shot at waist height, one gentle follow; end with his footprints leading toward the temple. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -864,9 +864,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer walks screen-right across open sand toward the same temple; its monumental doorway is now larger. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He crosses a shallow dry wadi and reaches the first carved stone steps; scarf trails in wind.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Side-on medium-wide tracking shot, camera keeps same walking speed; finish at foot of first step. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -928,9 +928,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer stands at base of temple steps, right boot on first step, looking up at closed entrance. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He climbs three steps and stops before the massive sealed doors; he raises the compass to compare its symbol with the lintel.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Low-angle locked shot from behind, doors fill upper frame; end with compass raised toward lintel. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -992,9 +992,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Compass raised beneath the temple lintel symbol; explorer's face visible in three-quarter profile. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: The compass crystal pulses in the same rhythm as a faint line in the lintel; explorer lowers it and touches the door with his free hand.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Slow push-in along the matching symbols; end on his palm touching the door. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1056,9 +1056,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer's palm rests on the door; compass glows faintly in his other hand. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He presses the sun-shaped carving; nothing happens. He studies the compass and notices its crystal faces downward.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Locked medium close shot, hands and symbol visible; finish with compass turned crystal-down. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1120,9 +1120,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer looks down at a circular floor engraving just inside threshold; compass aimed toward it. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He kneels and brushes dust from the ring, revealing a central socket matching the compass.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Overhead-to-medium single tilt down, ending with ring and explorer's hands centred. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1184,9 +1184,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 The circular socket is centred; exact compass lies beside explorer's right hand. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: His right hand lifts the compass and lowers it carefully into the socket until the casing sits flush.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Locked overhead close shot, no camera move; end with compass seated perfectly in socket. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1248,9 +1248,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Compass seated flush in socket; rings still. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Turquoise light runs through concentric engravings; rings rotate in sequence and a heavy stone door begins sliding inward.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Slow overhead pull back to reveal rotating rings; end with door visibly separating in background. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1312,9 +1312,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 The temple door stands partly open; explorer at threshold, compass now retrieved and in right hand. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He pulls the heavy door wider and steps across the threshold into darkness.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Rear medium shot, camera follows one step inside; finish with his silhouette just within doorway. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1376,9 +1376,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer stands just inside corridor, doorway behind; corridor stretches forward. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He walks slowly down the corridor as narrow shafts of daylight reveal dust, carved walls and a distant stairwell.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 One continuous forward tracking shot behind explorer; end at stairwell edge. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1444,9 +1444,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer stands at top of descending stairs, looking down into blue-green darkness. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He descends carefully, one hand sliding along wall, compass held close; turquoise reflections grow brighter.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Rear follow shot descending at walking pace; end as his boot reaches the chamber floor. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1508,9 +1508,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer stands at bottom of stairs, chamber ahead; turquoise pool and distant throne visible. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He takes three cautious steps into the chamber; ripples move across the pool though nothing touches it.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Slow lateral track revealing pool and throne while keeping explorer in foreground; end with throne centred. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1572,9 +1572,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 The same throne is centred in the chamber; approved guardian sits completely motionless, staff beside its body. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Dust falls from the guardian's shoulder; one stone finger twitches; turquoise reflections tremble on armour.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Slow controlled push toward guardian hand and torso; end with finger lifted slightly. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1636,9 +1636,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Guardian's lifted finger and motionless torso; visor still dark. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: A turquoise pulse travels beneath stone cracks in its hand, climbs the arm and reaches the helmet; visor ignites.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Single slow tilt following the pulse from hand to helmet; finish on bright cyan visor. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1700,9 +1700,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Guardian sits with cyan visor glowing; explorer stands several metres away, lower in frame. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Guardian plants staff on floor and slowly rises to full height; explorer remains still, looking up.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Low-angle medium-wide locked shot, both visible; finish with guardian upright and staff grounded. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1764,9 +1764,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer faces the upright guardian; both hold their positions from Clip 25. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Explorer raises one open hand defensively and steps backward; guardian tilts its helmet toward the compass.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Medium two-shot, gentle push toward explorer without crossing axis; end with compass visible between them. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1828,9 +1828,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Guardian's visor fixed on compass; explorer's hand raised, chamber floor between them. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Guardian lifts staff and strikes the floor beside a spreading crack, not at the explorer; a ring of dust expands.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Low-angle medium-wide locked camera, both bodies visible; end with dust ring between them. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1892,9 +1892,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 A narrow black crack glows across the chamber floor in front of guardian; turquoise pool behind. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: A thin shadow mist rises from the crack and reaches toward the pool; guardian steps between it and explorer.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 One continuous low tracking shot following the shadow along floor; end with guardian blocking its path. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -1956,9 +1956,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Guardian stands as shield, explorer behind at screen-left, shadow mist at its feet. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Guardian sweeps staff sideways; a turquoise protective arc pushes the mist back into the crack.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Medium-wide locked shot, arc travels across frame; end with crack dimming. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2020,9 +2020,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 The protective arc fades; guardian remains between explorer and dark crack. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Explorer lowers his defensive hand and looks from the sealed crack to the guardian; he takes one cautious step closer.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Slow push to explorer's face, guardian remains visible over shoulder; finish with his hand lowered. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2088,9 +2088,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer stands calmer, guardian faces him; staff lowered but still held. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Guardian lowers staff completely and opens its free hand toward the chamber mural.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Medium two-shot, camera locked; end with guardian's open hand pointing to wall. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2152,9 +2152,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Guardian's hand points toward the ancient mural; explorer stands at edge of frame. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Camera glides along the carved relief showing a radiant sun above a sealed darkness beneath the desert; guardian's finger traces the seal.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 One continuous lateral close tracking shot across the mural; end on carved sun and dark seal together. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2216,9 +2216,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Carved sun and sealed darkness symbol fill frame; compass held just below the carving. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: The compass crystal pulses in rhythm with the sun carving; a faint turquoise line links the two.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Locked close-up, slow tilt from mural to compass; finish with both symbols aligned vertically. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2280,9 +2280,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer faces guardian, compass held close to chest; guardian stands beside mural. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Explorer looks at the guardian, then at the compass; guardian places one hand over its own chest emblem.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Medium two-shot, slow push; finish with guardian's chest emblem and compass in same frame. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2344,9 +2344,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Guardian and explorer face the floor crack; turquoise pool and pillars visible. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: The black mist spreads wider across the stone and the pool water darkens at its edge; guardian steps forward.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Low wide locked shot, shadow movement visible across foreground; end with mist reaching a floor groove. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2408,9 +2408,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Shadow mist reaches the carved groove; guardian stands between it and the altar corridor. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Guardian plants staff across the groove; turquoise light forms a thin barrier and halts the mist temporarily.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Low medium shot, one restrained push-in; end with barrier visibly flickering. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2472,9 +2472,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Guardian's gaze points toward corridor; explorer stands beside him with compass. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Explorer steps closer and raises the compass; guardian points toward the far altar chamber.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Medium two-shot, camera follows the pointing gesture without cutting; finish with corridor visible behind them. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2536,9 +2536,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer and guardian face the corridor; guardian slightly behind and taller. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: They begin walking together down the corridor, explorer leading with compass and guardian keeping pace.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 One continuous rear tracking shot, both remain visible; end at a fallen pillar blocking the way. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2600,9 +2600,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Both stand before the fallen pillar, explorer left and guardian right. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Explorer tries to push the stone but it barely moves; guardian places both hands under its edge.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Medium-wide side view, fixed axis; end with guardian braced and explorer ready to help. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2664,9 +2664,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Guardian braces beneath pillar; explorer crouches at its side. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: They push together; the pillar lifts enough for a narrow passage; dust falls as they move it aside.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 One continuous lateral medium-wide shot; end with clear gap and both still pushing. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2732,9 +2732,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer and guardian stand at narrow passage, facing into a shallow flooded corridor. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Explorer steps into ankle-deep water; guardian follows carefully, keeping staff upright.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Rear tracking shot along corridor at water level; end as explorer reaches a submerged floor symbol. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2796,9 +2796,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer's hand holds compass above a submerged sun engraving; guardian blurred behind. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Compass crystal pulses; ripples travel outward and reveal a second engraved path beneath the water.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Locked overhead close shot, end with the newly revealed path pointing forward. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2860,9 +2860,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer follows the revealed submerged path; guardian stands beneath a cracked stone arch behind him. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: The arch begins to fall; guardian braces it with one arm while explorer passes underneath.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 One continuous side tracking shot, no cut; end with explorer safely beyond arch and guardian still holding it. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2924,9 +2924,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer stands beyond arch, turns back; compass in right hand; guardian holds arch in background. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Compass glow fades almost completely; explorer looks down and grips it more firmly.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Slow push from compass to explorer's worried face; end with crystal nearly dark. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -2988,9 +2988,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer emerges into the heart chamber; large circular altar with central socket visible ahead. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He walks toward the altar and discovers a deep crack running through its centre.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Slow forward tracking shot, altar grows in frame; end with cracked socket centred. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3052,9 +3052,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Cracked circular altar socket centred; exact compass held above it by explorer's hand. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Explorer tests the compass against the socket; it will not seat because the engraved rings are misaligned.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Locked overhead close-up, show clear mismatch; end with compass lifted slightly. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3116,9 +3116,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Guardian enters the heart chamber and stands beside the cracked altar; explorer holds compass above socket. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Guardian plants crystal staff beside altar; turquoise energy stabilizes the cracked stone for a few seconds.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Medium-wide two-shot, camera fixed; end with stable glowing rings and guardian visibly straining. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3180,9 +3180,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 The altar rings glow under guardian's staff; explorer holds exact compass above central socket. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Explorer rotates compass until its engraved sun aligns with the altar's sun mark; crystal brightens slightly.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Overhead close shot, no camera move; end with symbols aligned precisely. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3244,9 +3244,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Guardian braces staff beside altar; aligned compass hovers above socket; shadow at chamber edge. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: The shadow surges into the chamber and reaches toward the altar; guardian turns and blocks it with a turquoise staff arc.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 One continuous medium-wide shot, no axis crossing; end with guardian holding barrier and explorer protected behind. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3308,9 +3308,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Guardian holds barrier; explorer stands beside altar with compass in hand, escape corridor visible behind. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Explorer glances toward the escape corridor, then turns back to the altar and steps forward rather than fleeing.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Slow push to explorer's face and hand; finish with compass directly above socket. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3376,9 +3376,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer's hand holds exact compass directly above the aligned central socket; guardian's barrier visible behind. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He lowers the compass into the socket and presses until the casing locks flush.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Locked overhead close-up, exact placement visible; end with crystal centred and dark for one beat. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3440,9 +3440,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Compass seated flush in altar, crystal dark; engraved rings still. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: A tiny turquoise spark appears in the crystal and travels into the innermost ring.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Slow controlled push toward crystal, end with first ring glowing. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3504,9 +3504,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 First ring glows turquoise; compass remains locked in centre. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: The first ring rotates, then the second begins moving; light travels outward in a precise sequence.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Overhead locked camera, no angle change; finish with half the rings illuminated. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3568,9 +3568,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Half the altar rings glow; guardian holds barrier in background. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Golden light begins mixing with turquoise; guardian's visor brightens as the energy reaches its staff.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Slow pull back to include altar and guardian; end with golden beam rising from centre. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3632,9 +3632,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Golden beam rises; shadow presses against guardian's barrier at edge of frame. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Shadow surges once more, pushing guardian backward; guardian plants both feet and holds the staff steady.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Medium-wide locked shot, keep altar and guardian visible; end with guardian nearly kneeling but barrier intact. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3696,9 +3696,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Guardian kneels, staff braced; golden beam continues from altar. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: The guardian transfers the last of its turquoise energy through the staff; visor dims slightly as the barrier strengthens.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Slow push toward guardian's visor and staff contact; end with staff crystal glowing intensely. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3760,9 +3760,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer stands at altar beside rotating rings; compass locked in centre; guardian holds barrier behind. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Explorer grips outer ring with both hands and turns it until the final sun engraving aligns; light surges.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Locked medium close shot, hands and face visible; end on final symbol aligned. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3824,9 +3824,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 All altar rings align; compass fixed in centre; guardian's barrier still raised. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: A brilliant golden wave expands from the altar, seals the floor crack and drives the shadow into the sealed centre; the chamber stabilizes.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 One continuous slow pull back as light fills frame; end with shadow gone and altar glowing steadily. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3888,9 +3888,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Guardian stands beside restored altar, staff lowered; explorer faces it, golden light fills chamber. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: Guardian's visor softens; it bows its head to the explorer and returns to a still, peaceful stance beside the altar.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 Medium two-shot, slow gentle push; end with guardian motionless and explorer looking at it. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -3952,9 +3952,9 @@ Use the approved explorer and guardian identities exactly wherever present. Use 
 Explorer exits the same temple into golden sunrise; temple behind, desert peaceful; compass held safely at chest. Keep the established location geography and lighting; do not teleport, redesign or add characters.
 
 [ACTION 0–10s]
-0–3s: Begin from the exact opening pose and perform the first part of this single connected action.
+0–3s: Hold the exact opening composition for a brief beat; make only the small preparatory movement needed for the main action.
 3–7s: He pauses, looks toward the sunrise, then walks forward along the sand; scarf moves gently in morning wind.
-7–10s: Resolve the action and settle into the planned outgoing pose. No unrelated event or new character enters.
+7–10s: Complete the action, stop all major movement, and hold the exact outgoing pose for the final frame. No unrelated event or new character enters.
 
 [CAMERA]
 One continuous rear three-quarter pull-back, ending wide with explorer walking toward the bright horizon and temple behind. One continuous shot; no unmotivated cut, no axis crossing, no sudden zoom, no camera teleport. Keep important faces and props inside the vertical safe area.
@@ -4044,7 +4044,7 @@ Final frame: explorer small against sunrise, temple and calm desert visible; hol
 | 59 | Guardian stands beside restored altar, staff lowered; explorer faces it, golden light fills chamber. | Guardian remains still; explorer turns toward the stairway. Clip 60 opens on that turn. | Clip 60 |
 | 60 | Explorer exits the same temple into golden sunrise; temple behind, desert peaceful; compass held safely at chest. | Final frame: explorer small against sunrise, temple and calm desert visible; hold for title added in editing. | End card |
 
-**Non-negotiable:** The outgoing final frame of clip N is the incoming opening frame of clip N+1. If the actual generated endpoint differs, stop and correct the mismatch before generating the next clip. Do not write “smooth transition” as a substitute for specifying the actual frame state.
+**Non-negotiable:** For clips 02–60, do not create a fresh, approximate opening composition. Extract the approved previous clip's actual final frame and load that exact still as the next clip's start image. The start image is the authority for the opening pose and composition; the text prompt must not contradict it. Keep the two canonical reference slots for the featured recurring character and featured prop/second character whenever the editor supports a separate start-image input. If the editor forces the handoff still into one of the two slots, prioritize the exact handoff still plus the most important identity reference, and state the remaining identity lock in text. If a frame's content conflicts with the planned beat, regenerate the previous clip or revise the next beat before spending credits. If the actual generated endpoint differs, stop and correct the mismatch before generating the next clip. Do not write “smooth transition” as a substitute for specifying the actual frame state.
 
 ## 6. Editing and audio assembly
 
