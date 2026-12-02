@@ -1,8 +1,8 @@
 {
-  "report_id": "rabbits-pre-render-baseline-2026-12-01",
+  "report_id": "rabbits-pre-render-baseline-2026-12-02",
   "project_id": "clever-little-rabbits",
   "render_id": "not-rendered-yet",
-  "created_at": "2026-12-01T08:26:00Z",
+  "created_at": "2026-12-02T08:03:48Z",
   "reviewer": "Production tracker audit",
   "checks": [
     {
@@ -123,6 +123,13 @@
       "notes": "Documentation-only check: the next 10-second pickup defines four time-coded beats, exactly three visible knocks, first-frame/location continuity, camera-axis constraints, separate knock-SFX handoff, and reject criteria. This does not indicate that footage exists or has passed review.",
       "timecode": null,
       "evidence_ref": "projects/the-clever-little-rabbits/visual-prompts.md"
+    },
+    {
+      "check_id": "adjacent_clip_handoff_prompt_spec",
+      "result": "pass",
+      "notes": "Documentation-only check: Rabbit prompt pack now requires the approved previous clip's actual final frame as the next clip's exact incoming frame, defines outgoing-frame targets, uses a 0.3–0.5 second match-in hold before intentional HARD CUTs, and forbids unverified substitute references. No new media was generated or reviewed; actual frame-to-frame continuity remains not_checked.",
+      "timecode": null,
+      "evidence_ref": "projects/the-clever-little-rabbits/visual-prompts.md"
     }
   ],
   "overall_status": "incomplete",
@@ -131,7 +138,7 @@
     "approved": false,
     "approved_by": null,
     "approved_at": null,
-    "notes": "Pre-render baseline only. No final render exists and no publication approval is implied."
+    "notes": "Pre-render baseline only. Handoff prompt specification is documented, but no new clip has been supplied or reviewed. No final render exists and no publication approval is implied."
   },
   "export": null
 }
