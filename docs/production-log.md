@@ -173,3 +173,14 @@ Generate the **10-second Wolf knocks at the cottage door** clip in VideoExpress 
 
 ### 2026-12-02 Rabbit marker follow-up
 - A second source readback caught that the Rabbit handoff rule was numbered item 3, so the first literal-marker replacement had not matched that line. Corrected the Rabbit prompt pack with explicit INCOMING FIRST FRAME / OUTGOING FINAL FRAME labels and the phrase “exact opening frame”. The regression test's literal assertions were rechecked against both prompt files; Python execution and current-head CI remain unconfirmed.
+
+
+## 2026-12-04 — Daily branch, script and asset audit
+- Inspected both manifests, scripts, prompt packs, QA reports, and production log on `feat/video-pipeline-foundation`. Live comparison with `main`: **158 ahead, 2 behind**; branches remain diverged. No merge/cherry-pick or main write.
+- Rabbit inventory remains four partial video clips plus one approved Wolf image. The approved family opening remains a 6.041667-second 1920x1080 16:9 video reference, not a still. No Wolf-knock, Rabbit-reaction, imitation, or refusal clip is registered.
+- Mother Magpie remains at zero generated assets with seven character-reference gaps; its nine-scene plan remains documented.
+- Both QA reports remain incomplete. Both scripts are still marked Draft / pending approval. No scene or asset status was advanced.
+- Parsed both project manifests and QA reports; confirmed Rabbit has 5 registered assets and 10 scene IDs, Magpie has 0 assets, 7 character designs, and 9 scene IDs. Read both scripts and confirmed draft status.
+- Latest previously reported commit `11ca4c6` returned no push-triggered workflow run and no combined status entries. Current CI is unconfirmed; no test suite was executed and no pass is claimed.
+- Added `docs/audits/2026-12-04.md` with this audit and the next-shot gate. No VideoExpress generation, export, paid upgrade, or publication occurred; no credits spent.
+- Next user action remains the 10-second Wolf-knocking clip using the approved Wolf image and actual Wolf-arrival final frame as the exact opening reference if supported. Upload MP4 for review before generating the Rabbit reaction.
