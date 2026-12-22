@@ -264,3 +264,23 @@ The manifest and approved project Bible take precedence if this guide conflicts 
 - "Tutorial" items above are directly supported by the linked video's transcript and visual analysis.
 - Chaining, detailed production tracking, QA and approval gates are our project workflow rules, informed by the inspected community skill and this repository's production requirements.
 - Treat UI details as version-sensitive and re-verify them in the live editor.
+
+
+## 15. Live help-centre verification — 2026-12-22
+
+The official VideoExpress Help Center was checked on 2026-12-22. Treat these as current help-centre statements, and re-check the signed-in editor before generation because controls can vary by plan and account:
+
+- **First Frame / Last Frame:** the Getting Started help article says this is available beyond Basic. For a static-camera shot, it recommends using the same image as both first and last frame and explicitly describing a locked camera.
+- **Plan wording conflict:** the official help article says “beyond Basic”, while VideoExpress's own first/last-frame tutorial-style blog article describes that mode as All-Access. Do not infer the user's entitlement from either page. Check whether the control is actually present in the signed-in account; do not purchase an upgrade to unlock it.
+- **Image aspect ratio:** the Help Center says uploaded images must be exactly 16:9 or 9:16; a landscape reference should be 1920×1080 for this production. Use Outpainting to extend a frame when needed rather than cropping away important character/location geometry.
+- **Export:** the Help Center directs users to Export Video in the Timeline Editor, then My Video to download the MP4. Verify the downloaded file's actual metadata with the repository's ffprobe-based intake workflow; do not trust project settings alone.
+- **Animal reference detection:** if VideoExpress reports “No face found in the image” for an animal character, its troubleshooting page says to change Image Type from Human to 3D or Other, and use a clear, front-facing reference with both eyes visible. Disable Use Consistent Character only when the shot does not need that character anchor.
+- **Longer scenes:** the Help Center describes Video Length Booster for prompt-to-video, but says it cannot be combined with Motion Brush. Prefer our short, single-action clip plan for continuity-sensitive story beats; do not rely on the booster to replace shot coverage.
+
+Official sources checked:
+- Getting started / image ratio, export, first/last frame, and length booster: https://videoexpress.ai/knowledge-base/getting-started/
+- Troubleshooting / animal image type and reference framing: https://videoexpress.ai/knowledge-base/troubleshooting/
+- VideoExpress tutorials / current v3.5 tutorial library: https://videoexpress.ai/tutorials/index.html
+- First/last frame article (plan wording differs from the Help Center): https://cdn-land.videoexpress.ai/blog/image-to-video-ai-first-last-frame/
+
+**Production application:** For the next Rabbit knock shot, use the actual final frame of the approved Wolf-arrival clip as the incoming frame only if the control is present in the user's account. If not, use the best supported reference workflow without spending credits, and keep the exact-frame handoff as a pending QA requirement rather than claiming continuity. Before generating animal reference sheets for Mother Magpie, choose Image Type 3D or Other if the editor's face detector rejects the birds.
