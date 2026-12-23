@@ -284,3 +284,12 @@ Official sources checked:
 - First/last frame article (plan wording differs from the Help Center): https://cdn-land.videoexpress.ai/blog/image-to-video-ai-first-last-frame/
 
 **Production application:** For the next Rabbit knock shot, use the actual final frame of the approved Wolf-arrival clip as the incoming frame only if the control is present in the user's account. If not, use the best supported reference workflow without spending credits, and keep the exact-frame handoff as a pending QA requirement rather than claiming continuity. Before generating animal reference sheets for Mother Magpie, choose Image Type 3D or Other if the editor's face detector rejects the birds.
+
+
+## 16. Live character-consistency and clip-limit verification — 2026-12-23
+
+The official VideoExpress character-consistency guide was checked again on 2026-12-23. It recommends locking a reference image, reusing identical character-description wording, keeping clips short, and rendering scenes with consistent model/settings. It also says previews are unlimited and only fully rendered clips count against the stated monthly allowance; use previews to check identity/framing before any paid render. The guide lists Basic clips up to 5 seconds and All-Access clips up to 10 seconds, and lists multi-character consistency as All-Access. These are vendor-published plan statements, not evidence of the user's entitlement. Verify the signed-in controls and current account allowance; do not upgrade or render without approval.
+
+For our next Rabbit pickup, keep the shot to one action beat. If the signed-in account exposes only a 5-second clip length, split the knock into two separately reviewable beats (knock 1–2, then knock 3 plus reaction) and preserve the actual outgoing-to-incoming frame handoff. Do not describe a 10-second generation as available unless the editor confirms it. For Mother Magpie's birds, use a single clear character reference per identity where possible; don't depend on multi-character consistency being available. Preserve the fixed Character Bible wording and reuse approved reference assets once registered.
+
+Official source checked 2026-12-23: https://videoexpress.ai/blog/consistent-character-ai-video/ (updated 2026-12-07). This article is published by VideoExpress itself; treat plan and allowance claims as vendor statements and re-check the account UI.
