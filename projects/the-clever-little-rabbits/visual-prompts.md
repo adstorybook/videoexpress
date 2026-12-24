@@ -210,3 +210,33 @@ Carry the third knock briefly over the match-in, then let the room tone settle. 
 No fourth rabbit, no Mother Rabbit, no Wolf inside, no open door, no changed outfits/faces, no duplicate limbs, no text, subtitles, logo or watermark.
 
 **Review rule:** do not generate the linked Rabbit-reaction shot until the Wolf-knock clip has been supplied, inspected, approved and its actual final frame extracted. Scene 3 remains partial until all planned coverage is assembled and reviewed.
+
+
+### 2026-12-24 — Five-second account fallback for the Wolf knock
+
+Use this only if the signed-in editor offers a maximum of five seconds and the user has approved generation. The existing 10-second prompt remains the preferred single-shot specification if the UI actually supports it. Do not purchase an upgrade.
+
+**Clip A — first two knocks (5 seconds)**
+- [REFERENCE USE] Approved `wolf-character-reference-001`; exact final frame of `rabbit-scene3-wolf-arrival-001` as incoming first frame if supported.
+- [IDENTITY / CONTINUITY] Same blue-violet Wolf, brown floppy hat, green outfit, same fluffy tail, same closed cottage door, same screen side and camera axis.
+- [ACTION 0.0–0.5s] Match and hold the incoming frame.
+- [ACTION 0.5–4.5s] Wolf makes exactly two clearly visible paw-to-door contacts, separated by a readable pause. No third contact in this clip.
+- [ACTION 4.5–5.0s] End with the paw lifted and poised near the same door panel, in a stable composition that can continue naturally.
+- [CAMERA] Locked medium exterior shot; no axis crossing, reframing, door movement or location change.
+- [SOUND] Do not rely on generated audio; add exactly two knock effects in editing, synchronized to the visible contacts.
+- [NEGATIVES] No extra/missed contacts, no door opening, no changed Wolf/cottage, no extra character, no text or watermark.
+- [OUTGOING FINAL FRAME] Actual generated final frame with Wolf paw poised for the third knock. Extract only after review.
+
+**Clip B — third knock and reaction (5 seconds)**
+- [REFERENCE USE] Use the actual approved Clip A final frame as the exact incoming first frame; hold it for 0.3–0.5s if supported.
+- [IDENTITY / CONTINUITY] Repeat Clip A's Wolf, clothing, fur, cottage, door panel, camera and lighting descriptions word-for-word.
+- [ACTION 0.0–0.5s] Exact match-in to Clip A's outgoing frame.
+- [ACTION 0.5–1.5s] Make exactly one final visible paw-to-door contact, then lower the paw. This is knock number three, not a new set of knocks.
+- [ACTION 1.5–3.0s] Wolf pauses and listens with one ear angled toward the closed door.
+- [ACTION 3.0–5.0s] A restrained mischievous smile forms; end on a stable exterior composition for the next handoff.
+- [CAMERA] Same locked medium exterior angle; no axis crossing or sudden push-in.
+- [SOUND] Add exactly one third knock effect at the visible contact; allow its resonance to decay naturally.
+- [NEGATIVES] No fourth knock, no missing third contact, no changed identity/location, no door opening, no extra characters, no text or watermark.
+- [OUTGOING FINAL FRAME] Actual approved Clip B final frame; extract and register only after review.
+
+**Acceptance:** Across both clips, count exactly three visible contacts total (2 + 1), with three corresponding edited knock effects. Check metadata on each exported MP4. If exact first/last-frame controls are absent, do not claim a frame-perfect handoff; record that limitation and stop before any credit-consuming generation unless the user approves an alternate workflow.
