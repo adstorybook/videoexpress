@@ -293,3 +293,22 @@ The official VideoExpress character-consistency guide was checked again on 2026-
 For our next Rabbit pickup, keep the shot to one action beat. If the signed-in account exposes only a 5-second clip length, split the knock into two separately reviewable beats (knock 1–2, then knock 3 plus reaction) and preserve the actual outgoing-to-incoming frame handoff. Do not describe a 10-second generation as available unless the editor confirms it. For Mother Magpie's birds, use a single clear character reference per identity where possible; don't depend on multi-character consistency being available. Preserve the fixed Character Bible wording and reuse approved reference assets once registered.
 
 Official source checked 2026-12-23: https://videoexpress.ai/blog/consistent-character-ai-video/ (updated 2026-12-07). This article is published by VideoExpress itself; treat plan and allowance claims as vendor statements and re-check the account UI.
+
+
+## 17. Live help-centre recheck — 2026-12-24
+
+The official VideoExpress Help Center was rechecked on 2026-12-24:
+
+- A prompt creates one short clip, not an entire multi-scene film. Build the story as separately generated clips and assemble them in Timeline Editor.
+- Uploaded reference images must be exactly 16:9 or 9:16. For this film workflow, use 1920×1080 landscape references; use Outpainting to extend rather than crop away character or location geometry.
+- The documented export route remains Timeline Editor → Export Video → My Video → download MP4. Verify actual downloaded metadata before registering an asset.
+- The Help Center says First Frame / Last Frame is available beyond Basic. This is not proof of the user's account entitlement; inspect the signed-in UI and do not upgrade to unlock it.
+- The current official character-consistency article (updated 2026-12-07) says previews are unlimited and only fully rendered clips count toward the stated allowance. Treat this as a vendor statement; do not initiate a full render without the user's approval.
+- That article lists 5-second clips on Basic and 10-second clips on All-Access, with multi-character consistency listed as All-Access. Check actual controls; never assume the user's plan.
+
+**Rabbit Scene 3 fallback if the editor only offers 5 seconds:** use two independently reviewable 5-second clips, not a compressed 10-second action. Clip A: match the actual Wolf-arrival final frame; show exactly two distinct door contacts; end on a stable pose with the paw poised for the third knock. Clip B: open on Clip A's actual final frame; show exactly one third contact, then listening and a restrained mischievous reaction. Preserve the same Wolf reference, cottage, camera axis, screen direction, lighting and door panel. Add exactly three knock sound effects in editing, synchronized to the three visible contacts. Reject duplicate/missing contacts or an unverified handoff. This is a contingency prompt plan, not evidence that either clip has been generated.
+
+Official sources checked 2026-12-24:
+- https://videoexpress.ai/knowledge-base/getting-started/
+- https://videoexpress.ai/blog/consistent-character-ai-video/ (updated 2026-12-07)
+- https://videoexpress.ai/knowledge-base/troubleshooting/
