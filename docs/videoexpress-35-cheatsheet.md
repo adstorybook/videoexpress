@@ -312,3 +312,20 @@ Official sources checked 2026-12-24:
 - https://videoexpress.ai/knowledge-base/getting-started/
 - https://videoexpress.ai/blog/consistent-character-ai-video/ (updated 2026-12-07)
 - https://videoexpress.ai/knowledge-base/troubleshooting/
+
+
+## 18. Live Help Center recheck — 2026-12-25
+
+The official VideoExpress Getting Started Help Center was rechecked on 2026-12-25:
+
+- **One prompt = one short clip:** a multi-scene prompt does not create a complete film. Generate each planned shot separately, then combine the clips in Timeline Editor. This reinforces the project's shot-by-shot workflow; do not compress an entire storyboard scene into one prompt.
+- **Supported media uploads:** the Help Center lists JPG, JPEG, PNG, MP3 and MP4 for the media library. Keep generated reference stills and exported clips in the correct media type; do not assume other formats are accepted.
+- **Video Length Booster:** the Help Center describes it as a way to lengthen prompt-to-video output, but says it cannot be combined with Motion Brush. For continuity-sensitive Rabbit and Magpie shots, prefer explicit short coverage clips and exact handoffs rather than relying on a length booster.
+- **Export and download:** assemble the project in Timeline Editor, choose Export Video, then open My Video and download the MP4. The downloaded file—not the project setting—is the evidence for final dimensions, frame rate, duration and audio streams.
+- **First Frame / Last Frame and Outpainting:** the Help Center continues to say First Frame / Last Frame is available beyond Basic and that Outpainting extends images to 16:9 or 9:16 without cropping; it does not outpaint videos. Plan-level descriptions differ across official pages, so inspect the signed-in account controls and do not infer entitlement or purchase an upgrade.
+
+Official source checked 2026-12-25:
+- https://videoexpress.ai/knowledge-base/getting-started/
+- https://videoexpress.ai/tutorials/
+
+**Production application:** continue generating one action beat per clip. Use the 5-second two-clip knock fallback if that is the only length exposed in the signed-in UI. Keep the 10-second prompt as an option only if the account UI confirms it. After export, download the MP4 and verify it with ffprobe before asset registration. No generation, render, upgrade or app-side change is authorized by this documentation update.
