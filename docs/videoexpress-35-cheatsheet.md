@@ -329,3 +329,25 @@ Official source checked 2026-12-25:
 - https://videoexpress.ai/tutorials/
 
 **Production application:** continue generating one action beat per clip. Use the 5-second two-clip knock fallback if that is the only length exposed in the signed-in UI. Keep the 10-second prompt as an option only if the account UI confirms it. After export, download the MP4 and verify it with ffprobe before asset registration. No generation, render, upgrade or app-side change is authorized by this documentation update.
+
+
+## 19. Preview-first, no-credit production gate (reviewed 2026-12-26)
+
+The current official VideoExpress Help Center and character-consistency guide describe previews as unlimited and state that only fully rendered clips count toward the daily render allowance. This is vendor-published guidance; verify the signed-in UI labels and current account behavior before relying on it.
+
+**For this project, apply the following safety gate:**
+
+1. Use preview mode only to check framing, character identity, action timing, exact subject count, location geography, and incoming/outgoing frame composition.
+2. Do not click a control that starts a full render, final generation, or paid/credit-consuming operation without the user's explicit approval.
+3. A preview is not a production asset and must not be registered as an approved video clip or used to advance a scene status.
+4. Before a full render is ever authorized, freeze the prompt, reference assignments, aspect ratio, clip length, and acceptance checklist; ask for approval of that specific render.
+5. After an approved render, export/download the MP4, inspect its actual metadata and frames, and register it as partial or complete coverage only after human QA.
+6. Keep all preview candidates clearly labelled as previews; do not infer that "unlimited previews" means unlimited final renders.
+
+**Account-plan note:** The official sources currently describe Basic as up to 5 seconds per rendered clip and All-Access as up to 10 seconds; they also describe multi-character consistency and First Frame / Last Frame as All-Access features. Treat these as vendor-published plan descriptions, not proof of the user's entitlement. Never recommend or initiate an upgrade as an automatic workaround.
+
+Sources checked 2026-12-26:
+- https://videoexpress.ai/knowledge-base/getting-started/
+- https://cdn-land.videoexpress.ai/blog/consistent-character-ai-video/
+- https://cdn-land.videoexpress.ai/knowledge-base/
+
