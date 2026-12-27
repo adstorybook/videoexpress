@@ -351,3 +351,22 @@ Sources checked 2026-12-26:
 - https://cdn-land.videoexpress.ai/blog/consistent-character-ai-video/
 - https://cdn-land.videoexpress.ai/knowledge-base/
 
+
+
+## 20. Live official VideoExpress recheck — 2026-12-27
+
+Official VideoExpress pages were searched and checked again on 2026-12-27:
+
+- The current FAQ says users can preview before rendering and that previews do not count toward the daily rendered-video allowance; only fully rendered AI videos count. This is vendor guidance, not independent verification of the signed-in account's behavior. Before using preview mode, confirm the UI labels it as a preview and does not show a render/credit charge. Never start a full render without explicit user approval.
+- The current character-consistency guide (updated 2026-12-24) recommends one locked reference per recurring character, identical character-description wording, a fixed scene list, consistent model/settings and short clips with one action or line each. It advises previewing identity/framing before rendering and re-rendering only a failed clip after approval.
+- The guide currently lists Basic as up to 5 seconds and All-Access as up to 10 seconds, and lists multi-character consistency as All-Access. These are vendor plan descriptions, not evidence of the user's current entitlement.
+- The Help Center says First Frame / Last Frame is available beyond Basic, while other vendor plan material groups this feature with All-Access. This discrepancy remains unresolved; inspect the signed-in controls and do not upgrade.
+- The Help Center confirms image-to-video can start from a library image and that first/last-frame mode can connect supplied start and end images. Outpainting applies to images, not videos.
+
+**Production application:** keep the Rabbit knocking pickup split into two 5-second beats if that is the clip length exposed: first two distinct contacts; then one final contact plus listening/reaction. Use the Wolf-arrival clip's actual last frame as the next shot's incoming frame only if supported. For Magpie, approve each individual bird reference and the two-nest geography before any scene clip. A preview is not an asset, is not QA-approved footage, and must not advance manifest status. Do not spend credits, initiate a paid render, or upgrade as part of this workflow.
+
+Official vendor sources checked 2026-12-27:
+- https://videoexpress.ai/blog/faq/
+- https://cdn-land.videoexpress.ai/blog/consistent-character-ai-video/ (updated 2026-12-24)
+- https://videoexpress.ai/knowledge-base/getting-started/
+- https://videoexpress.ai/knowledge-base/
