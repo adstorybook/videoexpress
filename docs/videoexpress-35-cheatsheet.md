@@ -370,3 +370,26 @@ Official vendor sources checked 2026-12-27:
 - https://cdn-land.videoexpress.ai/blog/consistent-character-ai-video/ (updated 2026-12-24)
 - https://videoexpress.ai/knowledge-base/getting-started/
 - https://videoexpress.ai/knowledge-base/
+
+
+## 21. Live official-source recheck — 2026-12-28
+
+The official VideoExpress character-consistency guide and Help Center were searched again on 2026-12-28:
+
+- The character guide, updated 2026-12-24, recommends locking one reference image per recurring character, copying the exact same character description into each prompt, freezing the scene list, using the same model/settings/aspect ratio, and keeping each clip to one action or one spoken line.
+- The guide states previews are unlimited and only fully rendered clips count toward the daily allowance. Treat this as vendor-published guidance, not a guarantee about the user's current account or a reason to click an ambiguous generation control. Confirm that the UI explicitly says preview before proceeding.
+- The current Help Center lists Basic clips up to 5 seconds and All-Access clips up to 10 seconds, plus daily fair-use render limits. Do not infer the user's plan from these public descriptions. No upgrade or paid render is authorized.
+- The official troubleshooting page says animal/non-human references should use Image Type 3D or Other rather than Human when face detection fails; use a clear front-facing reference with both eyes visible where possible.
+- The official guide cautions that consistency is not absolute: crowded scenes, extreme angles, occlusion and fast action increase drift. Keep the Wolf's face and outfit visible during the knock sequence and keep the four Magpie chicks visually separated in reference/establishing shots.
+
+**Production application:**
+1. Rabbit Scene 3 remains the next shot. Use the approved Wolf image, keep the canonical character block unchanged, and split into two five-second beats if the signed-in UI exposes only five seconds: two knocks; then one knock plus listening/reaction. The actual prior clip's final frame is the required incoming reference only if the feature is visible and usable.
+2. Do not add generated-preview assets to either manifest. A preview is not approved footage and cannot advance a scene status.
+3. For Mother Magpie, prepare clear individual reference images and the two-nest environment reference before attempting multi-character scenes. Avoid generating all birds in a crowded group reference; confirm each identity separately.
+4. Before any final render, freeze prompt/reference/settings and obtain explicit user approval. After an approved render, inspect the downloaded MP4's actual metadata and frame continuity before registration.
+
+Official sources checked 2026-12-28:
+- https://videoexpress.ai/blog/consistent-character-ai-video/ (updated 2026-12-24)
+- https://videoexpress.ai/knowledge-base/billing-and-refunds/
+- https://videoexpress.ai/knowledge-base/troubleshooting/
+- https://videoexpress.ai/knowledge-base/
