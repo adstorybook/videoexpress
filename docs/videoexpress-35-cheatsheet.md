@@ -393,3 +393,26 @@ Official sources checked 2026-12-28:
 - https://videoexpress.ai/knowledge-base/billing-and-refunds/
 - https://videoexpress.ai/knowledge-base/troubleshooting/
 - https://videoexpress.ai/knowledge-base/
+
+
+## 22. Live official-source recheck — 2026-12-29
+
+The official VideoExpress character-consistency and getting-started pages were searched again on 2026-12-29. The character-consistency article is dated 2026-12-24.
+
+- Keep one clean, front-facing approved reference for each recurring character and paste its canonical description verbatim into every applicable prompt. Do not paraphrase wardrobe, markings, colours, proportions or signature accessories between clips.
+- Keep each clip to one visible action or one short spoken line where practical. For dialogue, prefer one speaker per clip, keep the line short, and stage the speaker so the mouth is visible. This reduces lip-sync and identity ambiguity.
+- Use the same model, visual style, aspect ratio and generation settings throughout a film. Change only one prompt variable when diagnosing drift.
+- The vendor guide says previews are unlimited and only fully rendered clips count toward its stated daily allowance. It lists 200 rendered clips/day for Basic and 400/day for All-Access, with up to 5 seconds per Basic clip and 10 seconds per All-Access clip. These are vendor claims, not confirmation of this user's plan or allowance. A preview is not an approved production asset.
+- The official troubleshooting page recommends Image Type 3D or Other for animal references when Human face detection fails; use a clear front-facing reference with both eyes visible.
+- The Help Center and product pages continue to describe First Frame / Last Frame as plan-dependent, with inconsistent plan wording across pages. Only use the feature if it is visibly available in the signed-in account; do not upgrade to obtain it.
+
+**Project-specific application**
+- Rabbits: keep the Wolf canonical block identical in both knock clips. Use one beat per clip: exactly two knocks, then exactly one knock plus listening/reaction. Do not include spoken dialogue in these action clips; record/add the three synchronized knock effects in the edit. The incoming frame for Clip B must be the actual reviewed final frame of Clip A. The prior Wolf-arrival final frame is the incoming reference for Clip A only if the UI supports it.
+- Mother Magpie: create and approve one reference per bird before any multi-character shot. For dialogue, isolate the speaking bird in a readable medium/close shot with beak visible; avoid putting all four chicks in a crowded speaking shot. Preserve the fixed two-nest geography and chick count.
+- Preview only when the UI explicitly labels the operation as a preview. Do not click a render/final-generate control, spend credits, or initiate a paid upgrade without explicit user approval. After an approved render, download the MP4 and verify metadata and adjacent-frame handoff before asset registration.
+
+Official sources checked 2026-12-29:
+- https://cdn-land.videoexpress.ai/blog/consistent-character-ai-video/ (updated 2026-12-24)
+- https://cdn-land.videoexpress.ai/blog/how-to-use-videoexpress-ai/
+- https://cdn-land.videoexpress.ai/knowledge-base/troubleshooting/
+- https://cdn-land.videoexpress.ai/knowledge-base/getting-started/
