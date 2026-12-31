@@ -416,3 +416,32 @@ Official sources checked 2026-12-29:
 - https://cdn-land.videoexpress.ai/blog/how-to-use-videoexpress-ai/
 - https://cdn-land.videoexpress.ai/knowledge-base/troubleshooting/
 - https://cdn-land.videoexpress.ai/knowledge-base/getting-started/
+
+
+## 23. Official creation sequence and prompt separation — 2026-12-31
+
+The official VideoExpress Getting Started page was rechecked on 2026-12-31. It describes a two-stage creation flow:
+
+1. In **Create Video from Prompt**, enter the still-image composition in **Image Prompt** and choose **Create Image**.
+2. Select the resulting image.
+3. Enter movement, timing and any dialogue in **Video and Audio Prompt**.
+4. Choose **Create Video** to create the short clip.
+5. Repeat for each planned shot, then assemble the clips in Timeline Editor. A multi-scene text description does not create a complete multi-scene film in one operation.
+
+**Prompt-pack rule for both films:** keep the still-image prompt and motion/audio prompt separate. The image prompt defines the exact opening composition (character identity, count, wardrobe/markings, location geography, camera angle, lighting and prop placement). The video/audio prompt defines only the action beat, duration, camera movement, visible sound cues/dialogue, and the required outgoing final frame. Do not ask the image prompt to describe a whole sequence of motion. This separation makes the starting frame reviewable before any video operation.
+
+**Safety gate:** creating an image or video may be a generation action. Do not click Create Image, Create Video, Render, or any control with an ambiguous charge/credit implication during this automation. The user must perform any generation after reviewing the prompts; no render or paid operation is authorized here. A generated still is not an approved character reference until reviewed and registered; a preview is not an approved video asset.
+
+**Rabbit Scene 3 application:**
+- Still-image prompt A: approved Wolf at the closed cottage door, matched to the actual Wolf-arrival final-frame composition; no knock action in the still.
+- Motion prompt A: exactly two distinct paw-to-door contacts, then hold with paw poised for the third; preserve Wolf identity, door geography, screen direction, lighting and camera axis.
+- Still-image prompt B: same Wolf and door, paw poised at the exact Clip A outgoing composition.
+- Motion prompt B: exactly one final contact, then Wolf listens and gives a restrained mischievous reaction. Clip B must start from Clip A's actual reviewed final frame if the feature is available.
+- If still-image creation itself is not clearly a no-cost preview, stop and ask the user to create or provide the still; do not assume preview pricing applies to image generation.
+
+**Mother Magpie application:** create and approve each individual bird still and the separate two-nest environment still before video shots. Keep the four chick identities visually separable; do not rely on a crowded group image as the only reference. Preserve Nest A left and Nest B higher/right.
+
+Official sources checked 2026-12-31:
+- https://cdn-land.videoexpress.ai/knowledge-base/getting-started/
+- https://cdn-land.videoexpress.ai/blog/consistent-character-ai-video/ (updated 2026-12-24)
+- https://cdn-land.videoexpress.ai/knowledge-base/troubleshooting/
