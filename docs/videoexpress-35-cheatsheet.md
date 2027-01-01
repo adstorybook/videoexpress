@@ -445,3 +445,26 @@ Official sources checked 2026-12-31:
 - https://cdn-land.videoexpress.ai/knowledge-base/getting-started/
 - https://cdn-land.videoexpress.ai/blog/consistent-character-ai-video/ (updated 2026-12-24)
 - https://cdn-land.videoexpress.ai/knowledge-base/troubleshooting/
+
+
+## 24. Official plan and preview allowance clarification — 2027-01-01
+
+Fresh public checks of the official VideoExpress Help Center and FAQ were completed on 2027-01-01. The current vendor pages state:
+
+- Basic: AI clips up to 5 seconds; stated daily fair-use allowances of 200 completed video renders and 600 AI images.
+- All-Access: AI clips up to 10 seconds; stated daily fair-use allowances of 400 completed video renders and 900 AI images.
+- Video previews do not count toward the daily completed-video-render allowance; only completed AI video renders count.
+- The FAQ describes the preview-before-render workflow and confirms clips are assembled in the Timeline Editor. The Help Center's getting-started guide separates still-image creation (Image Prompt → Create Image) from motion/video creation (Video and Audio Prompt → Create Video).
+
+**Do not interpret “unlimited video previews” as “free image generation.”** The public allowance explicitly tracks AI images separately, and the vendor pages do not establish that clicking Create Image is a no-cost preview. Treat Create Image as a potentially allowance-consuming generation action unless the signed-in UI explicitly says otherwise and the user has authorised it. This automation must not click Create Image, Create Video, Render, or upgrade.
+
+**Project application**
+- Rabbits: keep the current two-beat Wolf knock plan (two knocks, then one knock plus listening/reaction) as prompt-only. The five-second Basic clip limit makes the split suitable if that is the user's visible plan; use ten seconds only if the account already exposes it. Do not infer entitlement or buy an upgrade. Preserve the Wolf's exact canonical description and use actual reviewed final frames for handoffs.
+- Mother Magpie: create/approve individual bird references and the separate two-nest environment reference before scene generation. Each still-generation action must be treated as potentially allowance-consuming; no images have been generated in this audit.
+- Never register a preview or unreviewed output as an approved asset. Only register exported media after checking its actual metadata and visual continuity.
+
+Official sources checked 2027-01-01:
+- https://videoexpress.ai/knowledge-base/billing-and-refunds/
+- https://videoexpress.ai/blog/faq/
+- https://videoexpress.ai/knowledge-base/getting-started/
+- https://videoexpress.ai/blog/consistent-character-ai-video/ (updated 2026-12-24)
