@@ -240,3 +240,18 @@ Use this only if the signed-in editor offers a maximum of five seconds and the u
 - [OUTGOING FINAL FRAME] Actual approved Clip B final frame; extract and register only after review.
 
 **Acceptance:** Across both clips, count exactly three visible contacts total (2 + 1), with three corresponding edited knock effects. Check metadata on each exported MP4. If exact first/last-frame controls are absent, do not claim a frame-perfect handoff; record that limitation and stop before any credit-consuming generation unless the user approves an alternate workflow.
+
+
+## Five-second Basic-plan fallback — 2027-01-02
+
+The existing dedicated Wolf-knock specification is a 10-second single-clip plan. The current official VideoExpress Help Center describes Basic clips as up to 5 seconds and All-Access clips as up to 10 seconds; the user's account tier has not been verified. Do not assume the 10-second prompt fits the account.
+
+If the signed-in UI exposes a 5-second maximum, use two independently reviewable clips rather than shortening the three-knock action into an unreadable burst:
+
+- **Clip A (5s):** exact incoming frame from the reviewed final frame of `rabbit-scene3-wolf-arrival-001` if first-frame reference is available; show exactly two deliberate paw-to-door contacts, then finish with the paw clearly raised and held before the third contact. Keep the door closed and camera axis fixed.
+- **Clip B (5s):** use Clip A's actual approved final frame as the exact first frame if supported; show exactly one third paw-to-door contact, lower the paw, listen, then give the restrained mischievous smile. Do not add any extra knock.
+- Keep Wolf identity unchanged: blue-violet fur, brown floppy hat, green outfit and fluffy tail. Preserve the same cottage door, hinge/handle side, daylight, camera angle and screen direction.
+- If first/last-frame controls are absent, do not claim a frame-locked handoff. Use the closest available approved reference and mark the handoff as a continuity risk for review.
+- Treat both outputs as **partial Scene 3 coverage** until the user supplies the actual exported files and they pass metadata, action-count and frame-continuity review.
+
+This is a prompt/shot-planning fallback only. No image or video was generated during this update.
